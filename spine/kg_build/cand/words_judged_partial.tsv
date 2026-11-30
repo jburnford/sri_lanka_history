@@ -1,0 +1,1080 @@
+acres	unit		land area measure used in surveys and crop statistics	high
+tons	unit		weight measure for cargo and export quantities	high
+field	general		ordinary word; also paddy field	high
+cultivation	general		ordinary word for growing crops	high
+chena	land_use		slash-and-burn shifting cultivation of forest land	high
+market	general		ordinary word for a trading place or demand	high
+quantity	general		ordinary word	high
+crop	general		ordinary word for harvest or cultivated plant	high
+gardens	general		ordinary word; also Botanic Gardens and tea gardens	high
+production	general		ordinary word	high
+exports	general		ordinary trade word	high
+industry	general		ordinary word	high
+produced	general		ordinary word	high
+planting	general		ordinary word for setting out plants; plantation sector	high
+export	general		ordinary trade word	high
+prices	general		ordinary word	high
+crops	general		ordinary word	high
+agts	general		abbreviation of agents in directories	medium
+yield	general		ordinary word for output per tree or acre	high
+mills	general		ordinary word for mills or factories	high
+quantities	general		ordinary word	high
+cultivated	general		ordinary word	high
+planted	general		ordinary word	high
+grown	general		ordinary word	high
+grain	general		ordinary word; dry grain is a general crop category	medium
+plantations	general		ordinary word for estates	high
+suitable	general		ordinary word	high
+exported	general		ordinary trade word	high
+fields	general		ordinary word; often paddy fields	high
+growing	general		ordinary word	high
+propr	general		abbreviation of proprietor in directories	medium
+research	general		ordinary word	high
+plantation	general		ordinary word for an estate	high
+samples	general		ordinary word	high
+consumption	general		ordinary word; also the disease	high
+import	general		ordinary trade word	high
+contain	general		ordinary word	high
+sell	general		ordinary word	high
+varieties	general		ordinary word	high
+agric	general		abbreviation of agriculture or agricultural	medium
+mill	general		ordinary word; also J. S. Mill	high
+cargo	general		ordinary shipping word	high
+coconuts	variant	htc:0843	plural of coconut, a major Ceylon plantation crop	high
+preparation	general		ordinary word	high
+valued	general		ordinary word	high
+dealers	general		ordinary word	high
+bushel	unit		dry measure for paddy, rice, grain and coffee	high
+manfctrs	general		abbreviation of manufacturers in directories	medium
+gallons	unit		liquid measure	high
+sample	general		ordinary word	high
+factories	general		ordinary word; tea factories	high
+grow	general		ordinary word	high
+mang	ocr_noise		abbreviation fragment (manager, mango, Burmese name part)	medium
+eyes	general		ordinary word	high
+merchts	general		abbreviation of merchants in directories	medium
+product	general		ordinary word	high
+licenses	general		ordinary revenue word	high
+malaya	place		Malaya, Malay Peninsula	high
+latex	grade	htc:0015	liquid rubber tapped from Hevea, exported as latex	high
+deniya	land_use		Sinhala low-lying wet land, often paddy; also place-name suffix	medium
+encroachment	general		unauthorised occupation of Crown land; land-claim category	medium
+producing	general		ordinary word	high
+culture	general		ordinary word for cultivation or lab culture	high
+arrack	commodity		spirit distilled from coconut toddy; arrack rents and farms	high
+sowing	unit		paddy-land extent measured by bushels of seed sown	medium
+bushels	unit		plural of bushel, dry measure	high
+roxb	person		abbreviation of botanist William Roxburgh, botanical authority	high
+para	grade	htc:0015	Para rubber (Hevea brasiliensis); also Indian place-name element	medium
+yields	general		ordinary word	high
+packages	unit		packages used as a counting unit in trade returns	medium
+sown	general		ordinary word	high
+slaughter	general		ordinary word; slaughter-houses	high
+journ	ocr_noise		abbreviation of Journal in citations	medium
+cawnpore	place		Cawnpore (Kanpur), United Provinces, India	high
+news	general		ordinary word; newspaper titles	high
+pair	general		ordinary word; also a duty unit for pistols	medium
+solution	general		ordinary word	high
+shed	general		ordinary word; withering or drying shed	high
+hire	general		ordinary word	high
+drying	process	htc:0081	drying stage in tea and produce preparation	low
+bulk	general		ordinary word	high
+owita	land_use		Sinhala upland or high ground beside paddy fields, dry cultivation	high
+smooth	general		ordinary word	high
+proprs	general		abbreviation of proprietors in directories	medium
+coins	variant	htc:1334	coins, currency and bullion	medium
+mixture	general		ordinary word	high
+palms	general		ordinary word; palm trees, also a length measure	medium
+pound	unit		weight measure (lb)	high
+copra	variant	htc:doc_copperah	dried coconut kernel for oil expression	high
+output	general		ordinary word	high
+oval	general		ordinary word	high
+kuala	place		element of Malayan place-names, Kuala Lumpur and Kuala Pilah	medium
+retail	general		ordinary trade word	high
+cwts	unit		hundredweights, weight measure	high
+nitrogen	general		ordinary word; fertiliser element	high
+refuse	general		ordinary word; also refuse tea	medium
+feeding	general		ordinary word	high
+bullock	variant	htc:0215	draught ox for carts and transport	medium
+chain	general		ordinary word	high
+brick	variant	htc:0631	building brick	medium
+sundries	general		ordinary accounting word	high
+bought	general		ordinary word	high
+makers	general		ordinary word	high
+howrah	place		Howrah, Bengal, across the river from Calcutta	high
+pkgs	unit		abbreviation of packages used as a unit in trade returns	high
+washing	general		ordinary word	medium
+disp	ocr_noise		abbreviation of dispensary	medium
+belt	general		ordinary word	high
+washed	process	htc:0076	washing pulped coffee before drying to parchment	low
+cardamoms	variant	htc:doc_cardamom	plural of cardamom, Ceylon spice export	high
+shipped	general		ordinary trade word	high
+manuring	process		applying manure to plantation crops	medium
+eaten	general		ordinary word	high
+drink	general		ordinary word	high
+hole	general		ordinary word	high
+yielding	general		ordinary word	high
+locally	general		ordinary word	high
+perak	place		Perak, Malay state in the Federated Malay States	high
+merchandise	general		ordinary trade word	high
+finest	general		ordinary word; also a market quality term for tea	medium
+diet	general	 	ordinary word: food rations in jails and hospitals	high
+kurakkan	commodity	 	finger millet (Eleusine coracana), local dry grain crop	high
+suited	general	 	ordinary word	high
+cheap	general	 	ordinary word	high
+tied	general	 	ordinary word	high
+storage	general	 	ordinary word	high
+importation	general	 	ordinary word: act of importing	high
+staple	general	 	ordinary word: chief article or product	high
+coorg	place	 	district in South India; also a trade sort of Indian coffee	high
+produces	general	 	ordinary verb or plural of produce	high
+coat	general	 	ordinary word	high
+dozen	unit	 	count unit of twelve, e.g. eggs per dozen	medium
+agri	ocr_noise	 	abbreviation of agriculture or agricultural	high
+catalogue	general	 	ordinary word, including tea auction catalogues	high
+cocoanuts	variant	htc:0843	plural spelling of coconuts	high
+concrete	general	 	building material or ordinary adjective	high
+yielded	general	 	ordinary verb	high
+grenier	person	 	surname, e.g. J. H. Grenier, W. E. Grenier	high
+contrs	ocr_noise	 	abbreviation of contractors or controllers	high
+packing	general	 	ordinary word: packing cases, packing of goods	medium
+selangor	place	 	Malay state in the Federated Malay States	high
+mexico	place	 	country in North America	high
+burnt	general	 	ordinary word	high
+thickness	general	 	ordinary word	high
+dairy	general	 	dairy farm or milk business	medium
+lumpur	place	 	part of Kuala Lumpur, Malaya	high
+boiled	general	 	ordinary word, e.g. boiled linseed oil	high
+extensively	general	 	ordinary word	high
+dealer	general	 	ordinary word	high
+complexion	general	 	ordinary word in police descriptions	high
+consumed	general	 	ordinary word	high
+flesh	general	 	ordinary word: meat	high
+loose	general	 	ordinary word	high
+scrub	land_use	 	scrub jungle or scrubland, a land class in gazette land notices	medium
+weighing	general	 	ordinary word	high
+pairs	general	 	ordinary word	high
+brokers	general	 	produce brokers, auctioneers, intermediaries	medium
+collecting	general	 	ordinary word	high
+extracted	general	 	ordinary word	high
+fermentation	process	htc:0081	fermenting step in tea manufacture	medium
+theft	general	 	ordinary word	high
+resembling	general	 	ordinary word	high
+palmyra	commodity	 	palmyra palm (Borassus); fibre, rafters, fruit, toddy	high
+growers	general	 	ordinary word	high
+preparing	general	 	ordinary word	high
+caught	general	 	ordinary word	high
+pits	general	 	ordinary word: mining, clay or inoculation pits	high
+bales	unit	 	bale, a packing unit for cotton, coir, cloves	medium
+soluble	general	 	ordinary word	high
+preparations	general	 	ordinary word	high
+sarong	commodity	 	wrap-around cloth garment worn in Ceylon and Malaya	medium
+resembles	general	 	ordinary word	high
+buffaloes	commodity	 	water buffalo, livestock for ploughing and trade	medium
+curing	process	 	preserving fish, coffee or bark by drying and salting	medium
+wines	variant	htc:0269	plural of wine	high
+valorem	general	 	part of the phrase ad valorem (duty)	high
+egyptian	general	 	adjective, e.g. Anglo-Egyptian, Egyptian cotton	high
+fare	general	 	ordinary word: passenger fare	high
+cuts	general	 	ordinary word; sometimes a misreading of cwts	medium
+flavour	general	 	ordinary word, used of tea quality	high
+spinning	process	htc:0300	spinning of cotton or fibre into yarn	medium
+boiling	general	 	ordinary word	high
+syndicate	general	 	ordinary word: company or syndicate	high
+impts	ocr_noise	 	abbreviation of importers or imports	high
+plentiful	general	 	ordinary word	high
+eating	general	 	ordinary word	high
+maldiv	place	 	Maldive Islands	high
+sizes	general	 	ordinary word	high
+packed	general	 	ordinary word	high
+nyasaland	place	 	British protectorate in Central Africa (Malawi)	high
+marketing	general	 	ordinary word	high
+trop	ocr_noise	 	abbreviation of tropical	high
+assocn	ocr_noise	 	abbreviation of association	high
+banian	commodity	 	knitted cotton vest or undershirt; also banian tree	medium
+pods	grade	htc:0138	cacao pods, fruit bearing the cocoa beans	medium
+yala	land_use	htc:0164	minor paddy cultivation season (south-west monsoon); also Yala sanctuary	medium
+chenas	land_use	 	shifting slash-and-burn dry cultivation plots	high
+carved	general	 	ordinary word	high
+fodder	commodity	 	animal feed: cut grass, straw, fodder plants	medium
+grazing	land_use	 	pasture or grazing land for cattle	medium
+crepe	grade	htc:0142	crepe rubber, a sort of plantation rubber	high
+carbon	general	 	chemical element; ordinary word	high
+mangalore	place	 	port on the Malabar coast, India; known for tiles	high
+johore	place	 	Malay state south of the Federated Malay States	high
+producers	general	 	ordinary word	high
+edible	general	 	ordinary word	high
+handkerchief	general	 	ordinary cloth article	medium
+sheds	general	 	ordinary word	high
+feed	general	 	ordinary word	high
+bundles	unit	 	bundle, a count unit for illuk, staves, fibre	medium
+catch	general	 	ordinary word	high
+compounds	general	 	ordinary word	high
+larv	ocr_noise	 	fragment of larvae	high
+rings	general	 	ordinary word	high
+nests	commodity	 	edible birds' nests, a traded good	medium
+arabian	general	 	adjective: Arabian Sea, Arabian Peninsula	high
+exporters	general	 	ordinary word	high
+monopoly	general	 	ordinary word, e.g. salt monopoly	high
+knot	general	 	ordinary word	high
+agar	general	 	culture medium; also a place and a surname (Agar's Land)	low
+shipments	general	 	ordinary word	high
+choose	general	 	ordinary word	high
+scarce	general	 	ordinary word	high
+sungei	place	 	Malay for river, part of Malayan place and estate names	medium
+regtd	ocr_noise	 	abbreviation of registered	high
+reaped	general	 	ordinary word	high
+imptrs	ocr_noise	 	abbreviation of importers	high
+commsn	ocr_noise	 	abbreviation of commission	high
+chips	grade	htc:0460	cinnamon chips, low grade trimmings of cinnamon bark	medium
+arawa	land_use	 	Sinhala land-name element: adjoining strip or plot	medium
+pressing	general	 	ordinary word; also oil and cotton pressing	medium
+odour	general	 	ordinary word	high
+seller	general	 	ordinary word	high
+coinage	general	 	ordinary word: coins, currency	high
+tins	unit	 	tin container for motor spirit, biscuits, tea	medium
+stored	general	 	ordinary word	high
+loaded	general	 	ordinary word	high
+extraction	process	 	extracting oil, fibre or alkaloids from raw produce	medium
+analyses	general	 	ordinary word	high
+picked	general	 	ordinary word	high
+brand	general		trademark or make name on goods	high
+manufacturer	general		maker of goods	high
+godown	general		warehouse or storeroom, from Malay gadong	high
+dressing	general		ordinary word: dressing hair, stone, flour or wounds	high
+willd	person		abbreviation of Willdenow, botanical author	high
+liquors	general		alcoholic drinks; also the infusion in tea grading	medium
+package	unit		package or parcel used as a unit for customs dues	medium
+bullocks	variant	htc:0215	castrated oxen used as draught animals	medium
+chests	unit		tea chests; also treasury cash chests	medium
+distillation	process	htc:0697	distilling of arrack from coconut toddy	medium
+tannin	general		tanning substance measured in barks and tea	medium
+shoe	general		footwear; shoemaking trade	high
+lined	general		ordinary word; also marking a clearing for planting	medium
+horn	variant	htc:0280	animal horn traded as a product	medium
+farming	general		farming of tax rents, or dairy farming	medium
+ounce	unit		unit of weight	high
+bankshall	place		Bankshall Street and harbour warehouse area, Colombo and Calcutta	medium
+pasture	land_use		grazing land recorded in land returns	high
+fold	general		ordinary word	high
+perghs	place		abbreviation of 24-Parganas district, Bengal	high
+quarries	general		stone or mineral workings	medium
+kerosine	variant	htc:0840	kerosene oil	high
+mart	general		market	high
+cannanore	place		Malabar coast port, India; also Cannanore cloth	high
+harvested	general		ordinary word	high
+rollers	process		rolling machines for tea leaf and rubber crepe	medium
+fares	general		passenger fares	high
+scarlet	general		colour	high
+fragments	general		ordinary word	high
+maker	general		ordinary word	high
+pelas	unit		Sinhalese dry and land measure, one tenth of an amunam	high
+ounces	unit		unit of weight	high
+exportation	general		ordinary trade word	high
+barque	general		type of sailing ship	high
+poonac	variant	htc:0166	oil cake left after pressing coconut or other oilseed	high
+jack	commodity		jack fruit; mostly a personal name in the passages	low
+wears	general		ordinary word	high
+mould	general		fungus or soil	high
+plantains	variant	htc:doc_plantain	plantain fruit	high
+royle	person		J. F. Royle, botanist; other persons	high
+phosphoric	general		phosphoric acid in soils and fertilizers	medium
+beetle	pest_disease		insect pests of tea and coffee	medium
+negapatam	place		Coromandel coast port, South India	high
+hungary	place		European country	high
+liberian	grade	htc:0076	Liberian coffee variety	high
+roller	process		rolling machine for tea leaf; also road roller	medium
+acids	general		chemicals	high
+pikuls	unit		picul, Malay and Chinese weight of about 133 lb	high
+cooking	general		ordinary word	high
+trunks	general		tree stems or travel boxes	high
+fibrous	general		ordinary adjective	high
+heated	general		ordinary word	high
+ploughing	process	htc:0164	ploughing paddy fields	medium
+jaggery	commodity		coarse palm or cane sugar	high
+vine	general		betel vine, grape vine, street name	low
+wearing	general		ordinary word, as in wearing apparel	high
+facty	ocr_noise		abbreviation of factory	high
+lorries	general		motor lorries	high
+maunds	unit		Indian weight unit	high
+dung	variant	htc:0448	cattle dung used as manure	medium
+stealing	general		theft, including cattle stealing	high
+gums	variant	htc:1903	gums and resins; also gums of the mouth	low
+rinderpest	pest_disease	htc:0027	cattle plague	high
+frazer	person		surname; Gordon Frazer & Co.	high
+threshing	process	htc:0164	threshing paddy	high
+knives	general		cutlery and tools	high
+borer	pest_disease		boring insect pest of crops	medium
+dunlop	person		surname; Dunlop Rubber Company	medium
+reefs	general		coral, sand or gold reefs	high
+tion	ocr_noise		word fragment from hyphenation	high
+mers	ocr_noise		fragment; French mers or reformers	high
+balls	general		balls of opium or rubber; sports balls	low
+manured	general		ordinary farming word	medium
+presses	general		presses for cotton, printing and rubber	medium
+drums	unit		drum containers for oil and spirits	medium
+ukkurala	person		Sinhalese personal name	high
+kilos	unit		kilogram	high
+layers	general		ordinary word	high
+tile	general		roofing tile, brick and tile works	high
+harvesting	general		gathering a crop	medium
+sanscrit	general		Sanskrit language	high
+voigt	person		surname	high
+cups	general		ordinary word	high
+doses	general		medicine doses	high
+kapurala	person		Sinhalese name and title of a temple priest	medium
+moustaches	general		ordinary word	high
+particles	general		ordinary word	high
+coats	general		clothing or layers	high
+abound	general		ordinary word	high
+blossom	general		ordinary word	high
+globose	general		botanical description: round	high
+lahas	unit		Sinhalese dry measure, one tenth of a pela	high
+quotations	general		price quotations	high
+producer	general		ordinary word	high
+woven	general		ordinary word	high
+petrol	variant	htc:1684	motor spirit, petrol	high
+ginning	process	htc:0141	separating cotton lint from seed	high
+bukit	place		Malay word for hill, used in Malayan place names	high
+kende	place		Kende korale, Anuradhapura District	high
+picking	process		picking a crop such as cotton, or caterpillars	medium
+string	general		ordinary word	high
+thrive	general		ordinary word	high
+banana	variant	htc:1326	banana fruit	high
+utilisation	general		ordinary word	high
+outturn	general		output or yield of a crop or works	medium
+gals	unit		abbreviation of gallons	high
+kernel	grade	htc:0843	coconut kernel or meat	medium
+ovoid	general		botanical description: egg-shaped	high
+mortar	general		building mortar or pestle and mortar	high
+umbrella	general		ordinary item	high
+foundry	general		metal casting works	high
+paints	variant	htc:1339	paints and colours	high
+requisites	general		ordinary word	high
+sellers	general		ordinary word	high
+whitewashing	general		ordinary building work	high
+pekoe	grade	htc:0081	grade of tea leaf	high
+beside	general		ordinary word	high
+mixing	general		ordinary word; also rubber compound mixing	high
+cont	ocr_noise		abbreviation of continued	high
+colliery	general		coal mine	high
+regd	general		abbreviation of "registered" (registered office, registered post)	high
+groves	general		groves of trees, including coconut, cocoa and cinchona groves	high
+ingredients	general		ordinary word for the parts of a mixture	high
+comb	general		hair comb; also part of an estate name, Combwood	medium
+mfrs	general		abbreviation of "manufacturers"	high
+furnishes	general		verb meaning supplies or provides	high
+trespass	general		used in "cattle trespass", a legal offence	high
+himalayan	place		the Himalaya region of northern India	high
+menikrala	person		Sinhalese personal name	high
+polished	general		ordinary word; also used of polished and unpolished rice	medium
+aromatic	general		ordinary adjective meaning fragrant	high
+exptrs	general		abbreviation of "exporters" in trade directories	high
+rattan	variant	htc:1143	rattan cane, creeper and rattan work	medium
+stall	general		market stall or stable stall	high
+crushed	general		ordinary word; also used of crushed sugar and crushed gold ore	medium
+portland	variant	htc:0540	Portland cement; sometimes the port of Portland	medium
+lining	process		lining out ground before planting; also paper lining for tea chests	medium
+clusters	general		ordinary word for groups or bunches	high
+maund	unit		Indian weight of 40 seers, about 82 lb	high
+kankanange	person		Sinhalese family name	high
+gunny	variant	htc:0825	jute sacking cloth and gunny bags	medium
+schooner	general		type of sailing vessel	high
+fabrics	general		textile goods in general	high
+celled	general		descriptive word, as in two-celled or round-celled	high
+heap	general		ordinary word; also used for heaped measures of grain	medium
+cooked	general		ordinary word for prepared food	high
+supplrs	general		abbreviation of "suppliers"	high
+fermented	process	htc:0081	tea leaf fermentation stage; also fermented toddy	medium
+waist	general		ordinary word; waist cloths	high
+breeds	general		ordinary word for livestock breeds	high
+crushing	general		ordinary word; bone-crushing mills and ore crushing	medium
+earthen	general		ordinary word for clay or earthenware	high
+rufous	general		reddish-brown colour, used in natural history	high
+rust	pest_disease		fungal disease, e.g. red rust of tea, rust of wheat	medium
+massive	general		ordinary adjective	high
+aswedduma	land_use	htc:0164	newly made or reclaimed paddy field land	high
+basic	general		ordinary word; also in "basic slag" fertilizer	high
+fragrant	general		ordinary adjective	high
+satinwood	commodity		Ceylon satinwood timber (Chloroxylon swietenia)	high
+roofs	general		ordinary word; one reading is probably a misreading of "roes"	medium
+tire	general		mostly tyre; one passage may mean curd	medium
+batu	place		Malay place-name element, e.g. Batu Caves, Batu Estate	medium
+kidderpore	place		Calcutta district with the docks and tea warehouses	high
+manurial	general		adjective about manuring	high
+hose	general		water hose; also a surname	high
+amazon	place		the Amazon river region of South America	high
+disinfectants	variant	htc:0592	chemical disinfectants, a customs class	low
+ruby	variant	htc:1034	ruby gemstone from Ceylon gem gravels	medium
+manbhum	place		district in Bengal or Bihar, India	high
+meals	general		ordinary word for meals or rations	high
+wattle	general		wattle and daub building; also black wattle timber	low
+mules	variant	htc:0277	mules, used as transport animals	medium
+color	general		ordinary word	high
+wares	general		goods in general	high
+heaps	general		ordinary word	high
+moth	general		mixed: place name, aircraft name and insects	low
+draught	general		ship draught or draught animals	high
+fertilisers	variant	htc:0854	artificial manures	high
+carpet	general		ordinary word in mixed senses	medium
+yams	variant	htc:doc_yam	yam tubers grown as a food crop	high
+mycologist	general		fungus scientist on agricultural staff	high
+herds	general		ordinary word for groups of animals	high
+strips	general		ordinary word; strips of rubber and of metal	high
+urine	general		ordinary word	high
+bundle	unit		bundle as a unit for shooks, sticks and so on	medium
+manufactories	general		factories	high
+loads	unit		head loads and cart loads used as units	medium
+arecanut	variant	htc:doc_betel_nut	areca nut, chewed with betel	high
+tough	general		ordinary adjective; also a surname	high
+drops	general		ordinary word	high
+preserving	general		ordinary word	high
+grained	general		describes the grain of wood or rock	high
+scented	general		ordinary adjective; also scented teas	medium
+squares	grade	htc:0216	squared timber logs, a timber trade sort	medium
+cigar	variant	htc:0160	cigars and cigar tobacco	medium
+foodstuffs	general		food in general	high
+bharat	place		India; Sanskrit name in titles	low
+powdered	general		ordinary adjective	high
+expts	general		abbreviation of "exports" or "experiments"	high
+rubies	variant	htc:1034	ruby gems	high
+coagulation	process	htc:0015	setting latex into rubber coagulum	high
+quart	unit		liquid and dry measure	high
+chintz	variant	htc:0480	printed cotton cloth	high
+paulo	place		São Paulo or St. Paul; also a personal name	medium
+tata	body		Tata firm of Bombay	medium
+founders	general		ordinary word; founders' shares, metal founders	high
+bred	general		ordinary word	high
+poisons	general		ordinary word	high
+eppawala	place		korale and village in Nuwarakalawiya, North-Central Province	high
+tyre	variant	htc:0192	rubber tyres, a rubber manufacture	medium
+cask	unit		cask, a container and toll unit	high
+insoluble	general		chemical adjective	high
+consumers	general		ordinary word	high
+parchment	grade	htc:0076	parchment coffee, before peeling	high
+locks	general		door locks, canal locks or hair	high
+stalls	general		market stalls or animal stalls	high
+klang	place		town and river in Selangor, Malaya	high
+boutiques	general		small roadside shops in Ceylon	high
+converting	general		ordinary verb	high
+maleal	general		abbreviation for Malayalam in plant-name lists	medium
+vouchers	general		ordinary word; also cattle vouchers	high
+procurable	general		ordinary adjective	high
+seer	unit		Indian weight unit; also the seer fish	medium
+venezuela	place		country in South America	high
+porto	place		place-name element: Porto Novo, Porto Rico	medium
+atmaga	land_use		Sinhalese element in land-plot names, meaning unclear	low
+grinding	general		ordinary word	high
+saloon	general		ordinary word	high
+butchers	general		ordinary word	high
+abounds	general		ordinary verb	high
+veluppillai	person		Tamil personal name	high
+laden	general		loaded; also a surname	high
+indust	general		abbreviation of "industrial" or "industry"	high
+stray	general		ordinary word; stray cattle	high
+kadawat	place		Kadawat korale, Nuwaragam palata, North-Central Province	high
+gamarala	person		Sinhalese village-headman title used in names	medium
+trays	process	htc:0081	tea withering trays, among other uses	low
+infusion	general		ordinary word; also a tea or medicine infusion	high
+tint	general		ordinary word for a colour shade	high
+transporting	general		ordinary verb	high
+mexican	general		adjective; Mexican dollars, Mexican sisal, Mexican loan	medium
+tipped	general		ordinary verb; once used for tea bush top-pruning	medium
+textiles	general		broad tariff and industry category of woven goods	high
+slaughtered	general		ordinary verb; cattle killed for meat	high
+substitutes	general		ordinary word; replacements for people or materials	high
+silica	general		mineral constituent of sand, soil and manure analyses	medium
+budded	process	htc:0142	budgrafting of rubber stumps; budded planting material	medium
+transplanting	process		moving seedlings from nursery to field (tea, paddy)	medium
+libraries	general		ordinary word	high
+utensils	general		household or cooking vessels, general goods	high
+culti	ocr_noise		hyphenation fragment of cultivate or cultivation	medium
+dirt	general		ordinary word	high
+lachams	unit		Jaffna land measure, extent sown with varagu	high
+caterpillar	pest_disease		caterpillar pests of tea and paddy	high
+alkaloids	grade	htc:0199	cinchona bark alkaloids, quinine and mixed alkaloids	low
+milling	process		milling of paddy, sugar, flour and minerals	medium
+morocco	place		Morocco, North Africa; also morocco leather binding	medium
+blossoms	general		flowers of trees and crops	high
+shirt	general		article of clothing	high
+crystalline	general		descriptive adjective, mineral or chemical form	high
+halt	general		ordinary word; also fragment of a place name	high
+medals	general		ordinary word	high
+attacking	general		ordinary verb	high
+tires	general		wheel tyres for carts and motors	high
+merino	grade	htc:0021	fine wool breed and merino cloth or yarn	medium
+consignments	general		shipments of goods, commercial term	high
+saffragam	place		Sabaragamuwa, Ratnapura district, Ceylon	high
+yarns	general		generic spun thread, cotton yarns etc.	medium
+gingelly	variant	htc:doc_sesame	sesame seed and oil; gingelly poonac	high
+silky	general		adjective; silky oak, silky muslin	high
+carving	general		woodwork and ornament craft	high
+arecanuts	variant	htc:doc_betel_nut	areca or betel nuts, major Ceylon export	high
+rangalla	place		planting district near Kandy, Central Province	high
+buff	general		colour adjective; also OCR fragment of buffaloes	medium
+padi	variant	htc:0701	paddy, rice in the husk	high
+decayed	general		ordinary adjective	high
+corrugated	general		corrugated iron sheeting	high
+manfctg	ocr_noise		directory abbreviation for manufacturing	high
+bale	unit		package unit for cinnamon, cotton, piece goods	high
+expose	general		ordinary verb	high
+kanadara	place		Kanadara korale, Nuwaragam palata, Anuradhapura District	high
+kalagam	place		Kalagam palata and korale, Anuradhapura District	high
+ipoh	place		town in Perak, Federated Malay States	high
+bunches	unit		counting unit for plantains or bananas	medium
+nitrogenous	general		chemical adjective; nitrogenous manures	high
+mangrove	commodity		coastal tree; tanning bark, timber and fuel	medium
+tellicherry	place		port on the Malabar coast, Madras Presidency	high
+beverage	general		ordinary word	high
+ripening	general		ordinary verb for crops maturing	high
+catching	general		ordinary verb; fishing or elephant catching	high
+collieries	general		coal mines	high
+stained	general		ordinary adjective	high
+constituent	general		ordinary word	high
+refining	process		refining of oil, sugar, metals	medium
+appurala	person		Sinhalese personal name in land lists	high
+dish	general		ordinary household item	high
+adulterated	general		ordinary adjective, mixed with impurities	high
+kitul	variant	htc:doc_kittool_fibre	kitul palm (Caryota urens) fibre, also jaggery and sago	high
+furnace	general		ordinary word	high
+kadur	place		coffee district in Mysore State	high
+keys	general		ordinary hardware	high
+godowns	general		warehouses or storerooms	high
+parel	place		district of Bombay, veterinary college	high
+rubbed	general		ordinary verb	high
+astringent	general		taste or medicinal property adjective	high
+chanks	variant	htc:0294	chank shells (Turbinella) fished in the Gulf of Mannar	medium
+whisky	variant	htc:0068	whisky spirit	high
+grading	process		sorting produce by quality (plumbago, tea)	medium
+hackery	general		bullock cart	medium
+coaches	general		carriages and railway coaches	high
+suppliers	general		ordinary word; also labour-supplying kanganies	high
+flourish	general		ordinary verb	high
+slab	general		ordinary word; occasionally a crude rubber form	medium
+rafters	general		roof timbers; palmyra rafters exported	medium
+grams	unit		metric weight, mixed with gram pulses	low
+rosmead	place		Rosmead Place, Colombo; also South Africa	high
+ploughs	general		agricultural implements	high
+prized	general		ordinary verb	high
+shawl	general		article of clothing	high
+monograph	general		ordinary word	high
+electro	ocr_noise		prefix fragment (electro-therapeutic etc.)	high
+adulteration	general		ordinary word	high
+blasting	general		use of explosives; blasting powder	high
+beet	variant	htc:0776	beet sugar	medium
+milla	commodity		Ceylon timber tree, Vitex altissima	high
+poisoning	general		ordinary word	high
+piers	general		landing jetties or bridge supports	high
+reaping	process		harvesting crops, especially paddy	medium
+clays	variant	htc:1451	clay deposits and ceramic clays	medium
+tomentosa	general		botanical species epithet	medium
+exporting	general		ordinary verb	high
+thorny	general		ordinary adjective; thorny jungle in land lists	high
+delicious	general		ordinary adjective	high
+grower	general		ordinary word	high
+ptnrs	ocr_noise		directory abbreviation for partners	high
+mirzapur	place		town in United Provinces, India; also ship name	high
+thriving	general		ordinary adjective	high
+impurities	general		ordinary word	high
+decreases	general		ordinary word	high
+ohio	place		US state	high
+reared	general		ordinary verb	high
+feeds	general		ordinary verb	high
+flannel	variant	htc:1289	woollen flannel cloth	high
+bogahahena	place		Sinhalese land or chena name in land lists	medium
+calcareous	general		geological adjective, lime-bearing	high
+jakwood	commodity		jak timber (Artocarpus) for planks and furniture	high
+hammers	general		tools	high
+canker	pest_disease		bark canker disease of rubber, coffee, cinchona	high
+solutions	general		ordinary word	high
+hazaribagh	place		district in Chota Nagpur, Bihar, India	high
+pela	unit		Sinhalese grain measure and sowing extent	high
+manu	ocr_noise		hyphenation fragment of manufactured; also personal name	high
+cutters	general		occupations and machines (grass-cutters, gem cutters)	high
+magnetic	general		ordinary adjective	high
+palu	commodity		Ceylon timber tree, Manilkara hexandra	high
+fabric	general		ordinary word	high
+refunds	general		ordinary word	high
+stigma	general		ordinary word; also flower part	high
+hooks	general		ordinary hardware; fish hooks	high
+byculla	place		district of Bombay	high
+quarts	unit		Imperial liquid and dry measure; one laha equals four quarts	high
+horsburgh	person		Surname, e.g. Hon. Benjamin Horsburgh, Ceylon official	high
+bangles	commodity		Glass, chank-shell or tortoiseshell bracelets, imported and made locally	medium
+yorkshire	place		English county; also appears in regiment and railway names	high
+sapphire	grade	htc:1034	Ceylon gemstone, a sort of unset precious stone	medium
+kumbura	land_use	htc:0164	Sinhalese word for a paddy field	high
+tonic	general		Medicinal or beverage tonic, such as tonic waters	medium
+storing	general		Ordinary verb for keeping cargo, water or bark	high
+cabbage	commodity		Garden vegetable grown from imported seed	medium
+seeded	general		Botanical or agricultural adjective, as in sown or bearing seeds	high
+gintupitiya	place		Street and market in Colombo	high
+clove	variant	htc:0573	Clove spice, also oil of clove	high
+pilotage	general		Harbour pilot service and its charges	high
+virginia	place		US state; also a sweet potato or groundnut variety and estate name	low
+interplanted	land_use		Crops planted between others, e.g. tea with rubber	high
+sacks	unit		Bags used to pack rice, fibre and other produce	medium
+edged	general		Ordinary adjective meaning bordered	high
+commercially	general		Ordinary adverb	high
+fats	general		Generic customs heading for oils, fats and greases	medium
+rind	general		Outer skin of fruit or bark	high
+pills	general		Medicinal pills, such as patent medicines	medium
+crotalaria	commodity		Sunn hemp, a fibre plant and green manure	medium
+jars	unit		Earthenware containers for liquor, pickled fish and other goods	medium
+shaved	process	htc:0199	Shaving cinchona bark (Moens' method); also scraping rubber off trees	low
+auctions	general		Public sales of produce or goods	high
+admixture	general		Ordinary noun meaning a mixture	high
+desiccated	grade	htc:0843	Desiccated coconut, dried shredded kernel exported from Ceylon	high
+renewing	general		Ordinary verb for repairing or replacing	high
+bunch	unit		Unit for selling plantains	medium
+insecticides	general		Pest-control chemicals, a customs heading	medium
+ralli	body		Ralli Brothers, merchant firm	high
+dwarf	general		Adjective, as in a dwarf wall or dwarf variety	high
+musa	variant	htc:1326	Banana genus; but most passages show it as a Malay personal name	low
+rica	place		Fragment of Costa Rica	high
+amunams	unit		Sinhalese paddy sowing-extent and dry measure (plural)	high
+amuna	unit		Paddy sowing-extent measure; also an irrigation dam and place name	medium
+pint	unit		Imperial liquid measure	high
+lint	grade	htc:0141	Ginned cotton fibre	high
+uniforms	general		Official clothing	high
+bamber	person		M. Kelway Bamber, Government Agricultural Chemist, Ceylon	high
+shaughnessy	person		O'Shaughnessy, a surname	high
+derris	commodity		Derris root, a plant source of insecticide	high
+alumina	commodity		Aluminium oxide, both a chemical and a soil constituent	medium
+thatch	general		Roofing of leaves, cadjan or straw	medium
+alkaline	general		Chemical adjective	high
+cube	unit		Measure of 100 cubic feet for road metal or brickwork	medium
+boil	general		Verb, and the name of a skin ailment	high
+strings	general		Cords or strings, e.g. coir strings or instrument strings	medium
+cabook	commodity		Laterite building stone quarried in Ceylon, subject to royalty	high
+fertiliser	variant	htc:0854	Fertilizer or manure	high
+bhang	commodity		Hemp drug, licensed for sale with opium	high
+paved	general		Ordinary adjective	high
+shippers	general		Exporting merchants	high
+lays	general		Ordinary verb; also part of the estate name St. Lays	high
+distilleries	general		Arrack or citronella distilling works	medium
+tamblegam	place		Bay and pattu in Trincomalee District	high
+manufactory	general		Factory	high
+maram	general		Tamil word for tree; also an Indian place name	medium
+extracting	general		Ordinary verb	high
+talipot	commodity		Talipot palm (Corypha), used for leaves and pith food	high
+preserves	variant	htc:1107	Jams, jellies and fruit preserves	medium
+ripen	general		Ordinary verb	high
+murrain	pest_disease	htc:0027	Contagious cattle disease in Ceylon	high
+seams	general		Coal seams or sewing seams	high
+candle	variant	htc:0148	Candles or candle-making	medium
+longifolia	ocr_noise		Species name fragment, e.g. Bassia longifolia (illupai)	medium
+kirinda	place		Coastal village and salt store in Hambantota District	high
+indiarubber	variant	htc:0142	India rubber	high
+vated	ocr_noise		Fragment of the hyphenated word "Culti-vated"	high
+decaying	general		Ordinary adjective	high
+silks	variant	htc:1309	Silk goods and piece goods	medium
+smelting	general		Metal ore processing	high
+importer	general		Import merchant	high
+engng	ocr_noise		Abbreviation for engineering	high
+ponies	variant	htc:0005	Small horses	medium
+orientalis	ocr_noise		Botanical species name fragment	medium
+combs	general		Horn or toilet combs, a manufactured article	medium
+pineapples	commodity		Tropical fruit, also tried as a fibre source	high
+replanting	process	htc:0142	Replanting rubber; a replanting cess was levied	medium
+crooked	general		Ordinary adjective	high
+coined	general		Ordinary adjective, as in coined metal	high
+launches	general		Small harbour boats	high
+laterite	commodity		Ferruginous clay rock used for building; compare cabook	medium
+masons	general		Building trade workers	high
+kaluwella	place		Area of Galle with a slaughter-house and market	high
+merch	ocr_noise		Abbreviation for merchant	high
+fermenting	process	htc:0081	Oxidation stage in tea manufacture; also used for cacao	high
+ambulance	general		Medical transport service	high
+commn	ocr_noise		Abbreviation for commission	high
+ferruginous	general		Iron-bearing, said of soils	high
+begg	person		Surname, e.g. firm Begg, Roberts & Co.	medium
+rearing	general		Raising plants, animals or children	high
+arracan	place		Arakan coast of Burma	high
+coagulated	process	htc:0142	Latex set into rubber	high
+decoction	general		Liquid extract made by boiling	high
+diospyros	variant	htc:1134	Ebony genus (kaluwara)	medium
+exposing	general		Ordinary verb	high
+cleghorn	person		Surname, e.g. botanist Hugh Cleghorn	high
+varaku	commodity		Tamil name for kodo millet (Paspalum), a dry grain crop	high
+garnet	grade	htc:1034	Ceylon gemstone, including cinnamon-stone	high
+sour	general		Ordinary adjective	high
+chunam	variant	htc:0348	Lime from shells or coral for building and betel	medium
+cutter	general		Tailor, boat or cutting machine	high
+dartonfield	body		Rubber estate at Agalawatte, Kalutara District	high
+bulbs	variant	htc:0198	Plant bulbs for horticulture	medium
+wrapped	general		Ordinary verb	high
+sugarcane	commodity		Sugar cane plant and crop	high
+perfume	variant	htc:0823	Perfumery	medium
+kurunies	unit		Sinhalese dry measure (plural of kuruni)	high
+flooring	general		Building floor material	high
+curries	general		Cooked dishes	medium
+bowl	general		Vessel	high
+chank	grade	htc:0294	Sacred conch shell fished off Jaffna and Mannar	high
+badges	general		Insignia	high
+kotagiri	place		Nilgiri hill station in South India	high
+varnishes	variant	htc:1902	Varnish	medium
+dishes	general		Plates or prepared foods	high
+corundum	commodity		Mineral and abrasive; ruby and sapphire are varieties of it	high
+coaching	general		Railway passenger and parcels traffic	high
+transl	ocr_noise		Abbreviation for translator or translated	high
+gaha	general		Sinhala for 'tree'; used in plant names (Rita gaha) and place names	medium
+chettu	general		Telugu for 'tree/plant' in plant names; also part of a surname	medium
+marketable	general		ordinary adjective, 'saleable'	high
+shree	general		Indian honorific prefix in firm, ship and personal names	high
+suppl	ocr_noise		abbreviation of 'supplier' or 'supplement'	high
+millers	body		Millers Ltd, Colombo stores firm; also flour millers	medium
+ordy	ocr_noise		abbreviation of 'ordinary' (shares)	high
+vault	general		arched chamber or strongroom	high
+anon	general		'anonymous' or archaic 'soon'	high
+drapery	commodity		cloth and textile retail goods as a trade category	medium
+upland	grade	htc:0141	Upland cotton, an American short-staple trade grade	medium
+shirts	variant	htc:0177	garments in apparel import returns	medium
+superphosphate	commodity		phosphatic chemical fertiliser imported for estates	high
+pith	commodity		sola pith used for hats and artificial flowers	low
+perforated	general		ordinary adjective, 'pierced with holes'	high
+mundakayam	place		planting district in Travancore, South India	high
+shark	grade	htc:0752	shark fish; fins and skins exported to China	medium
+slaughtering	process	htc:0027	killing cattle for meat; municipal slaughtering fees	medium
+receptacles	general		containers in general	high
+diving	process	htc:1315	diving for pearl oysters; diving gear hire	medium
+uncult	land_use		abbreviation for uncultivated estate acreage in directories	high
+grande	general		in place names (Rio Grande) and species epithets	medium
+traps	general		traps for pests, fish or rats	medium
+mined	general		past tense of 'mine', 'extracted'	high
+sorting	general		sorting of goods, mail or materials	medium
+ests	ocr_noise		abbreviation of 'estates'	high
+bladder	general		body organ; gall-bladder, bladder-wrack	high
+reclaimed	grade	htc:0015	reclaimed rubber; also reclaimed land	medium
+magnesium	commodity		mineral element and fertiliser nutrient	low
+nilambe	place		planting district near Deltota, Kandy	high
+scraped	process	htc:0199	scraping cinchona bark during harvest; also scraped roots	medium
+hammer	general		tool; also an auctioneer's hammer	high
+interspersed	general		ordinary verb, 'scattered among'	high
+freshly	general		ordinary adverb	high
+medicinally	general		ordinary adverb	high
+slag	commodity		basic slag, a phosphatic manure from steelmaking	high
+balata	commodity		gutta-like gum from Mimusops balata	high
+rubble	grade	htc:0205	rough broken stone used for building	medium
+tape	general		tape and webbing; tape worm	medium
+adhering	general		ordinary verb, 'sticking to'	high
+woolly	general		ordinary adjective; woolly aphis	high
+periodicals	general		journals and magazines	high
+wheeled	general		ordinary adjective or verb	high
+barter	general		exchange of goods in kind; also a surname	high
+shahabad	place		district in Bihar, India	high
+amunam	unit		Sinhalese dry measure of paddy; also sowing extent	high
+freights	general		shipping charges	high
+lansdowne	body		estate and rubber company name; also Lord Lansdowne	medium
+tray	general		flat container; tea trays, withering trays	medium
+ingredient	general		ordinary noun	high
+dioxide	general		chemical term (carbon or manganese dioxide)	high
+suna	person		Tamil Chetty initial in names; also a Gujarati name for sunn hemp	medium
+mutur	place		town and division in Trincomalee District	high
+plum	variant	htc:1014	plum fruit; passages are mixed (Plum Mill, hog plum)	low
+livestock	general		farm animals in general	high
+alleppey	place		port in Travancore, South India	high
+incisions	process		tapping cuts in rubber trees or opium capsules	medium
+lagoons	general		coastal lagoons, used for fishing and salt	medium
+rotten	general		ordinary adjective	high
+seremban	place		town in Negri Sembilan, Malaya	high
+melted	general		ordinary verb	high
+suppls	ocr_noise		abbreviation of 'suppliers' or 'supplements'	high
+picul	unit		Malay/Chinese weight of 133⅓ lb	high
+kilns	process		lime, brick and tile kilns for burning	medium
+darkish	general		colour descriptor	high
+prdts	ocr_noise		abbreviation of 'products' in estate directories	high
+decomposed	general		ordinary adjective	high
+thefts	general		crime of stealing; produce thefts	high
+nail	variant	htc:0879	iron nails; rod and nail rod imports	low
+aroma	general		tea quality descriptor	medium
+enamel	general		glaze or coating; enamelware	low
+hectares	unit		metric land area measure	high
+cossipore	place		suburb of Calcutta	high
+brands	general		trade marks	high
+sunn	commodity		sunn hemp fibre, Crotalaria juncea	high
+vulcanisation	process	htc:0015	curing rubber with sulphur	high
+juices	general		plant sap or fruit juices	high
+alcoholic	general		ordinary adjective	high
+papua	place		Territory of Papua, New Guinea	high
+stacked	general		ordinary verb	high
+mahahena	place		Sinhala land parcel name ('great chena') in gazette lot lists	medium
+hackeries	variant	htc:0768	bullock carts let for hire, taxed in Ceylon	medium
+compost	variant	htc:0448	compost manure applied to estates	medium
+grafting	process		plant propagation for cinchona, coffee and rubber	high
+importations	general		imports	high
+porativu	place		pattu (division) in Batticaloa District	high
+neatly	general		ordinary adverb	high
+cheek	general		body part; also a surname	high
+climber	process	htc:0843	coconut climber, worker who climbs palms for nuts or toddy	medium
+consistency	general		ordinary noun	high
+smiths	general		metalworkers; goldsmiths and silversmiths	high
+alloys	general		metal mixtures	medium
+greaves	person		surname; firm Greaves Cotton & Co	medium
+nicotine	commodity		tobacco alkaloid used as an insecticide	medium
+duck	general		poultry bird or cotton duck cloth; ambiguous	low
+hora	variant	htc:doc_gurjun	Ceylon gurjun timber tree, Dipterocarpus zeylanicus	medium
+artocarpus	commodity		botanical genus of jak, del and breadfruit timbers	low
+pints	unit		imperial capacity measure	high
+dusting	process	htc:0081	applying insecticide dust to tea bushes	low
+wannihami	person		Sinhalese personal name	high
+palish	general		colour descriptor used for rubber grades	medium
+pikul	unit		variant spelling of picul, 133⅓ lb	high
+intrinsic	general		ordinary adjective	high
+shale	commodity		bituminous shale, a source of mineral oil	medium
+calico	grade	htc:0159	plain cotton cloth	medium
+marshes	general		wetlands	high
+kapuruhami	person		Sinhalese personal name	high
+asses	variant	htc:0277	donkeys, live animals imported and tolled	medium
+ramie	variant	htc:doc_rhea	ramie/rhea fibre, Boehmeria nivea	high
+depots	general		storage stations	high
+tuft	general		bunch of hairs or leaves; also a surname	high
+riddell	person		surname	high
+screens	general		screens and sieves; Stevenson screens	high
+soaked	general		ordinary verb	high
+encroached	general		unlawful occupation of Crown land	high
+flourishes	general		ordinary verb	high
+impt	ocr_noise		abbreviation of 'import' or 'imprimit'	high
+peirce	body		Peirce Leslie & Co, South India agency firm	high
+expt	ocr_noise		abbreviation of 'experiment' or 'export'	high
+shalimar	body		estate, house and ship name	low
+glasses	general	htc:0391	glassware, looking-glasses and watch glasses; not a commodity term	medium
+earrings	general		jewellery item listed in stolen property lists	high
+globular	general		descriptive adjective, round in shape	high
+tufts	general		descriptive botanical or zoological term	high
+abaran	person		Sinhalese personal name (Abaran)	high
+industr	ocr_noise		abbreviation of industrial or industry	high
+button	general		ordinary word: button, fastener, button factory	medium
+chili	place		mostly Chile in South America; occasionally chilli	low
+fulvous	general		colour adjective, tawny	high
+transhipment	general		shipping term for cargo moved between vessels	high
+hatched	general		ordinary verb, eggs hatching	high
+cadjan	commodity		plaited coconut-palm leaf used for thatching and walls	high
+pasturage	land_use		grazing or pasture land	medium
+waterproof	general		descriptive adjective	high
+unripe	general		descriptive adjective for fruit or crop	high
+drams	unit		apothecaries' or avoirdupois weight unit	high
+dundee	place		Dundee, Scotland, port and jute centre	high
+phytophthora	pest_disease		fungal disease genus of rubber, cacao and tobacco	high
+forks	general		tableware or digging implements	high
+carbonic	general		chemical adjective, as in carbonic acid	high
+netting	general		wire or fibre netting	high
+metall	ocr_noise		German word or abbreviation for metal or metallurgical	high
+tablets	general		tablets of soap or medicine	high
+collars	general		clothing or dog collars	high
+branchlets	general		botanical descriptive term	high
+pice	unit		small Indian and Ceylon copper coin	high
+deteriorated	general		ordinary verb	high
+champaran	place		district in Bihar, India	high
+protein	general		nutritional or chemical term	high
+jharia	place		coalfield town in Bihar, India	high
+handful	general		ordinary word	high
+stocked	general		ordinary verb	high
+ferment	process	htc:0081	fermenting rolled tea leaf in manufacture	medium
+cropped	general		ordinary verb	high
+cats	general		animals; also part of "cats' eyes" gem	medium
+stove	general		heating or cooking appliance	high
+badderala	person		Sinhalese personal name	high
+silversmiths	general		craft occupation	high
+sapphires	variant	htc:1034	Ceylon gemstone mined in gem pits	medium
+reise	general		German word "journey" in book titles	medium
+coarser	general		comparative adjective	high
+cartridges	variant	htc:1299	small arms ammunition	medium
+trough	general		ordinary word for a channel or vessel	high
+swadeshi	general		Indian self-sufficiency movement; used in firm names	high
+soaps	variant	htc:0094	plural of soap	high
+chewing	grade	htc:0128	Jaffna chewing tobacco, a trade sort	medium
+emulsion	general		chemical preparation, e.g. kerosene emulsion	high
+egodawatta	place		Sinhalese land or garden name in gazettes	high
+ovules	general		botanical term	high
+haberdashery	commodity		trade category of small dress goods in import returns	medium
+repairers	general		occupation	high
+filters	general		ordinary word	high
+embedded	general		ordinary verb	high
+sprinkled	general		ordinary verb	high
+barrelled	general		adjective, as in double-barrelled or barrelled pork	high
+brake	general		vehicle brake or cane thicket	high
+furnaces	general		industrial furnaces	high
+roxburghii	general		botanical species epithet	high
+preservative	general		ordinary word	high
+blanket	grade	htc:0015	blanket crepe, a grade of rubber	medium
+cadjans	commodity		plural of cadjan, plaited coconut-leaf thatch	high
+fertilizer	variant	htc:0854	fertilizer, manure	high
+insecticide	commodity		pest-control preparation used on estates	medium
+simmonds	person		surname	high
+asansol	place		town in Burdwan district, Bengal, India	high
+dhobies	general		washermen, an occupation	medium
+spinners	general		textile occupation	high
+necklace	general		jewellery item	high
+metric	unit		metric system or metric ton	medium
+pulses	variant	htc:0171	pulses, i.e. dhal, gram and legumes	medium
+washers	general		washermen, or machine washers	high
+tensile	general		physical property adjective	high
+mahakumbura	place		Sinhalese paddy field or village name	high
+britannia	general		Britannia metal; also used in firm names	low
+pounded	general		crushed; also cattle impounded	high
+sarongs	commodity		cloth garment, imported dyed piece goods	medium
+juwan	person		Sinhalese personal name (Juwan)	high
+burglary	general		crime category	high
+grammes	unit		metric weight unit	high
+perfumes	variant	htc:1212	perfumery	medium
+dolichos	commodity		pulse genus, e.g. lablab bean and horse gram	medium
+refractory	general		heat-resistant material; also unruly	high
+bruised	general		ordinary verb	high
+jackets	general		clothing item	high
+drinks	general		beverages in general	high
+weevil	pest_disease		beetle pest of coconut, cotton and other crops	high
+spoons	general		tableware	high
+ducks	variant	htc:0090	poultry	medium
+branding	process	htc:0027	branding of cattle under ordinance	medium
+graded	general		ordinary verb	high
+ulagalla	place		korale in North-Central Province, Ceylon	high
+nilaveli	place		village north of Trincomalee, Eastern Province	high
+polishing	general		ordinary process word	high
+potteries	general		pottery works	high
+stud	general		breeding stock, or ordinary verb	high
+pigeons	general		birds	medium
+sponges	variant	htc:0420	sponge	high
+bolivia	place		Bolivia, South America	high
+egerton	person		personal name	high
+gros	ocr_noise		misreading or fragment (Croos, Cross, French name)	low
+halmilla	commodity		Ceylon timber tree Berrya cordifolia, Trincomalee wood	high
+crabs	variant	htc:1053	shellfish catch	medium
+garlic	commodity		culinary bulb, a curry stuff	high
+manufrs	ocr_noise		abbreviation of manufacturers	high
+auriferous	general		gold-bearing, a geological adjective	high
+cereal	general		general term for grain crops	high
+bits	general		ordinary word	high
+muscle	general		anatomical term	high
+succirubra	grade	htc:0199	Cinchona succirubra, the red bark species	high
+oidium	pest_disease	htc:0015	powdery mildew of Hevea rubber and vines	medium
+seam	general		coal seam or sewing seam	high
+incense	commodity		aromatic resin burned in ritual	medium
+krian	place		district in Perak, Malaya	high
+vans	general		vehicles	high
+sack	general		bag; also the sacking of a city	high
+inorganic	general		chemical adjective	high
+blast	general		ordinary word	high
+cords	general		ordinary word	high
+coagulating	process	htc:0015	setting rubber latex into solid rubber	high
+saws	general		cutting tools	high
+solvent	general		chemical solvent; also figurative "solvent of grievances"	high
+egangotri	ocr_noise		digitisation watermark (eGangotri Foundation) on scanned pages	high
+infestation	general		ordinary word for pest or parasite attack	high
+diluted	general		ordinary word meaning thinned with water	high
+alloy	general		ordinary word for a metal mixture	high
+soya	variant	htc:doc_soy_bean	soya bean, Glycine hispida; also a Ceylonese surname	high
+puncheons	unit		large cask for rum, molasses and coconut oil	high
+tweed	grade	htc:0694	woollen cloth sort sold in Ceylon and India	medium
+ganja	commodity		cannabis drug sold in Colombo; imported and controlled	high
+lekama	general		Kandyan headman's office (writer or clerk); also a surname	medium
+amba	variant	htc:doc_mango	Sinhala for mango (Et-amba, Amba-gaha)	medium
+baur	body		A. Baur & Co., Colombo manure and coconut-oil firm	high
+pillewa	land_use		Sinhala highland or garden land attached to a paddy field	high
+powders	general		ordinary plural of powder	high
+stigmas	general		botanical term for part of a flower	high
+nutritious	general		ordinary adjective	high
+doon	commodity		Doon, Ceylon timber (Doona zeylanica); also Dehra Doon	medium
+purse	general		ordinary word	high
+plying	general		ordinary word for boats running a regular route	high
+saleable	general		ordinary adjective	high
+lighters	general		cargo boats used for loading ships in harbours	high
+halts	general		railway halts or stops	high
+tannery	general		leather tanning works	high
+hhds	unit		abbreviation of hogsheads, casks	high
+mangoes	variant	htc:doc_mango	mango fruit	high
+repts	ocr_noise		abbreviation of reports or representatives	high
+yercaud	place		hill station in the Shevaroy Hills, Salem, South India	high
+pens	general		writing pens; animal pens	high
+speciosa	general		botanical species epithet	high
+fireworks	variant	htc:0594	fireworks, classed among explosives in the tariff	medium
+inlaid	general		ordinary word for decorative inlay work	high
+hanuman	person		Hindu monkey god; also used in personal names	medium
+corals	variant	htc:1955	coral, traded for ornaments and beads	high
+barges	general		harbour cargo vessels	high
+orchards	general		fruit orchards	medium
+ration	general		ordinary word; one passage has a word split by line break	high
+limestones	general		geological rock type	medium
+clough	person		Clough, compiler of the Sinhalese dictionary; also a house name	high
+pungent	general		ordinary adjective	high
+pencils	variant	htc:0571	lead pencils, stationery	medium
+rabi	land_use		Indian winter or spring crop season	medium
+angustifolia	general		botanical species epithet	high
+centrifugal	general		centrifugal pumps or machines	medium
+towel	grade	htc:0159	cotton towel or towel cloth	medium
+softer	general		ordinary adjective	high
+gourd	commodity		gourd vegetables (bottle, snake gourd); also used as toddy vessel	medium
+impregnated	general		ordinary word	high
+grandis	general		botanical species epithet (Tectona grandis)	high
+purgative	general		medical term for a laxative	high
+pineapple	commodity		pineapple fruit and crop	high
+estim	ocr_noise		abbreviation of estimate or estimated	high
+scaly	general		ordinary adjective	high
+chinnattampi	person		Tamil personal name in the Northern Province	high
+crucible	general		melting pot; Ceylon plumbago valued for crucibles	medium
+towels	grade	htc:0159	cotton towels woven and imported	medium
+goldsmiths	general		goldsmiths' craft or caste	medium
+roofed	general		ordinary word	high
+stockists	general		retail stock holders	high
+kalpe	place		Kalpe korale, Nuwarakalaviya, North-Central Province	high
+boll	grade	htc:0300	cotton boll, seed pod; also a surname	medium
+truck	general		railway wagon or motor lorry	high
+uruguay	place		South American country	high
+unfrequently	general		ordinary adverb	high
+hissar	place		district and town in the Punjab, India	high
+ecuador	place		South American country; a major cocoa producer	high
+groundnuts	variant	htc:1391	ground nuts or peanuts	high
+stains	general		ordinary word; also a sort of stained cotton	medium
+dries	general		ordinary verb	high
+grevillea	commodity		Grevillea robusta, silky oak shade tree and timber	medium
+voucher	general		accounting document	high
+experimentally	general		ordinary adverb	high
+culloden	body		Culloden Estate, Neboda, Kalutara; tea and rubber	high
+ripens	general		ordinary verb	high
+stanes	body		T. Stanes & Co., Coimbatore planting firm; also a surname	medium
+sauce	variant	htc:0666	sauces and condiments such as Worcestershire sauce	medium
+unwin	person		surname of planters and a publisher	high
+tugs	general		harbour tug boats	high
+moulded	general		ordinary adjective	high
+mercht	ocr_noise		abbreviation of merchant	high
+pulping	process	htc:0076	removing pulp from coffee cherry in pulping houses	high
+vairamuttu	person		Tamil personal name	high
+northbrook	body		Northbrook estate name; also Earl Northbrook and a ship	low
+roasting	process	htc:0076	roasting of coffee; also general cooking	medium
+bituminous	general		ordinary adjective for coal or shale	high
+pins	general		pins as haberdashery; also a surname	high
+sharks	commodity		sharks, and sharks' fins exported as a trade item	medium
+banians	commodity		knitted cotton vests or undershirts; also banyan trees	medium
+parched	general		ordinary adjective	high
+needles	general		sewing or knitting needles	high
+wheaten	variant	htc:0008	wheaten flour or bread	medium
+borassus	commodity		palmyra palm, source of jaggery, toddy and fibre	high
+fallow	land_use		land left uncultivated to rest	medium
+hemileia	pest_disease	htc:0076	Hemileia vastatrix, coffee leaf disease	high
+eastcheap	place		street in the City of London; agents' offices	high
+priced	general		ordinary adjective	high
+consume	general		ordinary verb	high
+benches	general		seats; benches of magistrates	high
+hatch	person		surname; also bird name and a place	medium
+rotenone	commodity		insecticidal principle of derris root	medium
+stripping	process	htc:0199	stripping cinchona bark from trees	medium
+nutritive	general		ordinary adjective	high
+apiculate	general		botanical descriptive term	high
+peach	variant	htc:1307	peach fruit or tree	medium
+exudes	general		ordinary verb	high
+residual	general		ordinary adjective	high
+folding	general		ordinary word	high
+stain	general		ordinary word	high
+funtumia	grade	htc:0015	Funtumia elastica, Lagos silk-rubber tree	medium
+euclid	general		Euclid's geometry; also a firm name	high
+chlorine	commodity		chemical element, tariff item and water sterilant	medium
+scapulars	general		bird feathers; religious devotional items	medium
+tephrosia	commodity		leguminous green manure and cover plant in tea	medium
+replacement	general		ordinary word	high
+ouvah	place		Uva province, Ceylon; coffee district around Badulla	high
+sugars	variant	htc:0360	sugars of various sorts	high
+lustrous	general		ordinary adjective	high
+nitrates	variant	htc:0854	nitrate fertilizers	medium
+tanneries	general		leather tanning works	high
+sawing	general		sawing of timber	medium
+proteins	general		nutritional or chemical term	high

@@ -1,0 +1,23 @@
+{
+ "names_read": 552,
+ "individuals": 3017,
+ "listed": 624,
+ "not_in_lists": 2393,
+ "not_in_lists_with_3plus_passages": 247,
+ "record_joins": 765,
+ "passages": 8238,
+ "passage_verdicts": {
+  "person not in the lists": 4151,
+  "listed person": 2466,
+  "not_person": 1382,
+  "cannot_tell": 239
+ },
+ "names_with_one_individual": 118,
+ "names_with_4plus": 326,
+ "confidence": {
+  "high": 2463,
+  "medium": 522,
+  "low": 32
+ },
+ "unusable_lines": 0
+}

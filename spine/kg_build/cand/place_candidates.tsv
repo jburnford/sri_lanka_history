@@ -1,0 +1,5371 @@
+name	count	pieces	in_graph
+India	86402	2718	1
+Kandy	29815	4491	1
+England	28495	2201	1
+Galle	26821	5639	1
+Kurunegala	22680	3268	1
+Europe	19449	1294	1
+Matara	19347	4439	1
+London	19193	1679	1
+Hambantota	16732	2999	1
+Jaffna	14853	2831	1
+Badulla	13770	3166	1
+Calcutta	12691	821	0
+Nuwara Eliya	12659	2520	1
+Bombay	11735	779	0
+Ratnapura	11261	3074	1
+Kalutara	10085	2928	1
+Bengal	9358	640	0
+Trincomalee	9355	2389	1
+Batticaloa	9326	2571	1
+Puttalam	9163	2469	1
+Kegalla	9124	2811	0
+Anuradhapura	8700	2389	1
+Chilaw	8173	2726	1
+Matale	7623	2183	1
+Negombo	7221	2448	1
+Java	6302	773	1
+Singapore	5730	528	1
+Burma	5465	525	0
+Siyane	5454	1281	0
+Assam	5270	415	0
+Sinhalese	5155	1590	0
+Australia	4875	647	1
+Alutkuru	4507	1059	0
+America	4409	760	0
+Malaya	4343	419	0
+Asia	4336	545	1
+Mannar	4292	1419	1
+Peradeniya	4189	741	1
+Egypt	3915	521	0
+Mysore	3868	341	0
+Canada	3849	384	1
+France	3788	612	1
+Great Britain	3750	745	1
+Africa	3658	585	1
+Indian	3560	1077	0
+Brazil	3477	421	1
+Pitigal	3337	1261	0
+Maradana	3206	1053	1
+Karawanella	3060	163	0
+Pasdun	2974	990	0
+Giruwa	2912	813	0
+Meda Pattu	2863	189	0
+Tamil	2832	1006	0
+British	2796	542	0
+Mauritius	2787	447	0
+Gampola	2754	921	1
+Mullaitivu	2717	983	1
+British India	2667	449	0
+Germany	2639	489	1
+Rangoon	2495	321	0
+Penang	2478	326	0
+Jamaica	2452	360	0
+Morawak	2410	691	0
+Delhi	2404	260	1
+Kenya	2363	113	0
+Trinidad	2287	297	0
+Persia	2279	345	0
+Gangaboda	2264	937	0
+Meda	2229	921	0
+Nawalapitiya	2209	692	1
+Malabar	2192	449	0
+Uganda	2178	185	0
+Pussellawa	2177	416	1
+Batavia	2168	351	1
+Hatton	2155	697	1
+Sind	2150	187	0
+Udugaha	2121	858	0
+Moratuwa	2114	848	0
+Sumatra	2107	419	1
+Haputale	2052	408	1
+Victoria	1987	386	1
+Malacca	1982	320	1
+Bangalore	1980	214	0
+Travancore	1917	347	0
+Palle	1767	768	0
+Avisawella	1752	467	0
+Holland	1689	458	0
+Messrs	1685	641	0
+Kotahena	1649	719	0
+European	1637	551	0
+Maha	1630	688	0
+Horana	1627	263	1
+Paris	1624	452	1
+Vavuniya	1616	744	1
+Cyprus	1609	160	0
+British Guiana	1601	261	1
+Kashmir	1527	176	1
+Nigeria	1510	127	0
+Fiji	1498	231	1
+Ramboda	1468	177	1
+Scotland	1458	531	1
+Britain	1456	311	0
+Cochin	1451	309	0
+Lindula	1437	193	1
+Karawanela	1433	13	0
+Cotta	1416	270	0
+Agra	1407	247	1
+Beralapanatara	1394	213	0
+Panadure	1389	771	0
+Sierra Leone	1375	184	0
+Akkarai	1368	568	0
+Benares	1352	218	0
+Sydney	1344	254	1
+Kandaboda	1343	448	0
+Siam	1336	367	1
+Italy	1336	377	1
+Nepal	1325	184	1
+Hong Kong	1324	263	1
+Bandarawela	1319	631	1
+Mexico	1314	299	1
+Weligam	1299	514	0
+Ireland	1292	370	1
+Borneo	1283	272	1
+Arabia	1283	280	0
+Queensland	1283	243	0
+Aden	1271	335	1
+Columbo	1268	87	0
+Maturata	1257	220	0
+Trincomalie	1254	156	0
+Russia	1247	328	1
+Rayigam	1228	562	0
+Liverpool	1209	279	1
+Lahore	1205	154	1
+Coorg	1201	185	0
+Maskeliya	1199	421	1
+Tangalla	1196	701	0
+Passara	1187	559	1
+Madura	1173	360	0
+Hewagam	1168	506	0
+Afghanistan	1166	167	1
+Coimbatore	1164	172	0
+Kollupitiya	1155	622	1
+Sabaragamuwa	1143	363	0
+Hinidum	1140	332	0
+Poona	1113	173	0
+Burmah	1107	206	0
+Sanskrit	1104	276	0
+Allahabad	1097	164	0
+Mullaittivu	1092	456	0
+Wellaboda	1083	502	0
+Kuruwiti	1079	505	0
+Surat	1063	183	1
+Hapitigam	1060	421	0
+Simla	1050	178	0
+Dehiwinipalata	1046	324	0
+Agrapatana	1036	101	1
+Madagascar	1028	296	1
+Hyderabad	1027	142	0
+Havelock	1027	109	0
+Delmar	1021	39	0
+Pelmadulla	1016	187	0
+Kalpitiya	1012	499	1
+Chinese	1012	294	0
+Barbados	1011	156	1
+Welikada	1009	342	0
+Spain	1009	312	1
+Salpiti	1007	482	0
+Dimbula	1002	417	1
+Zanzibar	1000	226	0
+Lucknow	997	164	1
+Perak	984	239	1
+Yatikaha	980	195	0
+Rajputana	975	138	1
+Nyasaland	973	119	1
+Udukinda	971	374	0
+Negapatam	971	188	0
+Darley	970	209	0
+Point Pedro	955	403	1
+Karachi	955	163	1
+Welimada	954	153	1
+Magam	950	506	0
+Tuticorin	946	275	0
+Bintenna	944	447	1
+Norris	943	218	0
+Galaha	936	87	1
+Balangoda	936	403	0
+Malay	928	237	0
+Nairobi	924	86	1
+Hindu	919	153	0
+Galle Kachcheri	917	362	0
+Neboda	906	119	1
+Melbourne	899	181	1
+Akuressa	898	405	1
+Amboina	898	43	0
+Mahapalata	894	352	0
+Grandpass	889	383	1
+Dutch	886	313	0
+Tibet	871	131	1
+Malta	868	173	1
+Kumbalwela	867	412	0
+Henaratgoda	860	215	0
+Sept	859	116	0
+Mombasa	849	77	1
+Dikoya	848	449	1
+Darjeeling	847	187	1
+Haldummulla	842	250	1
+Avissawella	840	98	1
+Sikkim	839	108	0
+Bogoda	832	301	0
+Udapalata	831	359	0
+Antigua	829	116	1
+Teldeniya	820	241	0
+Chittagong	820	169	0
+Journ	820	56	0
+Polgahawela	818	351	1
+Urubokka	815	151	0
+Kalmunai	813	400	0
+Suez	813	175	1
+Tanjore	811	205	0
+Rome	809	293	1
+Orissa	809	171	0
+Namunukula	801	53	1
+Hakgala	798	173	1
+Mutwal	787	461	0
+Dambawinipalata	785	299	0
+California	782	230	1
+Oudh	779	109	0
+Kuala Lumpur	772	175	1
+Giruwa Pattu	772	164	0
+Udukaha	768	208	0
+Georgetown	767	107	1
+Trichinopoly	764	226	0
+Dambulla	760	330	1
+Matara Kachcheri	757	327	0
+Katugampola	757	377	0
+Palestine	756	168	0
+Wellawatta	755	489	0
+Delota	752	11	0
+Nuwaragam	750	411	0
+Hongkong	746	196	0
+Cairo	742	194	1
+Nuwarakalawiya	740	377	0
+Mahagalboda Egoda	739	150	0
+Talpe	736	389	0
+Karawawella	736	7	0
+Kandapalla	729	214	0
+Yatikinda	726	421	0
+Tinnevelly	718	214	0
+Bentota	716	385	1
+Nanu	715	270	0
+Peking	709	101	0
+Amsterdam	707	262	1
+Rakwana	699	313	1
+Nawadun	699	306	0
+Karawannella	698	8	0
+Bihar	696	113	1
+Lisbon	692	221	1
+Suva	688	76	1
+Ambalangoda	686	388	1
+Kanatta	685	393	0
+Pettah	683	465	1
+Calicut	678	170	0
+Kotapola	678	143	0
+Lagos	676	127	1
+Hindustan	674	96	0
+Weligama	669	376	1
+Manmunai	661	325	0
+Mahara	659	199	0
+Selangor	659	176	1
+Koslanda	658	316	1
+Cawnpore	653	133	0
+Labugama	649	232	1
+Portuguese	647	242	0
+Pegu	646	142	0
+Beligal	644	346	0
+Rhodesia	643	117	0
+Glencairn	640	61	0
+Diyatalawa	639	274	1
+Rilpola	637	334	0
+Kynsey	636	72	0
+Berar	633	95	0
+Peru	632	201	1
+Dunagaha	631	341	0
+Glasgow	631	226	1
+Katugastota	626	361	1
+Bambalapitiya	625	397	1
+Manaar	625	165	0
+Rambukkana	625	296	0
+Grenada	625	133	1
+Accra	625	92	1
+Bathurst	618	85	0
+Medapalata	617	306	0
+Portugal	616	233	1
+Matura	615	176	0
+Ashanti	614	73	1
+Dematagoda	613	383	1
+Kotmale	612	326	1
+Wiyaluwa	610	281	0
+Baddegama	604	226	1
+Arabic	601	231	0
+Guzerat	598	90	0
+Baluchistan	593	113	0
+Province Wellesley	591	86	0
+Dumbara	589	221	1
+Saffragam	586	141	0
+Udunuwara	585	322	0
+Baroda	583	115	0
+Ragama	582	236	1
+Alexandria	581	204	1
+Pattipola	578	237	1
+Tamankaduwa	578	382	0
+Newera Ellia	577	67	0
+Syria	574	168	1
+Dacca	574	121	0
+Berlin	571	219	1
+Kadugannawa	570	273	1
+Kalagam	568	341	0
+Pali	567	202	0
+Ootacamund	565	146	0
+German	564	298	0
+Kolonna	563	299	1
+Dampahala	563	109	0
+Washington	562	209	0
+Cuba	561	191	1
+Madampe	552	365	0
+Ternate	551	33	0
+British Columbia	550	138	1
+Sylhet	545	129	0
+Polonnaruwa	545	168	1
+Harispattu	542	326	0
+Dolosbage	542	222	1
+Freetown	542	81	1
+Salem	540	158	0
+Kalutara District	539	295	1
+Pondicherry	538	155	1
+Hendala	537	331	1
+Medagam	537	154	0
+Kabul	536	64	1
+Deniyaya	535	234	1
+Edinburgh	535	214	1
+Panama	534	185	1
+Port Louis	532	96	1
+Manila	532	186	1
+Sangaly Palam	532	14	0
+Persian	531	135	0
+Tasmania	529	132	0
+Belgium	529	207	1
+Sarawak	529	133	0
+Buttala	526	308	1
+Kurunegala District	525	337	1
+Tenasserim	521	98	0
+Latin	518	249	0
+Nellore	517	147	0
+Wellawaya	517	225	1
+Atakalan	516	272	0
+Maha Pattu	514	247	0
+Dominica	514	147	1
+Cachar	512	119	0
+Udapussellawa	502	55	0
+Tanganyika	502	75	0
+Peshawar	501	87	1
+Tutocoreen	501	12	0
+Hanwella	500	253	1
+Florida	500	152	1
+Manchester	499	187	1
+Balapitiya	498	238	1
+Dasiya	496	266	0
+Behar	496	119	0
+Nawala	493	45	0
+Mangalore	492	170	0
+Kitulgala	492	130	1
+Seychelles	491	134	1
+Dikwella	489	287	0
+Johore	489	141	0
+Deltota	487	177	1
+Yatinuwara	485	300	0
+Mihintale	484	264	0
+Adam	484	245	0
+Pallegama	484	182	1
+Formosa	483	174	0
+Elpitiya	480	151	1
+Halpe	478	140	0
+Kingston	478	103	1
+Bellary	478	100	0
+Ahmedabad	478	104	1
+Quebec	477	87	1
+Putlam	476	122	0
+Gujerat	475	42	0
+Meerut	475	94	1
+Kumaon	474	103	0
+Abyssinia	472	164	0
+Upper Burma	472	109	1
+Mandalay	468	111	1
+Kegalla Kachcheri	467	291	0
+Mallakam	466	70	0
+Pitigal Korale	459	230	0
+Galle District	458	318	1
+Galagedara	458	200	1
+Belize	458	60	1
+Paranakuru	457	245	0
+Chilaw District	453	277	0
+Alutgama	453	274	0
+Ontario	451	93	1
+Cuttack	450	99	0
+Greek	449	191	0
+Dehra	449	143	0
+Greece	448	163	1
+Ganjam	448	107	0
+Hindustani	447	90	0
+Bengamuwa	447	136	0
+Marseilles	446	170	0
+Upper India	445	115	0
+Gibraltar	443	154	1
+Bentota-Walallawiti	438	261	0
+Hamburg	436	171	1
+Southampton	436	99	1
+Madampitiya	435	248	0
+Demala	435	259	0
+Talawakele	433	273	0
+Johannesburg	431	86	1
+Ragam	429	244	0
+Dartonfield	429	51	0
+Australasia	428	137	1
+Patna	427	140	1
+Ruwanwella	426	218	1
+Udugama	425	175	0
+Kukulu	425	190	0
+Siyambalagoda	424	133	0
+Canara	422	71	0
+Nicosia	422	58	1
+Jaffnapatam	420	127	0
+Nova Scotia	420	92	1
+Katuwana	417	163	0
+Moulmein	417	123	0
+Mandapam	416	88	0
+Koralai	414	203	0
+Morawaka	414	192	0
+Medagama	413	209	1
+Gampaha	413	208	0
+Kandyan	413	183	0
+Gujarat	412	90	1
+Caltura	409	151	0
+Singhalese	409	100	0
+Nagpur	407	108	1
+York	406	184	0
+Vizagapatam	406	120	0
+Bogawantalawa	405	152	1
+Leangawella	405	6	0
+Minuwangoda	404	278	1
+Lower Bengal	404	92	0
+Madulkele	401	115	1
+Indian Ports	400	386	0
+Yagam	400	233	0
+Colpetty	399	119	0
+Labuan	399	94	0
+Galboda	397	261	1
+Kataragama	397	158	1
+Pimbura	396	34	0
+Watawala	394	168	0
+Nagoda	394	209	1
+Ambagamuwa	394	198	0
+Buddhist	394	161	0
+Gonadeniya	393	150	0
+Buddhism	392	143	0
+Dambadeni Udukaha	391	131	0
+Anarajapoora	390	39	0
+Banda	390	95	0
+Malwa	389	77	0
+Nivitigalakele	389	56	0
+Pata Dumbara	388	234	0
+Kegalla District	386	248	0
+Ratnapoora	386	111	0
+Adelaide	386	79	1
+Szechuen	386	11	0
+Cape Comorin	385	171	1
+Kayts	384	211	1
+Eton	384	59	0
+Lunugala	384	217	1
+British Honduras	382	108	1
+Wattegama	382	111	1
+Padukka	381	100	1
+Durban	381	108	1
+Norwood	381	262	1
+Thwaites	381	28	0
+Asia Minor	380	130	0
+Veyangoda	380	265	0
+Ingiriya	379	70	1
+Constantinople	378	156	1
+Brunei	378	67	1
+Mirigama	375	171	1
+Cambridge	375	184	1
+Stanley	373	85	1
+Nugegoda	373	138	1
+Pasgoda	373	114	0
+Ruanwella	372	210	0
+Hiripitiya	370	126	0
+Hurulu	368	199	0
+American	367	178	0
+Walasmulla	367	180	0
+Rattota	367	127	1
+Pahang	366	113	1
+Iddagoda	364	266	0
+Dehigampal	361	209	0
+Beruwala	361	220	1
+Chota Nagpur	361	74	0
+Peshawur	360	48	0
+Kandukara	360	183	0
+Kotagala	359	129	0
+Switzerland	358	189	1
+Bermuda	358	87	1
+Samoa	358	90	1
+Panawa	357	185	0
+Belgaum	356	79	1
+Yatikaha Korale	356	51	0
+Westminster	355	135	0
+Peninsular India	355	55	0
+Talaimannar	355	116	1
+Kotte	354	177	0
+Kahawatta	352	161	1
+Hornby	352	42	0
+Jerusalem	350	116	1
+Borella	348	222	1
+Baghdad	346	68	1
+Hulftsdorp	343	221	0
+Para	342	100	0
+Venezuela	341	148	1
+Koddiyar	340	207	0
+Warapitiya	339	134	0
+Atulugam	339	175	0
+Tamblegam	338	219	0
+Adikari	338	199	0
+Alexandra	338	125	0
+Brussels	337	105	1
+Venice	334	126	1
+Montreal	332	96	1
+Hindi	332	99	0
+Bandaragama	331	118	0
+Kelaniya	331	223	1
+Giriulla	330	203	0
+Kandapola	330	214	1
+Halifax	329	74	1
+Hawaii	329	122	1
+Bengali	328	79	0
+Cuddapah	328	76	0
+Dondra	325	224	1
+Fort William	324	63	1
+Nagolla	324	30	0
+Swaziland	323	53	0
+Nanking	323	24	0
+Pannala	322	142	1
+Amritsar	321	71	1
+Kammal	321	181	0
+Udukaha Korale	321	68	0
+Tumpane	320	199	0
+Weliwe	320	67	0
+Kelantan	319	74	1
+Eppawala	319	158	1
+Gwalior	319	85	0
+Badulla Kachcheri	317	196	0
+Hiniduma	317	126	0
+Auckland	316	110	1
+Brownrigg	316	96	0
+Guatemala	316	107	1
+Mahagalboda Megoda	315	112	0
+Bangkok	315	115	1
+Mount Lavinia	314	169	0
+Kuruwita	314	194	1
+Kukul	314	138	0
+Mesopotamia	314	105	1
+Lanka	313	113	0
+Hikkaduwa	312	220	1
+Algeria	312	115	1
+Dandugama	311	185	0
+Wiraketiya	310	121	0
+Kumbalwella	308	180	0
+Hankow	308	78	0
+Kelani Valley	307	79	1
+Wellassa	305	207	0
+Urdu	305	55	0
+Kangra	305	73	0
+Christ	304	107	0
+Mergui	304	100	0
+Paumben	303	120	0
+Ottawa	303	83	1
+Sanscrit	303	95	0
+Walapane	302	182	1
+Cutch	302	69	0
+Soranatota	301	123	0
+Montserrat	301	98	1
+Marawila	300	195	1
+Norway	300	167	1
+Pasyala	300	194	0
+Tavoy	300	78	0
+Wegam	300	95	0
+Buitenzorg	298	130	0
+Tissa	296	129	0
+Wynaad	295	67	0
+Plymouth	295	101	1
+Colombia	295	95	1
+Badulla District	294	161	1
+Negri Sembilan	294	88	0
+Matugobe	294	55	0
+Portsmouth	293	93	1
+Porto Rico	292	99	0
+Kadawat	290	149	0
+British Malaya	288	116	1
+Elibank	287	39	0
+Lower Burma	287	63	1
+Upper Assam	286	86	0
+Alutkuru Korale	285	179	0
+Tranquebar	284	94	0
+Kirama	284	168	0
+Pretoria	283	75	1
+Kandy District	282	191	1
+Three Korales	282	225	0
+Narammala	282	127	0
+Ellora	281	52	0
+Lower Dumbara	281	151	0
+Siberia	281	112	1
+Manchuria	281	85	1
+Macao	279	67	0
+Ranchagoda	279	69	0
+Yatiyantota	278	194	0
+Gotuwela	278	68	0
+Kedah	277	83	1
+Hindostan	277	99	0
+Sindh	277	52	1
+Dambadeniya	276	94	1
+Quetta	276	67	1
+Basutoland	276	58	1
+Mozambique	274	108	0
+Ladakh	274	39	1
+Kumasi	274	37	1
+Europeans	272	147	0
+Quilon	271	144	0
+Dodangoda	271	142	0
+Kaluwella	270	202	0
+Newfoundland	267	83	0
+Birmingham	267	117	1
+Sicily	266	125	1
+Beragama	266	62	0
+Coonoor	266	94	1
+Rotumba	266	132	0
+Puttalam District	265	186	1
+Morowak	265	110	0
+Austria	264	119	0
+Bintenne	264	121	0
+Galle Face	262	180	0
+Ratgama	261	178	0
+Masulipatam	261	93	0
+Karandeniya	260	159	0
+Pallai	260	184	0
+Moretota	260	49	0
+Lancashire	260	100	1
+Pekin	260	86	0
+Brindisi	259	44	1
+Herat	259	37	0
+Calc	259	21	0
+Kinigoda	258	145	0
+Delft	258	132	0
+Christmas	258	191	0
+Chilaw Kachcheri	257	189	0
+Mantai	257	179	0
+Sweden	257	113	1
+Kalawewa	256	171	0
+Boston	256	109	1
+Bolivia	256	80	1
+Siyane Korale	255	168	0
+Arakan	255	68	1
+Perth	255	90	1
+Mayurawati	255	78	0
+Kiangse	255	9	0
+Tanganyika Territory	255	58	1
+Klang	254	74	0
+Beng	254	21	0
+Brisbane	253	81	1
+Indo-China	253	107	0
+Vila	253	22	0
+Matara District	252	178	1
+Kandy Kachcheri	252	141	0
+Grand Turk	251	33	1
+Dodanduwa	250	154	1
+Pata Hewaheta	250	178	0
+Elkaduwa	250	106	1
+Munnessaram	249	180	0
+Massowah	249	36	0
+Nassau	249	59	1
+Wolfendahl	249	154	0
+Ratnapura District	248	151	1
+Bibile	248	156	1
+Chicago	248	108	1
+Japanese	248	133	0
+Telugu	248	76	0
+Alutmawata	247	147	0
+Kende	247	132	0
+Ampitiya	247	161	0
+Kampala	247	57	1
+Capetown	246	35	0
+Forbes	246	113	0
+Bundelkhand	246	50	1
+Calpentyn	246	120	0
+Engl	246	10	0
+Walgam	245	140	0
+Pallegampaha	244	98	0
+Dharwar	244	72	0
+Dehiwala	244	140	0
+Batalagoda	243	110	0
+Vellore	243	108	1
+Chingleput	243	89	0
+Kadur	243	50	0
+Multan	242	57	1
+Spanish	242	158	0
+Ambepussa	242	131	1
+Kurnool	242	69	0
+Craigie	241	79	0
+Toronto	241	85	1
+Nilaveli	241	169	1
+Panawal	240	143	0
+Brit	240	63	0
+Matugama	239	106	1
+Kumbuke	239	164	0
+Kuda	239	82	0
+Pasdun Korale	238	136	0
+Batapola	238	131	1
+Peradenia	238	70	0
+Bareilly	238	69	1
+Kandahar	238	47	1
+Kiniyama	237	81	0
+Indien	236	37	0
+Christian	236	122	0
+Argentina	236	72	1
+Anderson	236	38	0
+Kanadara	235	122	0
+Norris Canal	235	53	0
+Pusa	235	80	0
+Papua	235	74	0
+Negombo District	234	162	0
+Puwakpitiya	234	83	0
+Akyab	234	92	0
+Tobago	233	66	1
+Costa Rica	232	86	1
+Senegal	232	111	1
+Kornegalle	231	75	0
+Nanuoya	230	74	0
+Surinam	230	116	1
+Zomba	230	59	1
+Kegalle	229	118	1
+Skelton	228	20	0
+Hanguranketa	227	120	1
+Kalu	226	96	0
+Kantalai	226	149	1
+Walallawiti	226	194	0
+Nainamadama	226	78	0
+Chavakachcheri	225	167	0
+Pamankada	225	181	0
+Banagala	225	69	0
+Nalanda	224	132	1
+Hambantotte	223	79	0
+Udagama	223	103	1
+Undugoda	223	65	0
+Sandhurst	223	53	0
+Somaliland	223	60	0
+Magadha	223	81	0
+Matala	222	101	0
+Ranna	222	112	1
+Kelani	222	136	0
+Pulichchakulam	222	62	0
+Tonga	222	46	1
+Denagama	221	88	0
+Hakmana	221	143	1
+Divigandahe	221	28	0
+Peliyagoda	220	149	0
+Gintota	219	124	1
+Kankesanturai	219	128	0
+Antwerp	219	91	1
+Bokhara	219	45	0
+Munwattebage	219	178	0
+Palavi	219	152	0
+Texas	218	95	1
+Talawa	218	116	0
+Ella	218	107	1
+Bopitiya	217	67	0
+Foochow	217	61	0
+Kurrachee	217	51	0
+Gangapalata	216	82	0
+Santos	216	40	1
+Kuliapitiya	216	67	0
+Denmark	216	112	1
+Secunderabad	216	65	1
+Buddha	215	118	0
+Newcastle	215	80	1
+Maligakanda	215	146	0
+Hiriyala	215	149	0
+Thibet	215	84	0
+Vajira	213	24	0
+Ahangama	212	127	1
+Panakaduwa	212	47	0
+Amani	212	45	0
+Cingalese	211	66	0
+Tellicherry	211	89	0
+Belligam	211	49	0
+Manitoba	210	69	1
+Katukele	209	145	0
+Kaddukulam	209	102	0
+Mannunai	209	126	0
+Vellai	209	76	0
+Sigiriya	209	82	1
+Oude	208	64	0
+Cannanore	208	77	0
+Beliatta	208	159	1
+Chatham	207	114	1
+Opata	207	37	0
+Welitara	207	172	0
+Fonseka	207	25	0
+Elie House	206	120	0
+Vienna	206	102	1
+Yemen	205	63	1
+Alawwa	205	121	1
+Oyapalata	205	119	0
+Darjiling	205	52	0
+Pamunugama	204	131	0
+Kosgoda	203	158	1
+Kimberley	203	50	1
+Ulagalla	203	102	0
+Burmese	203	110	0
+Blantyre	203	51	1
+Babylon	203	45	1
+Port Elizabeth	202	49	0
+Kandana	202	130	0
+Dewamedi	202	125	0
+Mhow	202	49	0
+Garhwal	202	44	0
+Salisbury	202	83	0
+Lauries	202	28	0
+Kochchikade	201	123	0
+Nikaweratiya	201	123	1
+British Burmah	201	39	0
+Peradeniya Gardens	201	54	0
+Kaddukkulam	200	162	0
+Fyzabad	200	50	0
+Kataluwa	199	132	0
+Lower Bulatgama	199	106	0
+Havre	199	58	0
+Sandakan	199	59	1
+Egodawelagama	199	8	0
+Horawala	198	75	0
+Dublin	198	83	1
+Aripo	198	82	0
+Kamburupitiya	198	120	1
+Alapaladeniya	198	33	0
+Kohat	198	49	1
+Mankulam	197	127	1
+Aranayaka	196	68	1
+Kirinda	196	139	1
+Dambool	196	72	0
+Cambay	196	43	0
+Larnaca	196	34	1
+Saugor	195	63	0
+Ambalantota	194	125	1
+Indore	194	80	0
+Beira	194	118	1
+British Burma	194	44	0
+Hakgala Gardens	194	30	0
+Pesalai	193	134	1
+Wellaway	193	124	0
+Nicaragua	193	64	1
+Satara	193	54	0
+Lincoln	193	59	1
+Tonkin	193	69	1
+Dambadeni	192	139	0
+Kathiawar	192	62	1
+Coromandel	192	83	0
+Ratmalana	191	95	0
+Wellawayaya	191	96	0
+Nagpore	191	42	0
+Karativu	190	154	0
+Panwila	190	114	1
+Kowloon	190	53	1
+Panadura	190	126	1
+Gowalia	190	27	0
+Deyaladahamuna	190	89	0
+Hunupitiya	189	112	0
+Parakaduwa	189	72	0
+Alutnuwara	189	134	0
+Ranchi	189	58	0
+Kurnegalle	189	34	0
+Pollanarrua	189	16	0
+Carriacou	189	46	0
+Canadian	188	79	0
+Habarakada	188	50	0
+Makandura	188	93	0
+Zululand	188	73	0
+Ibadan	188	48	1
+Kent	187	106	1
+Khandesh	187	76	1
+Hevea	187	77	0
+Polwatta	186	161	0
+Jaipur	186	59	0
+Rawalpindi	186	59	1
+Karawita	186	59	0
+Allai	185	121	0
+Wynad	185	47	0
+Celebes	185	51	0
+Turkestan	185	51	1
+Kadawata	184	136	0
+Hinduism	184	46	0
+Mahaweli	184	56	0
+Buganda	184	45	1
+Nevis	184	47	1
+Jawatte	184	21	0
+Hambantota District	183	125	1
+Cabul	183	53	0
+Outports	183	65	0
+Tangalle	183	84	1
+Wanni	182	117	0
+Tampalakamam	182	159	0
+Bassein	182	82	0
+Cambodia	182	78	1
+Parapamulla	182	37	0
+Mologgamuwa	182	47	0
+Kano	182	56	1
+Ajmir	182	31	0
+Panchikawatta	181	89	0
+Australian	181	95	0
+Guntur	181	51	0
+Amboyna	181	68	0
+Amoy	181	79	0
+Port Swettenham	180	64	0
+Eheliyagoda	180	44	1
+Hingurugamuwa	179	36	0
+Yatigaha	179	120	0
+Ambanpitiya	179	165	1
+Yatipalata	179	113	0
+Matelle	179	69	0
+Agalawatta	179	108	1
+Naini	179	67	0
+Liberia	179	82	1
+Otara	179	124	0
+Medasiya	179	57	0
+Khartoum	179	48	1
+Pitakolagama	179	21	0
+Thimbirigasyaya	179	21	0
+Batu	179	17	0
+Kosgama	178	117	0
+Dehiowita	178	132	0
+Robinson	178	29	0
+Mawanella	178	110	1
+Nasik	178	59	0
+Ferguson	178	121	0
+Naples	178	94	1
+Heneratgoda	178	82	0
+Nyanza	178	36	0
+Muttra	178	43	0
+Serampore	177	73	1
+Geneva	177	79	1
+Kachcheri	177	116	0
+Christ Church	177	71	0
+Galgamuwa	177	101	1
+Alor Star	177	27	0
+Urugodawatta	176	143	0
+Palle Julampitiya	176	69	0
+Punjab	176	74	1
+Panagoda	176	104	0
+Dibrugarh	176	52	1
+Udasiya	176	63	0
+Seringapatam	175	64	0
+Jhansi	175	61	0
+Jubbulpore	175	61	0
+Amherst	175	59	0
+Demerara	175	89	1
+Gregory	174	113	0
+Winchester	174	43	1
+Ambala	174	50	1
+Hobart	174	42	1
+Madeira	173	102	1
+Utrecht	173	57	1
+Teheran	173	48	0
+Ramnad	172	73	0
+Virginia	172	105	1
+Mewar	172	28	0
+Kala	172	103	0
+Cochin-China	172	60	0
+Cochin China	172	76	0
+Wilachchiya	172	95	0
+Jeypore	172	54	0
+Kolonnawa	171	88	0
+Arracan	171	65	0
+Ginnaliya	171	37	0
+Weragoda	170	111	0
+Sitawaka	170	106	0
+Chowringhee	170	40	0
+Battulu	170	86	0
+Lieut	170	69	0
+Bactria	170	37	0
+Kamaon	170	17	0
+Ambagamowa	170	7	0
+Berbera	169	42	1
+Capt	169	63	0
+Prome	169	78	0
+Cardiff	169	39	1
+Yucatan	169	77	0
+Edandukita	169	18	0
+Hermann	169	17	0
+Hong-Kong	168	64	1
+Burdwan	168	75	0
+Trieste	168	69	1
+Ginneliya	168	35	0
+Digalle Pallegama	167	11	0
+Guiana	167	104	0
+Weragama	167	57	1
+Hewaheta	167	93	1
+Greenwich	167	98	1
+Iraq	167	44	1
+Dandagamuwa	166	100	0
+Sholapur	166	57	0
+Udappu	166	110	0
+British Colonies	166	93	0
+Guayaquil	166	39	1
+Greenlands	166	23	0
+Mundakayam	166	26	0
+Howrah	165	56	0
+Wattagama	165	109	0
+Godagama	165	134	0
+Ecuador	165	68	1
+Wisidagama	165	63	0
+Johore Bahru	165	29	0
+Batticaloa District	164	116	1
+Tampalakam	164	80	0
+Puri	164	57	0
+Dangala	164	42	0
+Kenya Colony	164	47	1
+Walawe	163	105	0
+Colaba	163	38	0
+Georgia	163	76	1
+Tawalama	163	28	0
+Walgammulla	163	42	0
+Gallo	162	62	0
+Batticotta	162	80	0
+Wanduruppa	162	89	0
+Federated Malay	162	74	0
+Entebbe	162	63	1
+Katukurunda	161	118	0
+Layard	161	107	0
+Taldena	161	104	0
+Khorasan	161	29	1
+Naula	160	107	1
+Kanara	160	64	1
+Bushire	160	50	0
+Kingstown	160	39	1
+Dehli	160	15	0
+Mataru	159	73	0
+Rangala	159	58	1
+Egyptian	159	92	0
+Welipitiya	159	50	0
+Hassan	159	45	0
+Wattala	159	72	0
+Srinagar	159	51	0
+Pemba	159	30	0
+Frances	159	26	0
+Delgahawatta	158	138	0
+Aberdeen	158	99	1
+Ihalawisideke	158	72	0
+Rukgahatotupola	158	68	0
+Yatipauwa	158	33	0
+Kangar	158	14	0
+Vauxhall	157	118	0
+Eravur	157	100	1
+Yunnan	157	52	1
+Brighton	157	53	1
+Gorakhpur	157	50	1
+Martinique	157	73	1
+Tientsin	156	55	0
+Kanatte	156	42	0
+Sanchi	156	48	0
+Bullers	156	26	0
+Pattiyagedara	155	33	0
+Gaya	155	58	1
+Yatakalan	155	109	0
+Kiukiang	155	15	0
+Uddiyankulama	155	45	0
+Kinigama	155	32	0
+Baddagama	155	15	0
+Madulsima	154	93	0
+Nilgala	154	97	0
+Kisumu	154	22	1
+Kalutarabadda	153	137	0
+Karavaku	153	76	0
+Ajmere	153	51	0
+Niriella	153	54	0
+Kalpe	152	72	0
+Bope	152	77	0
+Transvaal	152	45	0
+Poonah	151	41	0
+Dandagama	151	60	0
+Kilinochchi	151	78	0
+Louisiana	151	58	1
+Kolhapur	151	38	0
+Saharanpur	151	56	1
+Ladak	151	27	0
+Katuneriya	151	47	0
+Aripu	151	26	1
+Kirula	151	9	0
+Rarotonga	151	14	1
+Dangedara	150	90	0
+Galupiadda	150	91	0
+Damascus	150	70	1
+Waterloo	150	79	0
+Europa	149	43	0
+Kottawa	149	85	1
+Saigon	149	85	0
+Chanda	149	54	0
+Woolwich	149	59	1
+Perahettiya	149	19	0
+Thurstan	149	26	0
+Pallesiya	148	82	0
+Chammanturai	148	73	0
+Kodaikanal	148	40	1
+Coomassie	148	23	0
+Diviture	147	52	0
+Dawson	147	52	0
+Mercara	147	64	0
+Dundee	147	77	1
+Turkish	147	64	0
+Kandupalata	147	49	0
+Bahia	147	67	1
+Walawwewatta	146	119	0
+Candia	146	34	0
+Skinner	146	117	0
+Raipur	146	55	0
+Udagampaha	146	58	0
+Hungary	146	83	1
+Nowgong	146	50	0
+Robertson	146	18	0
+Katugaha	145	65	0
+Monghyr	145	66	0
+Arcot	145	59	0
+Cornwall	145	97	1
+Bordeaux	145	92	1
+Galkissa	144	103	0
+Talangama	144	71	0
+Bijapur	144	39	0
+Kohonsiya	144	59	0
+Trincomalee District	143	104	1
+Bagdad	143	81	0
+Buckingham Palace	143	94	0
+Four Gravets	143	92	0
+Kattyawar	143	17	0
+Athens	143	81	1
+Gammaduwa	143	38	1
+Kontahela	143	28	0
+Hebrew	143	47	0
+Phil	143	10	0
+Matale District	142	108	1
+Topawewa	142	103	0
+Tokyo	142	49	1
+Kistna	142	39	0
+Kunchuttu	142	58	0
+Hazara	142	47	1
+Madawachchiya	142	102	0
+Ispahan	142	29	0
+Angola	142	61	0
+Famagusta	142	38	1
+Lond	142	38	0
+Labuduwa	141	88	1
+Mannar Island	141	89	1
+Salsette	141	52	1
+Bankshall	141	112	0
+Shillong	141	57	1
+Bulawayo	141	28	1
+Serdang	141	41	0
+Carolina	140	129	0
+Kahagolla	140	37	0
+Trincomalee Kachcheri	140	122	0
+Charterhouse	140	26	0
+Unawatuna	140	60	0
+Rothamsted	140	59	0
+Port Blair	140	53	0
+Ningpo	140	43	0
+Pallattara	140	18	0
+Pitadeniya	140	18	0
+Talapatkanda	140	15	0
+Weudawili	139	95	0
+Italian	139	100	0
+Nanaddan	139	126	0
+Galle Buck	139	97	0
+Golconda	139	50	1
+Madawala	138	82	1
+Cuddalore	138	66	1
+Lunama	138	67	0
+Neemuch	138	46	0
+Sibsagar	138	46	0
+Valentyn	138	68	0
+Trin	138	29	0
+Bahar	137	47	0
+Castries	137	35	1
+Paranagama	137	74	1
+Pundalu	137	83	0
+Moragolla	137	42	0
+Puna	137	18	0
+Sialkot	137	48	0
+Trincomallee	137	20	0
+Sokoto	137	49	1
+Mawatagama	137	43	0
+Kaduruwana	136	31	0
+Watagoda	136	84	0
+Russian	136	78	0
+Akuressa Resthouse	136	87	0
+Bingiriya	136	75	0
+Vennappuwa	136	71	0
+Kudagalboda	136	95	0
+Charlemont	136	24	0
+Bridgetown	136	41	1
+Aleppo	135	47	1
+Vannarponnai	135	99	0
+Wilson	135	89	0
+Ahmednagar	135	38	0
+Yarkand	135	32	0
+Rayigama	135	51	0
+Zaria	135	43	1
+Maradana Hospitals	135	57	0
+Bundelcund	134	28	0
+Hewawissa	134	78	0
+Euclid	134	50	0
+Nattandiya	134	106	1
+Marwar	134	39	0
+Kulu	134	52	1
+Kattywar	134	45	0
+Umballa	134	21	0
+Paldeniya	134	56	1
+African	134	82	0
+Gammeddegama	134	31	0
+Trivandrum	133	50	0
+Nuwaragampalata	133	81	0
+Nallur	133	80	1
+Connaught	133	17	0
+Mooltan	133	38	0
+Peermade	133	33	0
+Matale Kachcheri	133	108	0
+Tissamaharama	133	91	0
+Tropical Africa	133	61	1
+Rawal Pindi	133	29	0
+Carnac	133	16	0
+Tartary	133	39	1
+Bloemendhal	133	27	0
+Thana	132	41	0
+Otarapalata	132	97	0
+Attock	132	41	0
+Vancouver	132	60	1
+Mayfield	131	37	0
+Urugala	131	89	0
+Kahatapitiya	131	80	0
+Udugampola	131	89	0
+Udpalata	131	62	0
+Jhelum	131	55	1
+Ganegama	131	57	0
+Dummaladeniya	131	52	0
+Arippu	131	99	0
+Gampahasiya	131	70	0
+Konwewa	131	43	0
+Pallewela	131	44	0
+Morowaka	131	71	0
+Sarnath	131	34	0
+Deduru	130	74	0
+Bristol	130	88	1
+Jessore	130	49	0
+Nilgiri	130	46	0
+Aurangabad	130	32	0
+Macassar	130	40	0
+Weuda	129	82	0
+Monaragala	129	90	0
+Nakulugamuwa	129	86	0
+Manar	129	48	0
+Gandahe	129	71	0
+Nichola	129	52	0
+Cheltenham	129	35	1
+Modara	128	114	0
+Timbirigasyaya	128	65	0
+Trengganu	128	38	0
+Stockholm	128	97	1
+Lelwala	128	47	0
+Richmond	128	68	0
+Kaira	128	45	0
+Poonamallee	128	18	0
+Armenia	128	63	1
+Marichchukkaddi	128	48	0
+Frere	128	22	0
+Pakistan	128	20	0
+Eraur	127	57	0
+Sammanturai	127	76	0
+Bloemfontein	127	25	1
+Tolabowatta	127	17	0
+Layards	127	23	0
+Dadalla	126	91	0
+Lower Hewaheta	126	62	0
+Paiyagala	126	80	0
+Manipur	126	51	0
+Akmimana	126	71	0
+Balkh	126	21	0
+Enteritis	125	49	0
+Galagama	125	60	1
+Doombera	125	31	0
+Bentotte	125	77	0
+Halpatota	125	123	0
+Madrid	125	74	1
+Ghazipur	125	49	0
+Ratnagiri	125	42	0
+Hindoostan	125	37	0
+Leyden	125	52	0
+Vavuniya-Vilankulam	125	32	0
+Ming Yuen	125	9	0
+Akron	125	10	0
+Voeux	125	6	0
+Neuera	125	15	0
+Kottayam	124	39	1
+Barrackpore	124	44	0
+Ohiya	124	96	1
+Gonapinuwala	124	31	0
+Middeniya	124	40	0
+Maggonbadda	124	100	0
+Kendagolla	124	39	0
+Torrington	124	80	0
+Sambalpur	124	51	0
+Timor	124	38	1
+Shahabad	124	52	0
+Pietermaritzburg	124	39	1
+Marlborough	123	47	0
+Tebuwana	123	106	1
+Genoa	123	82	1
+Minneriya	123	72	1
+Deraniyagala	123	56	1
+Taggalla	123	31	0
+Rotumbe	123	114	0
+Nukualofa	123	17	0
+Tihawa	122	93	0
+Richmond Hill	122	49	0
+Asiatic	122	97	0
+Mahaiyawa	122	96	1
+Tiragandahe	122	99	0
+Mahalowa	122	43	0
+Jawatta	122	57	0
+Hakmana Resthouse	122	79	0
+Bhopal	122	45	0
+Vannarponne	122	64	0
+Honolulu	122	43	1
+Skinners	122	26	0
+Yatigala	122	10	0
+Mulkirigala	122	11	0
+Oman	122	31	1
+Molligoda	121	61	0
+British Possessions	121	57	0
+Ambatalenpahala	121	91	0
+Mirahawatta	121	37	0
+Katugampola Meda	121	65	0
+Ellewela	121	19	0
+Krian	121	48	0
+Mbabane	121	27	0
+Chutia Nagpur	121	19	0
+Clifford	121	24	0
+Akkara	120	74	0
+Kokkuvil	120	77	0
+Maradana Junction	120	73	0
+Almora	120	61	0
+Narahenpita	120	49	0
+Moragala	120	52	0
+Pundaluoya	120	49	1
+Paragammana	120	51	0
+Alexander	120	55	0
+Hobart Town	120	24	0
+Winnipeg	119	31	1
+Kurdistan	119	23	0
+Portland	119	69	0
+Bencoolen	119	47	1
+Korea	119	42	0
+Rangalla	118	99	0
+Manipay	118	64	1
+Windsor	118	88	0
+Narangoda	118	35	0
+Talwatta	118	53	0
+Kalupahana	118	83	0
+Lima	118	41	1
+Dehigaspe	118	34	0
+Ceylonese	118	49	0
+Watareka	118	34	0
+Kengalla	118	33	0
+Taku	118	13	0
+Upper Egypt	117	51	1
+Medapattu	117	72	0
+Yokohama	117	55	1
+Aldershot	117	38	1
+Arrear	117	103	0
+Sunderland	117	23	0
+Wadduwa	117	103	1
+Kiribatgala	117	19	0
+Limassol	117	36	0
+Sekondi	117	35	0
+Kota Bharu	117	17	1
+Kanthalai	116	87	0
+Hamilton	116	61	0
+Waralla	116	49	0
+Tunis	116	63	1
+Nuwarawewa	116	56	0
+Koddiyur	116	91	0
+Hellala	116	32	0
+Ulapane	116	77	1
+Dambagalla	116	72	0
+Embilipitiya	116	76	1
+Tibetan	116	31	0
+Toppu	115	74	0
+Madure	115	63	0
+Puliyantivu	115	77	0
+Wariyapola	115	102	1
+Tirappane	115	41	0
+Mantotte	115	53	0
+Eruvil	115	70	0
+Marichchukaddi	115	21	0
+Medaketiya	115	69	0
+Alutwewa	114	57	0
+Mandaduwa	114	50	0
+Attidiya	114	36	0
+Weeraketiya	114	63	1
+Sudan	114	38	0
+Bechuanaland	114	40	0
+Kiriwanapola	114	13	0
+Kashgar	114	32	1
+Kegalla-Polgahawela	113	78	0
+Magul Medagandahe	113	36	0
+Udaipur	113	32	1
+Parel	113	24	0
+Mussoorie	113	44	1
+Idamegama	113	25	1
+Goalpara	113	47	0
+Florence	113	69	1
+Uduvil	113	60	1
+Stann Creek	113	39	0
+Ethiopia	112	59	0
+Jampettah	112	85	0
+Elahera	112	48	0
+Lamington	112	13	0
+Milan	112	61	1
+Godavery	112	31	0
+Pomparippu	112	83	0
+Hardwar	112	35	0
+Bhamo	112	61	1
+Nelson	111	47	1
+Elabodagama	111	48	0
+Mirihana	111	84	0
+Mammunai	111	60	0
+Mannar District	111	76	1
+Kekanadura	111	30	0
+Buttala Wedirata	111	59	0
+Wedigune	111	26	0
+Kahandawa	111	23	0
+Kumbaloluwa	110	50	0
+Antalow	110	15	0
+Hantane	110	62	0
+Dover	110	53	1
+Mirzapur	110	51	0
+Neth	110	59	0
+Murree	110	54	1
+Smyrna	110	54	0
+Maho	110	76	0
+Easter	110	98	0
+Pulicat	110	36	1
+Balasore	110	56	0
+Taiping	109	56	1
+Pedris	109	19	0
+Bombay Presidency	109	59	1
+Mudukatuwa	109	38	0
+Wellampitiya	109	97	0
+Lewella	109	82	0
+Hurdwar	109	29	0
+Manilla	109	48	0
+Mawata	109	66	0
+Halloluwa	109	62	0
+Kelegam	109	54	0
+Ferozepore	109	33	0
+Linn	109	21	0
+Conjeveram	108	46	0
+Ratnapura Kachcheri	108	76	0
+Havana	108	43	1
+Godigomuwa	108	73	0
+Rotterdam	108	61	1
+Bharhut	108	29	0
+Roseau	108	34	1
+Kirillapone	107	72	0
+Madawachchi	107	63	0
+Puttur	107	58	0
+Kekirawa	107	80	0
+Berhampore	107	53	0
+Horagala	107	32	0
+Honduras	107	62	0
+Galagedera	107	52	0
+Anaivilundan	107	65	0
+Chittoor	107	44	1
+Rohilkhand	107	40	0
+Port Phillip	107	19	0
+Korteboam	106	87	0
+Andankulam	106	85	0
+Jaffna District	106	72	1
+Moradabad	106	49	0
+Pliny	106	61	0
+Rawatawatta	106	77	0
+Devonport	106	23	1
+Morawaka Resthouse	106	74	0
+Aburi	106	45	1
+Kuala Kangsar	106	40	1
+Fort Frederick	105	71	0
+Buller	105	90	0
+Dinapore	105	38	0
+Nannoya	105	32	0
+Arrack	105	72	0
+Hambegamuwa	105	79	0
+Nottingham	105	30	1
+Livingstone	105	26	1
+Togoland	105	44	0
+Trop	105	21	0
+Kamburupitiya Resthouse	104	83	0
+Tabbowa	104	70	0
+Kahalla	104	34	0
+Mullegama	104	31	0
+Porativu	104	61	0
+Ceara	104	32	0
+Bastar	104	18	0
+Benin	104	45	1
+Ihala Talawa	104	25	0
+Ajanta	104	35	0
+Kendawinna	104	8	0
+Jaffnapatnam	103	32	0
+Dandeniya	103	78	0
+Ganegoda	103	59	0
+Urapola	103	70	0
+Saurashtra	103	23	0
+Moorish	103	73	0
+Mugurugampola	103	74	1
+Mawala	103	55	0
+Kudagama	103	42	0
+Upper Chitpore	103	13	0
+Toledo	103	48	0
+Maradankadawala	102	83	0
+Galpotta	102	67	0
+Udugodagama	102	22	0
+Nannapurawa	102	27	0
+Mahagama	102	73	0
+Aligarh	102	46	0
+Alut	102	74	0
+Nuwara	102	73	0
+Christianity	102	57	0
+Lansdowne	102	28	0
+Ghazni	102	28	0
+Shiraz	102	45	1
+Knox	102	70	0
+Naivasha	102	18	0
+Ajunta	102	14	0
+Kullu	102	20	0
+Bellana	101	70	0
+Medina	101	39	0
+Bohemia	101	47	1
+Anuradhapura District	101	47	1
+Moscow	101	58	1
+Mahawatta	101	84	0
+Mulatiyana	101	47	0
+Dickoya	101	63	1
+Kirinde	101	59	0
+Ketawela	101	9	0
+Nuwera Ellia	101	41	0
+Gambia	101	50	0
+Port Darwin	101	49	0
+Jinkee	101	6	0
+Kadahapola	100	42	0
+Bhagalpur	100	42	0
+Harris	100	25	0
+Hurulupalata	100	74	0
+Lethenty	100	27	0
+Tellippalai	100	51	0
+Kudagoda	100	15	0
+Manbhum	100	45	0
+Basseterre	100	33	0
+Tunukkai	99	64	0
+Ajmer	99	52	0
+Copenhagen	99	72	1
+Hazaribagh	99	55	0
+Philadelphia	99	65	1
+Medagampattu	99	37	0
+Pantura	99	67	0
+Upper Sind	99	52	0
+Dixan	98	15	0
+Getambe	98	80	0
+Maggona	98	73	0
+Pallansena	98	93	0
+Hatagala	98	54	1
+Girgaum	98	20	0
+Udawela	98	34	0
+Tirhoot	98	50	0
+Massachusetts	98	35	1
+Katukenda	98	58	0
+Axim	98	44	1
+Meddeketiya	97	52	0
+Karaitivu	97	69	0
+Mafeking	97	25	0
+Nakuru	97	22	0
+Diga	97	8	0
+Univ	97	13	0
+Cottiar	96	53	0
+Jullundur	96	31	0
+Hitinawatta	96	86	0
+Anuradhapura Kachcheri	96	57	0
+Kotah	96	37	0
+Gauhati	96	47	0
+Dindigul	96	46	0
+Tennent	96	62	0
+Nilambe	96	52	0
+Tocklai	96	29	0
+Lhasa	96	27	1
+Kuching	96	41	1
+Trincomale	95	27	0
+Four Korales	95	73	0
+Manippay	95	70	0
+Bambarabotuwa	95	51	0
+Muppane	95	64	0
+Udayalata	95	60	0
+Kalbadevi	95	26	0
+Porto Novo	95	46	1
+Sheffield	95	64	1
+Nakanda	95	8	0
+Fremantle	95	42	1
+Idama	95	56	0
+Calabar	95	46	1
+Gonamutawa	95	14	0
+Karawanelle	95	15	0
+Surg	95	6	0
+Gandolaha	94	66	0
+Lower Egypt	94	41	1
+Dambawini	94	55	0
+Buenos Ayres	94	43	0
+Rugam	94	74	0
+Madhu	94	66	0
+Hangran	94	42	0
+Candahar	94	24	0
+Kudawewa	94	53	0
+Palata	94	9	0
+Bataduwa	94	64	0
+Angoda	94	66	0
+Osaka	94	35	1
+Annam	94	57	0
+Telingana	94	15	0
+Takoradi	94	26	0
+Kabete	94	30	1
+Persien	93	14	0
+Habaraduwa	93	72	0
+Gandara	93	72	1
+Adowa	93	18	0
+Axum	93	15	0
+Clifton	93	40	0
+Galupiyadda	93	63	0
+Dunedin	93	42	1
+Dewundara	93	72	0
+British Empire	93	41	1
+Marathi	93	40	0
+Pasage	93	61	0
+Midigama	93	47	0
+Nintavur	93	62	1
+Rekawa	93	18	0
+Corea	93	30	0
+Jacobabad	93	38	1
+Rambukpota	93	26	0
+Suratte	93	9	0
+Berkeley	93	24	0
+Corozal	93	22	1
+Koswatta	92	53	0
+Jidda	92	22	0
+Munich	92	47	1
+Palugama	92	67	1
+Welipatanwila	92	40	0
+Pitigala	92	65	0
+Kiraweli	92	59	0
+Mahabaleshwar	92	36	0
+Wilpita	92	40	0
+Pottuvil	92	67	1
+Madabawita	92	45	0
+Rajmahal	92	37	0
+Kohowilakitulwattegama	92	7	0
+Kalawellawa	92	23	0
+Mihintala	92	22	0
+Mandapam Camp	92	39	0
+Dartonfield Estate	92	34	0
+Hatalispaha	91	55	0
+Prussia	91	57	1
+Kandesh	91	16	0
+Bezwada	91	35	0
+Scandinavia	91	50	1
+Bali	91	38	0
+Sessional Paper	91	56	0
+Lokoja	91	34	1
+Andaluwa	91	19	0
+Haragama	91	58	0
+Arizona	91	45	0
+Albany	91	57	1
+Panchikawatte	91	20	1
+Levuka	91	38	1
+Saccardo	91	13	0
+Habarana	90	59	1
+Verbindung	90	16	0
+Walagedara	90	57	0
+Cocanada	90	32	0
+Indians	90	48	0
+Sukkur	90	44	1
+Kinniyai	90	71	0
+Pugoda	90	56	0
+Walgama	90	74	0
+Roorkee	90	43	1
+Sinhala	90	43	0
+Kalany	90	44	0
+Kohombepola	90	12	0
+Maseru	90	26	0
+Karli	90	27	0
+Kelaart	90	11	0
+Poonamallee High	90	8	0
+Nagalagam	89	71	0
+Potuhera	89	40	0
+Talawakelle	89	42	1
+Havilland Branch	89	76	0
+Kalkuda	89	48	0
+Weliwatta	89	31	0
+Udapola Otota	89	63	0
+Kurunegala Kachcheri	89	60	0
+Asgiriya	89	48	0
+Galtude	89	77	0
+Belfast	89	57	1
+Kandupita	89	56	0
+Wangie	89	47	0
+Sinhalese Districts	89	86	0
+Hooghly	89	43	0
+Haldanduwana	89	53	0
+Tokio	89	47	0
+Maramba	89	26	0
+Mathura	89	26	0
+Martaban	89	41	0
+Kurukude	89	12	0
+Launceston	89	39	1
+Bornu	89	36	0
+Culloden	89	35	1
+Mongolia	89	29	1
+Mosul	89	26	0
+Muar	89	27	0
+Inamaluwa	88	51	1
+Kellania	88	23	0
+Rambewa	88	64	0
+Vidattaltivu	88	65	0
+Albert	88	52	0
+Rohilcund	88	29	0
+Lloyd	88	58	0
+Kalubowila	88	45	0
+Urugamuwa	88	30	0
+Badureliya	88	46	0
+Kotaweraudagama	88	10	0
+Etampitiya	88	17	0
+Peaty Soils	88	5	0
+Bowala	87	30	0
+Suakin	87	33	1
+Dunsinane	87	16	0
+Horton	87	75	0
+Tangalla Resthouse	87	66	0
+Anguruwella	87	74	0
+Katana	87	76	0
+Mutur	87	53	0
+Umritsur	87	21	0
+Mirzapore	87	49	0
+Tanipperu	87	37	0
+Beluchistan	87	18	0
+Pasbetal	87	83	0
+Wasala	87	26	0
+Yorkshire	87	61	1
+Ellore	87	28	1
+Onitsha	87	36	0
+Unagolla	87	35	0
+Meppadi Club	87	18	0
+Hindoostanee	87	19	0
+Nilpanagoda	86	61	0
+Rotawewa	86	58	1
+Malayalam	86	36	0
+Morar	86	21	0
+Rajkot	86	31	0
+Akola	86	39	0
+Kobe	86	36	1
+Yercaud	86	34	1
+Ohio	86	45	0
+Little Tibet	86	19	0
+Palk	86	34	0
+Achin	86	25	0
+Hetahaye	86	55	0
+Philippines	86	39	1
+Awissawella	86	15	0
+Palawela	86	16	0
+Bhutan	86	32	1
+Malayan	86	65	0
+Kanupelella	86	35	0
+Marichchikaddi	86	20	0
+Anuradhapoora	86	15	0
+Mahawewa	85	55	0
+Jesus	85	36	0
+Pussella	85	54	1
+Rajahmundry	85	37	0
+Bikke	85	72	0
+Netherlands India	85	48	0
+Mesne Process	85	45	0
+Jeddah	85	48	1
+Akuramboda	85	45	0
+Lahoul	85	32	0
+Avondale	85	42	0
+Ahmadabad	85	22	0
+Ilorin	85	42	1
+Udakumbalwela	85	15	0
+Namaneliya	85	20	0
+Essequibo	85	41	1
+Khiva	85	26	1
+Levant	85	9	1
+Carthy	85	15	0
+Davidson	85	24	0
+Mirissa	84	63	0
+Purneah	84	33	0
+Ballarat	84	28	1
+Migahawatta	84	74	0
+Kelebokka	84	63	0
+Induruwa	84	68	0
+Godigamuwa	84	44	0
+Akbar	84	40	0
+Wembley	84	31	1
+Kochchikada	84	52	0
+Scinde	84	33	0
+Tahiti	84	55	1
+Roumania	84	46	0
+Asansol	84	35	0
+Rajpootana	84	27	0
+Dewalegama	84	18	0
+Trimen	84	26	0
+Nawela	83	12	0
+Serendib	83	57	0
+Phthisis	83	57	0
+Rajakumarawanni	83	72	0
+Lyons	83	59	0
+Mulleriyawa	83	55	0
+Siduwa	83	73	0
+Nagasaki	83	34	1
+Polynesia	83	50	1
+Egoda Uyana	83	44	0
+Bilihul	83	76	0
+Newport	83	35	0
+Mawarala	83	17	0
+Welikemulla	83	24	0
+Girnar	83	38	0
+Udalaelegama	83	5	0
+Silhet	83	23	0
+Roxb	83	25	0
+Pollonnaroowa	83	8	0
+Sepang	83	8	0
+Kepu	82	79	0
+Arkeko	82	12	0
+King George	82	51	0
+Gewilipitiya	82	75	0
+Cumberland	82	57	1
+Egodapota	82	49	0
+Prince Edward	82	44	0
+Charles	82	53	0
+Malaysia	82	47	1
+Nederlandsch	82	30	0
+Welgolla	82	7	0
+Kuala Selangor	82	41	0
+Ambagahawatta	81	77	0
+Trichur	81	33	0
+Ettiligoda	81	54	0
+Tumpalata	81	45	0
+Ooty	81	27	1
+Illinois	81	39	1
+Gangawata	81	42	0
+Navadun	81	16	0
+Uyana	81	35	0
+Chitral	81	36	0
+Koskanuwa	81	16	0
+Ipoh	81	47	1
+Machakos	81	18	0
+Jaya	81	20	0
+Senapatiya	81	12	0
+Bamian	81	16	0
+Tickell	81	25	0
+Bremersdorp	81	23	0
+Reigam	81	12	0
+Bogahawatta	80	74	0
+Meddewatta	80	61	0
+Saxony	80	56	0
+Algiers	80	52	1
+Flanders	80	46	1
+Palghat	80	44	0
+Lower Dikoya	80	51	0
+Denapitiya	80	43	0
+Ratmale	80	56	0
+Darwin	80	53	1
+Tezpur	80	46	1
+Udugoda Udasiya	80	27	0
+Lakhimpur	80	40	0
+Kaigalle	80	24	0
+Ennaruwa	80	6	0
+Ragalla	79	55	0
+Madurankuli	79	67	0
+Arthur	79	33	0
+Gilimale	79	40	0
+Arabian	79	63	0
+Panawala	79	43	0
+Kirimetiya	79	49	0
+Kotiyagala	79	46	1
+Buttala-Wedirata	79	32	0
+Wallajah	79	12	0
+Cawnpur	79	10	0
+Kalinga	79	48	0
+Jamestown	79	38	0
+Negumbo	78	34	0
+Galewela	78	52	1
+Kaduganawa	78	41	0
+Ganga Ihala	78	40	0
+Howpe	78	23	0
+Millawa	78	23	1
+Kandapalle	78	48	0
+Seistan	78	23	0
+Punakari	78	44	0
+Thayetmyo	78	28	0
+Hissar	78	37	0
+Kalagampalata	78	60	0
+Kottiyar	78	46	0
+Guernsey	78	40	1
+Alagala	78	35	1
+Puerto Rico	78	37	1
+Wigamuwa	78	29	0
+Narahenpitiya	78	35	0
+Handugala	78	17	0
+Dambadiva	78	28	0
+French Indo	78	42	0
+Minneria	78	16	0
+Edmonton	78	26	0
+Townsville	78	36	1
+Kalaganwatta	77	38	0
+Mediyawa	77	60	0
+Gordon	77	40	0
+Santiago	77	50	1
+Walpola	77	47	0
+Mahapotana	77	40	0
+Mattakkuliya	77	48	0
+Beminiyanwila	77	15	0
+Galkadawala	77	47	0
+Charni	77	18	0
+Warakapola	77	42	0
+Norfolk	77	51	1
+Akurugoda	77	44	0
+Kotadeniyawa	77	69	0
+Kandukara Pahala	77	31	0
+Cromwell	77	30	0
+Alberta	77	41	1
+Murshidabad	77	41	0
+Pattiyakumbura	77	23	0
+Galpotteyaya	77	7	0
+Bengale	77	10	0
+Nathan	77	8	0
+Port Moresby	77	33	1
+Walahapitiya	76	41	0
+Enteric Fever	76	55	0
+Welikada Jail	76	65	0
+Chunar	76	35	0
+Cramer	76	59	0
+Pupuressa	76	68	0
+Port Adelaide	76	36	1
+Berbice	76	44	1
+Ganewatta	76	36	1
+Talaramba	76	50	0
+Randombe	76	40	0
+Beruwalbadda	76	70	0
+Karaiur	76	57	0
+Kanawar	76	18	0
+Raniganj	76	38	0
+Poland	76	45	1
+Godavari	76	35	0
+Mampe	76	52	0
+Welipenna	76	50	0
+Kotta	76	31	0
+Hinbunna	76	29	0
+Angulmaduwa	76	60	0
+Fernando	76	40	0
+Canterbury	76	48	1
+Russa	76	17	0
+Kanawa	76	6	0
+Jour	76	32	0
+Piso	76	5	0
+Khelat	76	11	0
+Ridigama	76	19	0
+Cayo	76	35	0
+Kalahe	75	26	0
+Basra	75	42	1
+Mapalagama	75	36	0
+Harrington	75	21	0
+Wardha	75	37	0
+Geelong	75	25	0
+Dodanwala	75	34	0
+Ambewatte House	75	54	0
+Indian States	75	27	0
+Reay	75	12	0
+Wardian	75	45	0
+Hakgalla	75	42	0
+Etalai	75	36	0
+Koramburuwana	75	36	0
+Lloyds	75	39	0
+Jalpaiguri	75	39	0
+Swansea	75	27	1
+Kilindini	75	18	0
+Glenlyon	75	36	0
+Tamaduwa	75	8	0
+Curepipe	75	32	1
+Tati	75	16	0
+Wien	75	24	0
+Maart	75	7	0
+Shafraz	75	6	0
+Lower Canada	75	30	1
+Kuala Trengganu	75	16	0
+Wirawila	74	51	0
+Tripoli	74	41	0
+James	74	63	0
+Nelundeniya	74	38	0
+Maminiya	74	51	0
+Candea	74	11	0
+Mysore State	74	50	0
+Hindoo	74	45	0
+Somerset House	74	13	1
+Palembang	74	50	1
+Kammala	74	27	0
+Madu	74	35	0
+Pinnawala	74	31	1
+Peradeniya Junction	74	32	0
+Kandukara Ihala	74	48	0
+Belmont	74	50	0
+Balukawala	74	17	0
+Harrison	74	47	0
+Karical	74	14	0
+Mahe	74	21	0
+Nyassaland	74	23	0
+Deniyaya Resthouse	74	52	0
+Elliott	74	30	0
+Turnour	74	39	0
+Buddha Gaya	74	42	0
+Tulagi	74	21	0
+Upatissa	73	49	0
+Baltimore	73	35	1
+Italia	73	27	0
+Ruanwelle	73	47	0
+Palamcottah	73	34	0
+Nimar	73	36	1
+Abbottabad	73	31	0
+Exeter	73	38	1
+Clyde	73	39	0
+Assyria	73	29	0
+Hudson	73	45	0
+Dera Ismail	73	42	0
+Gilgit	73	36	0
+Ouva	73	31	0
+Falmouth	73	41	1
+Indochina	73	12	0
+Vryburg	73	23	0
+Metipimbiya	73	8	0
+Urapotta	73	14	0
+Pataliputra	73	35	0
+Gloucester	73	30	0
+Spiti	73	21	0
+Dutch Guiana	73	26	0
+Christmas Island	73	28	1
+Kuala	73	8	0
+Karaiyur	72	52	0
+Talapitiya	72	53	0
+Kahatagahawatta	72	69	0
+Missouri	72	38	1
+Folge	72	7	0
+Hulfsdorp	72	53	0
+Kaleliya	72	42	0
+Sutherland	72	48	1
+Kurundu	72	47	0
+Kalegana	72	35	0
+Etawah	72	31	0
+Hughes	72	17	0
+Godakawela	72	44	0
+Upper Canada	72	29	1
+Resthouse	72	59	0
+Graham	72	20	0
+Brahma	72	42	0
+Tittawelgala	72	7	0
+Dahomey	72	39	0
+Hevea Braziliensis	72	12	0
+Morotto	71	27	0
+Tataparai	71	37	0
+Galway	71	50	1
+Koggala	71	56	1
+Welgama	71	45	0
+Dankotuwa	71	60	0
+Fort Garry	71	17	0
+Warakagoda	71	49	1
+Silchar	71	40	1
+Kulugammanasiya	71	19	0
+Palatota	71	65	0
+Rangpur	71	34	0
+Hewawisse	71	37	0
+Mekran	71	24	0
+Murray	71	48	0
+Ruhuna	71	33	0
+Wegama	71	12	0
+Alupotdeniya	71	11	0
+Roxburgh	71	37	0
+Saklaspur	71	18	0
+Seremban	70	48	1
+Dimbulla	70	56	0
+Welisara	70	48	0
+Shahpur	70	40	0
+Glencairn Estate	70	42	0
+Maturata Fort	70	38	0
+Ellagawa	70	42	0
+Killinochchi	70	36	0
+Guildford	70	54	1
+Gujarati	70	37	0
+Shimoga	70	34	0
+Thalawisideke	70	43	0
+Akurala	70	63	0
+Bogambra	70	53	0
+Scarborough	70	40	1
+Nilambur	70	35	0
+Mahawela	70	28	0
+Gandahaye	70	42	0
+Panangala	70	14	0
+Horagolla	70	37	0
+Kinchigune Medagama	70	11	0
+Rambodde	70	48	0
+Waga	70	48	1
+Kehelwala	70	25	0
+Jamshedpur	70	33	0
+Coconada	70	38	0
+Dawatagama	70	12	0
+Alabama	70	37	1
+Haidarabad	70	12	0
+Kikuyu	70	17	0
+Udagomadiya	70	12	0
+Kadigamuwa	70	30	0
+Augustus	70	7	0
+Yola	70	22	0
+Anguilla	70	29	1
+Mackenzie	69	47	0
+Jaffa	69	33	1
+Kongahawatta	69	63	0
+Wagapanaha Pallesiya	69	27	0
+Maholawa	69	15	0
+Pananwela	69	9	0
+Idangoda	69	58	0
+Maharashtra	69	25	0
+Elgin	69	50	0
+Dhubri	69	28	1
+Musali	69	46	0
+Etanamada	69	69	0
+Brazilian	69	51	0
+Singhbhum	69	39	0
+Cochinchina	69	29	0
+Galbokka	69	26	0
+Mahavilla	69	45	0
+Kaluaggala	69	36	0
+Denepitiya	69	42	0
+Siamese	69	44	0
+Kiripitiya	69	26	0
+Diyapotagam	69	47	0
+Madulkelle	69	34	0
+Dagonna	69	43	0
+Kalat	69	24	0
+Wellewela	69	11	0
+Torres Straits	69	33	0
+Pollachi	69	17	1
+Trincomali	69	20	0
+Lautoka	69	27	1
+Grand Cayman	69	23	1
+Ampare	68	52	0
+Somerset	68	59	1
+Galle Kachecheri	68	51	0
+Pasbage	68	44	0
+Agri	68	26	0
+Wodehouse	68	16	0
+Pickering	68	47	0
+Daswatta	68	40	0
+Henamulla	68	66	0
+Paradowewatta	68	68	0
+Godakumbura	68	53	0
+Hataramodara	68	68	0
+Iceland	68	29	1
+Rewa	68	37	0
+Pennsylvania	68	32	1
+Nurpur	68	18	0
+Kiriella	68	40	0
+Kalkudah	68	47	1
+Lenama	68	19	0
+Vanni	68	26	0
+Toungoo	68	34	0
+Kandutulana	68	58	0
+Urumutta	68	13	0
+Ambepusse	68	35	0
+Barbary	68	36	0
+Diddenipota	68	16	0
+Digalle Udagama	68	7	0
+Diganetenna	68	9	0
+Saka	68	22	0
+Cananor	68	13	0
+Rajputanah	68	6	0
+Kudattanai	67	37	0
+Nalande	67	54	0
+Perlis	67	26	1
+Matele	67	32	0
+Hinnarangolla	67	14	0
+Kalupe	67	18	0
+Kalutara Kachcheri	67	49	0
+Madugoda	67	41	1
+Pita Kotte	67	45	0
+Egoda	67	57	0
+Westminster Abbey	67	42	0
+King Edward	67	42	0
+Gurgaon	67	23	0
+Jorhat	67	23	0
+Oregon	67	42	1
+Salvador	67	23	0
+Dera Ghazi	67	33	0
+Williams	67	25	0
+Ginigathena	67	45	0
+Kensington	67	38	1
+Malimmada	67	22	0
+Your Excellency	67	38	0
+Moreton	67	41	0
+Croydon	67	41	0
+Anaivulundan	67	43	0
+Peddapitiya	67	15	0
+Syriam	67	19	0
+Anooradhapoora	67	26	0
+Lamu	67	15	1
+Ettalapitiya	67	10	0
+Gozo	67	29	1
+Budha	67	21	0
+Etnawala	67	11	0
+Ophir	67	38	1
+Rajasthan	67	17	0
+Toro	67	27	0
+Hunupitiya Lake	67	20	0
+Hullers	67	14	0
+Natywagon	67	8	0
+Batu Pahat	67	20	1
+Walukarama	67	9	0
+Grevillea	67	13	0
+Arab	66	43	0
+Battaramulla	66	48	0
+Mullaitivu District	66	50	1
+Urugasmanhandiya	66	45	0
+Udispattu	66	51	1
+Delagoa	66	38	0
+Kahagalla	66	63	0
+Polommaruwa	66	28	0
+Kayman	66	50	0
+Hettimulla	66	61	1
+Gintupitiya	66	56	0
+Lawrence	66	36	0
+Ketanwila	66	29	0
+Udapone	66	31	0
+Anamaduwa	66	39	1
+Vankalai	66	39	0
+Kirkee	66	20	0
+Sherbro	66	32	0
+Shan	66	18	0
+Latin America	66	26	1
+Belgian Congo	66	27	1
+Galetumba	66	12	0
+Malindi	66	14	1
+Pahalawewu	66	33	0
+Marakolliya	66	13	0
+Mantivu	66	42	0
+Ghent	66	16	1
+Icones	66	14	0
+Jetawana	66	11	0
+Jalalabad	66	13	0
+Mysor	66	9	0
+Praslin	66	31	1
+Trinkomalee	66	6	0
+Madangahawatta	65	61	0
+Thebes	65	40	0
+Canarese	65	33	0
+Leeds	65	40	1
+Nakkawatta	65	31	0
+Anavilundan	65	55	0
+Alleppey	65	31	0
+Idangepola	65	14	0
+Bilaspur	65	27	0
+Kalalpitiya	65	22	0
+Columbia	65	45	0
+Maldah	65	27	0
+Paraguay	65	44	1
+Arrakan	65	26	0
+Finland	65	33	1
+Biyagama	65	28	0
+Arandara	65	55	0
+Vakaneri	65	42	0
+Kalamulla	65	27	0
+Kitala Batgama	65	7	0
+Shikarpur	65	28	0
+Bamunugama	65	20	0
+Kolar	65	36	0
+Ripon	65	19	1
+Supari Baug	65	10	0
+Warangal	65	21	0
+Jellalabad	65	17	0
+Kosgolla	65	31	0
+Ankole	65	31	1
+Inuvil	65	48	0
+Bardwan	65	15	0
+Walasmulla Resthouse	65	44	0
+Nagari	65	17	0
+Samarcand	65	24	0
+Bikanir	65	26	0
+Apia	65	26	1
+Merv	65	23	0
+Mahomed	65	20	0
+Ukamba	65	19	0
+Karunaval	64	51	0
+Moorshedabad	64	29	0
+Weliweriya	64	50	0
+Hatton House	64	53	0
+Valigamam	64	53	0
+Cordiner	64	47	0
+Welapura Kalutara	64	41	0
+Essex	64	47	1
+Upper Burmah	64	30	0
+Connecticut	64	39	1
+Etipola	64	28	0
+Handagama	64	31	0
+Gansabhawa	64	29	0
+Wellawayakorale	64	33	0
+Kurunda	64	31	0
+Ulhitiyawa	64	36	0
+Gorakawala	64	21	0
+Borella Cross	64	30	0
+Edin	64	27	0
+Algoa	64	36	0
+Mlanje	64	30	0
+Mycological	64	28	0
+Paphos	64	24	0
+Mongalla	64	13	0
+Isaiah	64	32	0
+Karaputugala	64	20	0
+Talammehera	64	14	0
+Mindanao	64	29	1
+Rajasinghe	64	17	0
+Tayouan	64	10	0
+Leipzig	63	43	1
+Antioch	63	27	0
+Talpitiya	63	56	0
+Ambawela	63	52	1
+Udugoda	63	42	0
+Kesbewa	63	35	1
+Kaduwela	63	42	0
+Singakkuliya	63	46	0
+Chunnakam	63	46	1
+Chetnole Branch	63	53	0
+Nagar	63	40	0
+Chota Nagpore	63	31	0
+Napier	63	23	1
+Pallepone	63	24	0
+Kinta	63	45	0
+Delwita	63	42	1
+Kiang	63	21	0
+Handapangoda	63	40	1
+Aluwihare	63	52	0
+Bulatsinhala	63	37	0
+Amunugama	63	32	0
+Asmagoda	63	15	0
+Jammu	63	41	0
+Iriyagama	63	30	0
+Bulgaria	63	34	0
+Dimboola	63	29	0
+Divigan	63	5	0
+Hilageaina	63	10	0
+Alfred House	63	14	0
+Kalugamuwa	63	20	0
+Dewedda	63	10	0
+Kuruviti	63	6	0
+Gangekumbura	63	5	0
+Jinja	63	29	0
+Annexure	63	22	0
+Yukon	63	18	1
+Waikkal	62	49	0
+Kattankudi	62	55	0
+King William	62	30	0
+Kosgahawatta	62	57	0
+Magammana	62	37	0
+Batugedara	62	36	0
+Kanda	62	38	0
+Yakwila	62	24	0
+Kehelwatta	62	35	0
+Cheltenham College	62	19	0
+Ambegamuwa	62	49	0
+Kunawar	62	18	0
+Horton Plains	62	43	0
+Kendangamuwa	62	32	1
+Dankoluwa	62	21	0
+Hattiniya	62	31	0
+Puwakdeniya	62	29	0
+Mipawita	62	10	0
+Arattana	62	25	0
+Balehonnur	62	21	0
+Kansas	62	34	1
+Bonthe	62	18	0
+Kordofan	62	27	1
+Yakarawatta	62	10	0
+Horawinna	62	19	0
+Niralgama	62	5	0
+Koordistan	62	12	0
+Damiya	62	7	0
+Phya	62	5	0
+Kalutara Totamune	61	38	0
+Palatuwa	61	40	0
+Ptolemy	61	43	0
+Dickman	61	40	0
+Gannawe	61	23	0
+Botale	61	28	0
+Roehampton	61	32	0
+Walana	61	41	0
+Wanduramba	61	27	0
+Hambangtotte	61	25	0
+Ujjain	61	23	0
+Kerala	61	38	0
+Siphalese	61	28	0
+Galasiya	61	15	0
+Kutch	61	23	0
+Gongawala	61	27	0
+Chandernagore	61	31	0
+Mugunuwatawana	61	17	0
+Pickerings	61	22	0
+Galahitiyawa	61	26	0
+Worcester	61	46	1
+Haarlem	61	27	1
+Kanahalagama	61	16	0
+Balawala	61	22	0
+Rama	61	23	0
+Matabeleland	61	20	1
+Bogamuwa	61	14	0
+Alupota	61	30	0
+Nugawela	61	34	1
+Diyadora	61	17	0
+Lower Perak	61	36	0
+Kaghan	61	14	0
+Olympia	61	21	1
+Fredrica	61	13	0
+Tarawa	61	20	0
+Cayman Brac	61	12	0
+Bulatkohopitiya	60	22	0
+Ketawala	60	28	0
+Galpata	60	59	0
+Tanniyuttu	60	52	0
+Bihalpola	60	21	0
+Pasdum	60	39	0
+Bedford	60	24	0
+Amraoti	60	29	0
+Kolaba	60	32	0
+Dombagoda	60	39	0
+Kindelpitiya	60	37	0
+Nadukadu	60	43	0
+Deesa	60	21	0
+Mantota	60	50	0
+Maturatta	60	29	0
+Laggala Pallesiya	60	23	0
+Udumagama	60	17	0
+Plumbago	60	37	0
+Ambalangoda Resthouse	60	53	0
+Hastings	60	50	1
+Tirhut	60	23	0
+Bukoba	60	27	0
+Godegama	60	18	0
+Gannoruwa	60	25	1
+Ajmeer	60	12	0
+Selbourne	60	18	0
+Singapore Island	60	15	0
+Manaos	60	17	0
+Kotuwegoda	59	54	0
+Singalese	59	33	0
+Vithanaivalavu	59	50	0
+Hubli	59	18	0
+Wellawa	59	45	0
+Rajakadaluwa	59	55	0
+Yatawara	59	39	0
+Nowshera	59	31	0
+Kamptee	59	20	0
+Chefoo	59	29	0
+Saharunpore	59	32	0
+Colorado	59	37	1
+Chhattisgarh	59	27	1
+Andiambalama	59	48	0
+Bolgoda	59	46	0
+Bandattara	59	58	0
+Asoka	59	44	0
+Kongala	59	22	0
+Teneriffe	59	34	0
+Waturakumbura	59	15	0
+Uwaragala	59	8	0
+Jabalpur	59	24	1
+Dinajpur	59	23	0
+Myitkyina	59	29	0
+Delisle	59	6	0
+Paiyagalbadda	59	50	0
+Umgeni	59	15	0
+Tismalpola	59	11	0
+Aswedduma	59	11	0
+Pugalla	59	12	0
+Hevea Brasiliensis	59	13	0
+Kanouj	59	19	0
+Tantri	59	5	0
+Vivekananda	59	12	0
+Alutmawatte	59	19	0
+Norfolk Island	59	29	1
+Siripa	59	9	0
+Seven Korales	58	47	0
+Willachchiya	58	43	0
+Sakamam	58	41	0
+Idangapola	58	15	0
+Cape Breton	58	24	0
+Gurdaspur	58	24	0
+Barnes	58	56	0
+Tammita	58	37	0
+Upcot	58	56	0
+Millagahawatta	58	56	0
+Gandaha	58	29	0
+Navsari	58	15	0
+Shakespeare	58	43	0
+Dehra Doon	58	26	0
+Furreedpore	58	8	0
+Netherlands	58	14	1
+Madarawa	58	50	0
+Wakwella	58	42	0
+Migahatenna	58	42	0
+Gingran	58	27	0
+Halgran	58	34	0
+Talawatuhenpita	58	52	0
+Ukuwela	58	41	1
+Iranaimadu	58	35	0
+Saram	58	14	0
+Mahagedarawatta	58	52	0
+Egoda Kolonnawa	58	38	0
+Yakwala	58	30	0
+Neluwa	58	21	0
+Nicol	58	15	0
+Haileybury	58	35	0
+Hewahette	58	43	0
+Tamul	58	31	0
+Hlatikulu	58	21	0
+Obuasi	58	21	0
+Pinnawala Estate	58	52	0
+Medilla	58	13	0
+Abakolawewa	58	8	0
+Hiripitiya Resthouse	58	22	0
+Whitehall	58	50	1
+Panaval	58	5	0
+Khotan	58	23	0
+Meppadi	58	21	0
+Bukit Mertajam	58	20	0
+Doolana	58	6	0
+Udawakamulla	57	24	0
+Devilana	57	48	0
+Hali	57	47	0
+Gondar	57	16	0
+Mandaitivu	57	27	0
+Mahagalla	57	56	0
+Mirusuvil	57	41	0
+Talawatugoda	57	47	0
+Kalyan	57	22	0
+Ancient India	57	31	0
+Kanuwana	57	28	0
+Midnapore	57	38	0
+Versailles	57	43	1
+Kamrup	57	34	0
+Sydapet	57	17	0
+Mahabage	57	35	0
+Addison	57	29	0
+Yalagala	57	32	0
+Pategama	57	46	0
+Poramadala	57	18	0
+Gangala Udasiya	57	22	0
+Bahamas	57	39	0
+Hoshangabad	57	35	0
+Christchurch	57	37	1
+Magedara	57	25	0
+Jubbulpur	57	18	0
+Rajamundry	57	18	0
+Elephanta	57	23	0
+Mahabalipur	57	16	0
+Nigumbo	57	10	0
+Kirman	57	19	0
+French Guiana	57	38	1
+Indonesia	57	29	0
+Gaberones	57	15	0
+Microsoft Corporation	57	57	0
+Mamadola	56	40	0
+Dhalac	56	13	0
+Crete	56	40	1
+Dotale	56	52	0
+Betracht	56	11	0
+Stewart	56	49	0
+Nachchikali	56	36	0
+Cheku	56	48	0
+Campbell	56	46	0
+Dunuwila	56	28	1
+Byculla	56	24	0
+Victoria Gardens	56	10	0
+Akkarapattu	56	33	0
+Medamahanuwara	56	46	0
+Maduru	56	50	0
+Sussex	56	35	1
+Leicester	56	33	1
+Warwick	56	41	1
+Charing Cross	56	38	0
+Kohoka	56	26	0
+Meddegama	56	37	0
+Galkulam	56	47	0
+Narawelpita	56	16	0
+Kalladi	56	28	0
+Kadiragoda	56	15	0
+Mamunai	56	29	0
+Bambarenda	56	27	0
+Carlisle	56	35	1
+Khetwadi Back	56	5	0
+Busoga	56	36	1
+Araboda	56	8	0
+From Galle	56	19	0
+Sigiri	56	45	0
+Kuruppu	56	18	0
+Cochim	56	10	0
+Madr	56	5	0
+Ellalamulla	55	37	0
+Leyden Bastion	55	40	0
+Hoogly	55	21	0
+British Indian	55	26	0
+Hitinagedarawatta	55	47	0
+Morawak Korale	55	48	0
+Mahawila	55	37	0
+Teligama	55	38	0
+Kakkapalliya	55	51	0
+Chamba	55	25	0
+Kottiar	55	37	0
+Maligawatta	55	43	0
+Angulana	55	48	0
+Hoshiarpur	55	25	0
+Ahmednuggur	55	19	0
+Blackpool	55	43	1
+Ittapana	55	37	0
+Hewagama	55	46	0
+Idamagama	55	17	0
+Embulgama	55	55	0
+Gorakagahatotupola	55	47	0
+Okewela	55	25	0
+Maradankadawela	55	44	0
+Haloluwa	55	31	1
+Tittaweligandahe	55	23	0
+Lala	55	23	0
+Vera Cruz	55	19	0
+Rampur	55	29	0
+Paragala	55	17	0
+Mian	55	16	0
+Tatta	55	27	0
+Bellasis	55	16	0
+Bannu	55	25	1
+Messina	55	36	1
+Yalkumbura	55	15	0
+Wilattawa	55	16	0
+Saputantirikanda	55	27	0
+Francistown	55	16	0
+Homagama	55	39	0
+Ahugoda	55	20	0
+Udukah	55	18	0
+Kobbewela	55	11	0
+Nelawa	55	11	0
+Rohana	55	10	0
+Ezekiel	55	14	0
+Cantonese	55	11	0
+Kumaran Ratnam	55	7	0
+Cockburn Harbour	55	24	0
+Meean Meer	55	9	0
+Jubaland	55	11	1
+Walpita	54	29	0
+Chulipuram	54	29	0
+Polpogoda	54	39	0
+Medagoda	54	45	0
+Pelana	54	33	0
+Dalugama	54	40	1
+Koholankala	54	41	0
+Vellavaya	54	5	0
+Leyn Baan	54	46	0
+Bradford	54	35	0
+Panipat	54	15	0
+Mazagon	54	30	0
+Goalundo	54	36	0
+Awisawella	54	26	0
+Ulwar	54	26	0
+Delgoda	54	28	0
+Naulla	54	45	0
+Nugapitiya	54	29	0
+Madola	54	22	0
+Gombaddala	54	18	0
+Beligala	54	24	0
+Madapata	54	11	0
+Udagaha	54	54	0
+Radawana	54	25	0
+Nambadaluwa	54	21	0
+Mangoda	54	24	0
+Amanawala	54	17	0
+Islam	54	27	0
+Aryan	54	41	0
+Puwakbodaowita	54	18	0
+Lady Horton	54	46	0
+Ehalakanda	54	19	0
+Waltair	54	33	0
+Khurda	54	17	0
+Mirisgoni	54	31	0
+Port Jackson	54	27	0
+Ismailia	54	21	1
+Mahawatte	54	19	0
+Nachcha	54	35	0
+Kinsey	54	21	0
+Tanna	54	23	0
+Makran	54	14	0
+Nankin	54	30	0
+Horambawa	54	9	0
+Paddapitiya	54	9	0
+Galayaya	54	14	0
+Madahapola	54	12	0
+Taxila	54	22	0
+Beloochistan	54	14	0
+Vedic	54	34	0
+Cawnpoor	54	11	0
+Oovah	54	20	0
+Labrador	54	29	1
+Charlottetown	54	20	0
+Hunupitiya Cross	54	12	0
+Warminster	54	6	0
+Brunei Town	54	8	0
+Puttalam Pattu	53	11	0
+Dambawinna	53	13	0
+Jalgaon	53	14	0
+Wekanda	53	47	0
+Vavuniya Railway	53	33	0
+Mulgedarawatta	53	52	0
+Baillie	53	39	0
+Bussorah	53	30	0
+Moragalla	53	39	0
+Polgahawela Railway	53	50	0
+Kanugala	53	15	0
+Horambewa	53	10	0
+Kahawe	53	52	0
+Nindoor	53	23	0
+Rossall	53	21	0
+Alipore	53	23	1
+Kanarese	53	26	0
+Aggarahera	53	12	0
+Kukulpone	53	27	0
+Kalloo	53	29	0
+Imbulgoda	53	25	0
+Bokundara	53	47	0
+Galatura	53	20	0
+Angunakolapelessa	53	26	0
+Waddubadda	53	51	0
+Godamunna	53	22	0
+Haifa	53	18	1
+Proc	53	26	0
+Batuwita	53	26	0
+Kallanchiya	53	14	0
+Bloemendahl	53	36	0
+Cleveland	53	28	0
+Sealdah	53	21	0
+Outram	53	18	0
+Fergusson	53	20	0
+Galle Lighthouse	53	11	0
+Bauchi	53	33	0
+Tanga	53	32	1
+Pusilawa	53	18	0
+Lankagama	53	6	0
+Murutenge	53	20	0
+Jesselton	53	22	1
+Polonnaruva	53	15	0
+Ceram	53	17	0
+Carolis	53	22	0
+Port Harcourt	53	22	0
+Fijian	53	16	0
+Roux	53	5	0
+Wirklichkeit	53	9	0
+Cameroons	53	22	0
+Mahamodara	52	42	0
+Wepotaira	52	19	0
+Panadurebadda	52	48	0
+Gangala Pallesiya	52	31	0
+Charleston	52	18	1
+Matombuwa	52	37	0
+Berhampur	52	33	0
+Bunder	52	24	0
+Ihala Otota	52	24	0
+Pitawela	52	25	0
+Pelawatta	52	44	0
+Paluwelgala	52	17	0
+Desastra Kalutara	52	38	0
+Mahahunupitiya	52	44	0
+Karavagu	52	26	0
+Mara	52	41	0
+Uswewa	52	17	0
+Miella	52	9	0
+Yagampattu	52	33	0
+Karandana	52	39	0
+Maliduwa	52	24	0
+Otago	52	24	0
+Kamburugoda	52	19	0
+Paragoda	52	45	0
+Angomu	52	29	0
+Owitigamuwa	52	11	0
+Parangi	52	7	0
+Godawela	52	14	0
+Newera Eliya	52	15	0
+Medapita	52	11	0
+Galkandegama	52	17	0
+Nusseerabad	52	17	0
+Sapugahayaya	52	13	0
+Ellamulla Branch	52	40	0
+Kariyamaditta	52	7	0
+Couto	52	13	0
+Digboi	52	12	0
+Bagatalle	52	16	0
+Almorah	52	20	0
+Cabool	52	11	0
+Hunan	52	21	0
+Anooraadhapoora	52	9	0
+Ambon	52	8	0
+Nainamadam	52	9	0
+Batticaloe	52	17	0
+Lobatsi	52	10	0
+Hirimbura	51	30	0
+Mawella	51	32	0
+Perahetiya	51	20	0
+Ekneligoda	51	41	0
+Tillicoultry	51	41	0
+Alipoot	51	22	0
+Damietta	51	21	1
+Laxapana	51	42	0
+Deutschland	51	14	0
+Daluwekotuwa	51	35	0
+Paranthan	51	43	1
+Periyakulam	51	39	0
+Pandita	51	41	0
+Magalla	51	41	0
+Hollywood	51	11	0
+Wariapola	51	42	0
+Minery	51	26	0
+Saidapet	51	14	1
+Duncan	51	14	0
+Nancy	51	12	1
+Grahamstown	51	32	0
+Pamplemousses	51	26	0
+Kahawa	51	49	0
+Patakada	51	40	0
+Nihiluwa	51	34	0
+Norton-Carolina	51	47	0
+Turin	51	34	1
+Puwakdandawa	51	8	0
+Nakkala	51	24	0
+Puttalam Kachcheri	51	46	0
+Warakapitiya	51	17	0
+Maharagama	51	36	0
+Kolonjadiya	51	19	0
+Malalgodapitiya	51	36	0
+Bogahawewa	51	14	0
+Mamadu	51	34	0
+Dela	51	20	0
+Abeokuta	51	29	1
+Ballard	51	14	0
+Sule Pagoda	51	8	0
+Cossipore	51	23	0
+Mahara Jail	51	37	0
+Jodhpur	51	35	0
+Fraser	51	32	0
+Chinde	51	27	1
+Akkarai Pattu	51	28	0
+Elibichchiya	51	9	0
+Hansi	51	25	0
+Davy	51	37	0
+Kadurupokuna	51	11	0
+Wirapana	51	6	0
+Dambadenia	51	14	0
+Kusinara	51	32	0
+Khuzistan	51	18	0
+Kalabagh	51	25	0
+Darrang	51	26	0
+Kwangtung	51	23	0
+Lusaka	51	14	0
+Luzon	51	11	1
+Larut	51	32	0
+Valletta	51	21	1
+Kottagala	51	5	0
+Caledonia	50	40	0
+Buxar	50	34	0
+Alton	50	24	0
+Ludhiana	50	33	1
+Ampe	50	28	0
+Acheen	50	25	0
+Hultsdorp	50	47	0
+Annfield Branch	50	43	0
+Balliol College	50	15	0
+Gonawatta	50	43	0
+Bavaria	50	27	1
+Anantapur	50	29	0
+Chankanai	50	38	0
+Nawagomuwa	50	42	0
+Uruguay	50	31	1
+Nambapana	50	36	0
+Kehelwatugoda	50	30	0
+Kidderpore	50	23	1
+Parayanalankulam	50	36	0
+Amparai	50	40	0
+Malawana	50	11	0
+Gonagama	50	33	0
+Pitabeddara	50	12	0
+Derangala	50	14	0
+Lower Chitpore	50	20	0
+Cape Negrais	50	35	0
+Ampanagala	50	9	0
+Mattegama	50	13	0
+Bimlipatam	50	27	0
+Nubia	50	22	1
+Hist	50	17	0
+Deanstone Branch	50	40	0
+Murutalagama	50	12	0
+Henegama	50	11	0
+Taprobane	50	39	0
+Coulam	50	10	0
+Conjeeveram	50	14	0
+Luristan	50	14	0
+Turkistan	50	21	0
+Fonseca	50	21	0
+Hainan	50	24	1
+Mediterranean	50	27	0
+Minikoi	50	8	0
+Elmina	50	31	1
+From Hambantota	50	14	0
+Ihalagama	49	34	0
+Rockhampton	49	29	1
+Rohtak	49	24	0
+Kallady	49	34	0
+Padiyapelella	49	41	1
+Aluvihare	49	30	0
+Gangoda	49	41	0
+Alutwatta	49	44	0
+Uduwa	49	31	0
+Kegalla Kachecheri	49	42	0
+Karwar	49	21	0
+Rekopattu	49	32	0
+Pannila	49	41	0
+Mederipitiya	49	11	0
+Moragoda	49	29	0
+Bremen	49	39	1
+Sumbulpore	49	16	0
+Harvey	49	12	0
+Padang	49	30	0
+Soysa	49	23	0
+Halwitigala	49	28	0
+Rajawanni	49	47	0
+Selathandiya	49	49	0
+Austria-Hungary	49	26	1
+Hettipola	49	34	1
+Raluwa	49	12	0
+Meddemediliya	49	26	0
+Mataia	49	17	0
+Kandawala	49	35	0
+Gandeke	49	21	0
+Helaudapalata	49	21	0
+Julfa	49	5	0
+Mohammedan	49	37	0
+Jesus Christ	49	16	0
+Wennappuwa	49	26	0
+George	49	35	0
+Coringa	49	22	0
+Falkland	49	6	0
+Kabillawela	49	9	0
+Mahaulpota	49	10	0
+Roza	49	23	0
+Alanmulla	49	7	0
+Udayala	49	11	0
+Radella	49	32	0
+Courtallum	49	22	0
+Persepolis	49	22	0
+Bonham	49	7	0
+Rajagiriya	49	14	0
+Rade	49	8	0
+Batu Tiga	49	15	0
+Zulu	49	17	0
+From Kalutara	49	16	0
+From Matara	49	14	0
+Vavau	49	22	0
+Kadawatu	48	40	0
+Gunter House	48	42	0
+Kopay	48	42	0
+Lelkada	48	41	0
+Paniput	48	19	0
+Sadras	48	31	0
+Pettigalawatta	48	46	0
+Bandarawella	48	36	0
+Naranghena	48	27	0
+Duckwari	48	39	0
+Maradana Terminus	48	27	0
+Wegampattu	48	36	0
+Nawagamuwa	48	39	0
+Alutgambadda	48	43	0
+Elpitiya Resthouse	48	36	0
+Maha Illuppallama	48	17	0
+Montgomery	48	30	0
+Inamalawa	48	31	0
+Arugam	48	40	0
+Warora	48	28	0
+Nuwara Elliya	48	6	0
+Upper Dumbara	48	33	0
+Wedamulla	48	29	0
+Rameswaram	48	33	0
+Yala	48	38	0
+Imbulana	48	24	0
+Morgan	48	26	1
+Exeter Hall	48	25	0
+Karagoda	48	15	0
+Yakalla	48	19	0
+Sebastian	48	29	0
+Pinnaduwa	48	5	0
+Mymensingh	48	28	0
+Gravesend	48	28	1
+Murungagasyaya	48	16	0
+Tabora	48	24	0
+Regina	48	19	0
+Raub	48	33	1
+Bunyoro	48	21	1
+Gurulupota	48	28	0
+Mashonaland	48	19	1
+Eldoret	48	10	1
+Kaduna	48	21	1
+Edandupola	48	6	0
+Khandala	48	14	0
+Pupuressa Branch	48	40	0
+Ritigahayaya	48	18	0
+Dodanpotta	48	9	0
+Bedd	48	14	0
+Mahiyangana	48	29	0
+Bhilsa	48	24	0
+Basrah	48	27	0
+Senegambia	48	29	1
+Watupitiwela	48	17	0
+Chater	48	7	0
+British Museum	48	18	0
+Mahara Prison	48	31	0
+Soufriere	48	19	0
+Zeilah	48	9	0
+Arabia Felix	47	36	1
+Waragoda	47	28	0
+Swatow	47	25	0
+Ganga	47	40	0
+Galgomuwa	47	33	0
+Malwana	47	29	0
+Nuwaragama	47	43	0
+Murutawa	47	19	0
+Kuala Langat	47	20	1
+Arabien	47	6	0
+Dhar	47	25	0
+Chicacole	47	35	0
+Gokak	47	25	0
+Talahena	47	35	0
+Polkandan	47	45	0
+Villupuram	47	23	0
+Heidelberg	47	28	0
+Matthew	47	26	0
+Daniel	47	37	0
+Kilali	47	42	0
+Tanamalwila	47	38	0
+Laggala	47	38	0
+Veangodde	47	25	0
+Henpita	47	30	0
+Kotagedara	47	28	0
+Tarakuliya	47	33	0
+Minneri	47	28	0
+Algoda	47	42	0
+Tissawewa	47	40	0
+Parantan	47	35	0
+Kamburugamuwa	47	29	0
+Bambaragama	47	25	0
+Puloli	47	14	0
+Kospalankissa	47	44	0
+Port Philip	47	15	0
+Chinese Tartary	47	18	0
+Shrewsbury	47	23	1
+Kuru	47	30	0
+Batakada	47	10	0
+Mattamagoda	47	14	0
+Panawenna	47	11	0
+Welikada Prison	47	27	0
+Sewri	47	18	0
+Siliguri	47	20	1
+Sagaing	47	27	0
+Girgaum Back	47	7	0
+Tipperah	47	28	0
+Pannai	47	45	0
+Tutucoreen	47	22	0
+Macedonia	47	24	1
+Ladysmith	47	21	1
+Vogan	47	22	0
+Kariwilakanda	47	14	0
+Kokkawila	47	11	0
+Murungan	47	37	0
+Ulahitiyawa	47	7	0
+Dehelwehera	47	7	0
+Nikadalupota	47	15	0
+Alma Group	47	17	0
+Battecaloa	47	5	0
+Siva	47	19	0
+Pooree	47	29	0
+Medan	47	23	0
+Kurachee	47	10	0
+George Town	47	18	1
+Seville	47	35	0
+Lahor	47	7	0
+Bruce	46	21	0
+Herodotus	46	37	0
+Dodampe	46	24	0
+Akkaraipattu	46	35	1
+Kandapahala	46	14	0
+Pattalagedara	46	32	0
+Dedigama	46	26	0
+Kiran	46	41	0
+Bandoeng	46	18	0
+Patan	46	20	0
+Atulugama	46	28	0
+Kumbukkan	46	32	0
+Mimanakoladeniya	46	11	0
+Porambakananke	46	8	0
+Wella	46	40	0
+Cirencester	46	16	1
+Kotagiri	46	23	1
+Sarun	46	11	0
+Arkansas	46	21	1
+Odessa	46	28	0
+Trevandrum	46	26	0
+Dalhousie	46	29	0
+Talbot	46	38	0
+Mupane	46	36	0
+Vaddukoddai	46	19	0
+Ballapana	46	30	0
+Albion	46	27	0
+Uduwapalata	46	26	0
+Alankulama	46	32	0
+Madulla	46	34	0
+Pannil	46	36	0
+Magandana	46	23	0
+Kobbewala	46	20	0
+Batuwatta	46	29	0
+Angampitiya	46	24	0
+Walakanda	46	16	0
+Patagama	46	16	0
+Clive	46	21	0
+Bahraich	46	30	0
+Khetwadi Main	46	5	0
+Digarolla	46	30	0
+Kandian	46	36	0
+Alaska	46	26	1
+Copay	46	17	0
+Alubogolla	46	19	0
+Cranganore	46	35	0
+Walbotale	46	15	0
+Ketiyape	46	14	0
+Catherine	46	23	0
+Singbhum	46	30	0
+Sehwan	46	16	0
+Brahman	46	29	0
+Kongolla	46	7	0
+Diyalape	46	12	0
+Kebiliyapola	46	10	0
+Wanarajah Branch	46	40	0
+Friesland	46	14	0
+Honan	46	19	0
+Khorassan	46	17	0
+Rheede	46	20	0
+Gallipoli	46	15	0
+Comp	46	11	0
+Lyamungu	46	5	0
+From Kegalla	46	16	0
+Grytviken	46	14	0
+Yatagama	45	24	0
+Hangwelle	45	31	0
+Rambukpitiya	45	39	0
+Kuruwe	45	45	0
+Tibbotuwawa	45	29	0
+Devon	45	27	1
+Algoda Branch	45	38	0
+Bundala	45	40	0
+Mulliyavalai	45	41	0
+Dammulla	45	23	0
+Mahanilu	45	44	0
+Osborne	45	20	0
+Seoni	45	32	0
+Manantoddy	45	30	0
+Tondi	45	24	0
+Isfahan	45	14	0
+Khandeish	45	15	0
+Aberdeenshire	45	34	1
+Tonghoo	45	13	0
+Pilana	45	11	0
+Pattiya	45	37	0
+Galle Harbour	45	37	1
+Buona Vista	45	40	0
+Dodangaslanda	45	29	0
+Hunuwala	45	37	0
+Brookside	45	30	0
+Welligam	45	23	0
+Rajshahi	45	27	0
+Anjengo	45	24	0
+Cherrapunji	45	22	1
+Haltota	45	27	0
+Ehalapitigama	45	9	0
+Bhandara	45	33	0
+Sultanpur	45	17	0
+Chickmagalur	45	23	0
+Apollo Pier	45	5	0
+Taratala	45	8	0
+Talahagama	45	13	0
+Oodooville	45	35	0
+Uggalkaltota	45	32	0
+Mengo	45	16	0
+Wellai	45	23	0
+Leyden Bastian	45	20	0
+Fatehpur-Sikri	45	6	0
+Hindostanee	45	17	0
+Haputale-Dambatenna	45	41	0
+Galmaduwa	45	13	0
+Daradunyaya	45	7	0
+Agra Branch	45	42	0
+Handapangalageaina	45	6	0
+Clarendon	45	35	0
+Mellaketigoda	45	5	0
+Marasmus	45	27	0
+Renard	45	7	0
+Maha Iluppallama	45	25	0
+Cota	45	7	0
+Chola	45	19	0
+Ainslie	45	26	0
+Covent Garden	45	28	1
+Sinde	45	12	0
+Nineveh	45	21	1
+Saranankara	45	11	0
+Cape York	45	30	0
+Tortola	45	25	1
+From Ratnapura	45	15	0
+British Bechuanaland	45	26	1
+Ferndale	44	33	0
+Getahetta	44	39	0
+Clough	44	27	0
+Avadi	44	15	0
+Liyanegemulla	44	16	0
+Bandarapola	44	39	0
+Tiragandahaye	44	23	0
+Etiyawala	44	24	0
+Bibili	44	42	0
+Kalmunai Resthouse	44	29	0
+Chiviateru	44	28	0
+Candi	44	9	0
+Beder	44	17	0
+Norwood Bridge	44	42	0
+Deccan	44	31	0
+Weligatta	44	38	0
+Sholapore	44	22	0
+Sardinia	44	25	1
+Sydenham	44	20	0
+Magala	44	25	0
+Batticaloa Kachcheri	44	38	0
+Attanagalla	44	35	0
+Mataara	44	36	0
+Javanese	44	32	0
+Dompe	44	30	0
+Chekiang	44	19	0
+Nainativu	44	30	0
+Roth	44	20	0
+Dotale Branch	44	33	0
+Dickson	44	39	0
+Wewelwala	44	10	0
+Pansala	44	30	0
+Kaha	44	26	0
+Katugampola Medapattu	44	26	0
+Mwanza	44	23	0
+Trenton	44	7	0
+Hiya	44	35	0
+Kollupitiya Ward	44	42	0
+Maragomuwa	44	19	0
+From Hornby	44	5	0
+Materia Medica	44	40	0
+Plassey	44	20	0
+Dresden	44	30	1
+Yahala	44	8	0
+Maulmain	44	18	0
+Benue	44	21	0
+Nile	44	33	1
+Queen Elizabeth	44	35	0
+Iran	44	29	1
+Gonewa	44	10	0
+Timbiriya	44	7	0
+Samarang	44	21	0
+Alagalla Branch	44	35	0
+Botanic Gardens	44	31	0
+Wackwella	44	18	0
+Malaca	44	10	0
+Silesia	44	27	1
+Batchian	44	15	0
+Montego	44	25	0
+Lower Ouva	44	11	0
+Gemas	44	21	0
+Vepery High	44	5	0
+Port Dickson	44	29	1
+Gatun	44	11	0
+Belawan	44	11	0
+Gambaga	44	19	0
+Inanda	44	15	1
+Clifton Coll	44	10	0
+Paya Lebar	44	12	0
+Nedunkeni	43	39	0
+Brownlow	43	39	0
+Bandarawela Railway	43	24	0
+Weligala	43	24	0
+Huduhumpola	43	37	0
+Responsions	43	20	0
+Galwewa	43	15	0
+Wannu	43	36	0
+Corsica	43	24	1
+Elphinstone College	43	7	0
+Valaichchenai	43	33	0
+Cheshire	43	35	1
+Marseille	43	6	1
+Hanover	43	35	1
+Ranikhet	43	14	0
+Stuttgart	43	26	1
+Demodara	43	39	0
+Dummalakotuwa	43	11	0
+Kendangomuwa	43	29	0
+Ayagama	43	24	0
+Kaitadi	43	33	0
+Beruwewala	43	28	0
+Telijjagoda	43	27	0
+Ouvah	43	31	0
+Brunswick	43	25	0
+Dabarella	43	37	0
+Kirimetiyana	43	34	0
+Gravets	43	22	0
+Congo	43	40	1
+Stockport	43	20	0
+Vellankulam	43	40	0
+Chiviyateru	43	35	0
+Katukeliyawa	43	16	0
+Kasauli	43	23	0
+Pabna	43	19	0
+Sadiya	43	25	0
+Khulna	43	14	1
+Ordy Shares	43	10	0
+Assaye	43	24	0
+Minbu	43	16	0
+Deniyaya-Hayes	43	38	0
+Erysipelas	43	38	0
+Kaduwella	43	23	0
+Gaur	43	16	0
+Weledegoda	43	6	0
+Mukalana	43	12	0
+Carolina Branch	43	35	0
+Point Palmyra	43	42	0
+Weladegoda	43	9	0
+Winslow	43	9	0
+Nuremberg	43	20	1
+Scythia	43	18	0
+Guadeloupe	43	28	1
+Hanoi	43	23	1
+Cutch Gandava	43	13	0
+Timur	43	21	0
+Saharunpur	43	11	0
+Kwang	43	22	0
+Muhammadan	43	16	0
+Banaganapilly	43	10	0
+Amarapura	43	21	0
+Hillah	43	19	0
+Soochow	43	9	0
+Voet	43	25	0
+Togo	43	22	1
+Flacq	43	17	0
+Sungei Ujong	43	20	0
+Basuto	43	15	0
+Kadawala	42	37	0
+Baticalo	42	6	0
+Mahagalboda	42	19	0
+Pernambuco	42	28	0
+Krishna	42	28	0
+Kanukkeni	42	28	0
+Wewala	42	34	0
+Wagapanaha Udasiya	42	22	0
+Karambe	42	28	0
+Queenstown	42	28	1
+Bogambara	42	32	0
+Kuliya	42	24	0
+Hatalispahe	42	24	0
+Preston Branch	42	35	0
+Elphinstone	42	23	0
+Kaladgi	42	20	0
+Kuchchaveli	42	29	0
+Mundel	42	33	0
+Kalka	42	23	0
+Bhagulpore	42	16	0
+Devonshire	42	37	0
+Karnal	42	31	0
+Kandy Kachecheri	42	22	0
+Lunuwila	42	30	1
+Gongala	42	18	0
+Kukulu Korale	42	30	0
+Watinapaha	42	24	0
+Dematapitiya	42	27	0
+Ellawala	42	33	0
+Kelagam	42	22	0
+Kurnegala	42	32	0
+Julampitiya	42	23	0
+Pallekele	42	13	1
+Palmyra	42	33	0
+Kahawandala	42	29	0
+Dombawala	42	29	0
+Ehalape	42	16	0
+Samanturai	42	31	0
+Silva	42	23	0
+Partabgarh	42	13	0
+Telegu	42	16	0
+Karbala	42	26	0
+Ranawana	42	13	0
+Dhanushkodi	42	24	0
+Mogok	42	18	0
+Pahala Medagandahe	42	25	0
+Ihala Medagandahe	42	23	0
+Galahitiya	42	5	0
+Narammala Resthouse	42	28	0
+Buddiyagama	42	17	0
+Arasadi	42	41	0
+Jetavana	42	18	0
+Balti	42	16	0
+Gilolo	42	11	0
+Paget	42	24	0
+Fairline	42	16	0
+Raymond	42	11	0
+Kamerun	42	14	1
+Codrington College	42	12	0
+Sedawatta	41	24	0
+Ratmalagahawewa	41	23	0
+Ipswich	41	35	1
+Nildandahinna	41	28	1
+Hinipella	41	13	0
+Wadupola	41	19	0
+Bunyan Estate	41	40	0
+Tenmaradchi	41	36	0
+Kitulgalla	41	22	0
+Diyagasgoda	41	22	0
+Verugal	41	33	0
+Ragala	41	33	1
+Edinburgh University	41	33	0
+Bulatgama	41	37	0
+Deenagoda	41	25	0
+Durham	41	30	1
+Greenland	41	26	1
+Baku	41	26	1
+Mackay	41	18	1
+Pachmarhi	41	19	0
+Port Victoria	41	19	0
+Manawila	41	9	0
+Kukululu	41	27	0
+Hurikaduwa	41	32	0
+Malagoda	41	12	0
+Kirindi	41	21	0
+Valikamam	41	27	0
+Hyde Park	41	40	0
+Bahrein	41	25	0
+Dewamedde	41	21	0
+Kahatuduwa	41	25	0
+Balalla	41	22	0
+Ellakala	41	41	0
+Veligatta	41	34	0
+Kilakarai	41	18	0
+Hatgampola Branch	41	40	0
+Gaza	41	26	0
+Mandla	41	28	0
+Basti	41	25	0
+Bonjean	41	32	0
+Uduwewela	41	8	0
+Ellichpur	41	17	0
+Basle	41	27	0
+Hazra	41	13	0
+Pooneryn	41	28	1
+Chusan	41	21	0
+Marandahn	41	24	0
+Ooma	41	22	0
+Kotmalie	41	23	0
+Sudbury	41	17	0
+Kyrenia	41	26	1
+Bida	41	27	0
+Muppene	41	30	0
+Juli	41	10	0
+Radawela	41	11	0
+Waskadubadda	41	36	0
+Horawadunna	41	10	0
+Port Arthur	41	30	0
+Blake	41	24	0
+Bohingamuwa	41	8	0
+Firando	41	11	0
+Lhassa	41	24	0
+Tropical America	41	17	1
+Rodrigues	41	24	1
+Aurungabad	41	15	0
+Nuddea	41	17	0
+Secondee	41	15	0
+Weihaiwei	41	14	0
+Hedigalla	41	16	0
+Tengalle	41	8	0
+Kontagora	41	10	0
+Kuala Belait	41	9	0
+Kadewidiya	40	29	0
+Hapugala	40	28	0
+Pulmoddai	40	36	0
+Kabillewela	40	12	0
+Kundasale	40	27	0
+Stonyhurst	40	20	0
+Hatton-Dikoya	40	29	0
+Glenlyon-Preston	40	36	0
+Imaduwa	40	31	0
+Karaivaku	40	22	0
+Vadamaradchi	40	25	0
+Hiriya	40	31	0
+Hunasgiriya	40	32	0
+Makandura Resthouse	40	22	0
+Batticalo	40	9	0
+Rajkumar College	40	7	0
+Panjim	40	14	0
+Burhanpur	40	23	0
+Porbandar	40	24	0
+Tamil Districts	40	35	0
+Morland	40	10	0
+Malewanbadda	40	39	0
+Bellapitiya	40	30	0
+Ingham	40	31	0
+Osborne House	40	35	0
+Barigoda	40	16	0
+Michigan	40	27	1
+Lohardugga	40	18	0
+Nuwara-Eliya	40	29	1
+Udakinda	40	28	0
+Berne	40	32	0
+Kalagedihena	40	25	0
+Weboda	40	29	0
+Kalugala	40	24	1
+Velanai	40	30	0
+Paddawala	40	31	0
+Udangawa	40	29	0
+Kodayanna	40	30	0
+Hakurugammana	40	25	0
+Laggala Udasiya	40	15	0
+Andigama	40	26	0
+Baduluwela	40	26	0
+Udugoda Pallesiya	40	13	0
+Thurston	40	16	0
+Ambanpola	40	30	1
+Miduma	40	26	0
+Pottewela	40	15	0
+Otnapitiya	40	19	0
+Tittagalla	40	17	0
+Ambagahawewa	40	17	0
+Karukkuliya	40	24	0
+Punjabi	40	16	0
+Hampstead	40	26	1
+Matara Kachecheri	40	35	0
+Malabar Hill	40	22	0
+Maler Kotla	40	8	0
+Faridpur	40	22	0
+Kalimpong	40	21	0
+Babula Tank	40	11	0
+Nicoll	40	5	0
+Sara	40	10	0
+Kalyani	40	14	0
+Muttur	40	27	1
+Medagedara	40	10	0
+Udayarvalavu	40	36	0
+Hammillewa	40	26	0
+Ajmer-Merwara	40	21	1
+Paddington	40	16	0
+Cape Monze	40	18	0
+Sofala	40	31	0
+Enugu	40	15	0
+Namtu	40	8	0
+Landour	40	27	0
+Nambade	40	20	0
+Wellawatte	40	26	0
+Beaumont Group	40	25	0
+Kunchikulama	40	18	0
+Boossa	40	10	0
+Pompeii	40	29	0
+Liniyawatta	40	9	0
+Baduraliya	40	30	0
+Panava	40	15	0
+Gallehemulla	40	12	0
+Wedeniya	40	5	0
+Tamils	40	24	0
+Calpetty	40	6	0
+Wolvendaal	40	11	0
+Kennedy	40	11	0
+Babylonia	40	17	0
+Engler	40	17	0
+Amaravati	40	19	0
+Tehran	40	20	1
+Anaradhapura	40	20	0
+Heeleaka	40	7	0
+Addu	40	6	0
+Turkana	40	12	0
+Exeter College	40	11	0
+Barrackpoor	40	7	0
+From Jaffna	40	13	0
+Januari	40	5	0
+Halle	39	21	0
+Retiyala	39	24	0
+Tiriyai	39	28	0
+Weihena	39	31	0
+Raigam	39	33	0
+Kebaliyapola	39	34	0
+Talatu	39	24	0
+Vincent	39	26	0
+Tawalantenna	39	38	0
+Malwatte	39	22	0
+Wataraka	39	20	0
+Bucharest	39	12	0
+Munamalwatta	39	23	0
+Imbulpitiya	39	25	0
+Maitland	39	36	0
+Westmoreland	39	24	0
+Moumein	39	24	0
+Palermo	39	27	1
+Walarambe	39	20	0
+Elapiliyawa	39	23	0
+Edangoda	39	14	0
+Potupitiya	39	32	0
+Baladora	39	32	0
+Yatattawala	39	11	0
+Potuwila	39	22	0
+Madawela	39	33	0
+Pannagama	39	20	0
+Ekala	39	31	0
+Mahalpe	39	17	0
+Gujrat	39	26	0
+Michaelmas	39	27	0
+Padeniya	39	26	0
+Alawatura	39	16	0
+Karachchi	39	33	0
+Tissawa	39	33	0
+Belgrade	39	16	1
+Saran	39	31	0
+Chinch Bunder	39	5	0
+Ramnagar	39	29	0
+Muhandiram	39	28	0
+Arippo	39	20	0
+Corfu	39	17	1
+Tennessee	39	23	1
+Badabedda	39	10	0
+Hunuwila	39	10	0
+Pussalgolla	39	15	0
+Bethlehem	39	26	0
+Leribe	39	15	0
+Ennore	39	19	1
+Kumbukke	39	19	0
+Panganwilayaya	39	9	0
+Embalawa	39	11	0
+Pissubedda	39	10	0
+Kudawellekele	39	7	0
+Udupihilla	39	26	0
+Diyadura	39	14	0
+Wettewa	39	7	0
+Tavaluwila	39	5	0
+Socotra	39	27	0
+Jebba	39	21	0
+Baro	39	24	0
+Khandalla	39	19	0
+Prinsep	39	21	0
+Menangkabau	39	26	0
+Further India	39	20	0
+Prai	39	26	0
+Transylvania	39	16	0
+Karawella	39	7	0
+Templar	39	15	0
+Mukden	39	11	0
+Caine	39	5	0
+Legge	39	11	0
+Agric	39	9	0
+Swellendam	39	21	0
+Swarna	39	8	0
+Bukit Timah	39	21	0
+Bunbury	39	26	1
+Plaines Wilhems	39	22	0
+Kemaoon	39	5	0
+Deega	39	12	0
+Sunyani	39	11	0
+Kaki Bukit	39	8	0
+Malalagama	38	23	0
+Waharakgoda	38	24	0
+Kirilapane	38	20	0
+Mandativu	38	28	0
+Sollee	38	22	0
+Cosseir	38	12	0
+Mata	38	24	0
+Nachchaduwa	38	25	0
+Bussa	38	26	0
+Kajugahawatta	38	37	0
+Handalankawa	38	13	0
+Ireby	38	33	0
+Malwatta	38	24	0
+Talduwa	38	20	0
+Ichchilampattai	38	33	0
+Hardenhuish	38	31	0
+Brassfounder	38	28	0
+Matale Pallesiya	38	21	0
+Pallekanuketiya	38	10	0
+Yatawatta Branch	38	26	0
+Winchester College	38	18	0
+Malvern	38	23	0
+Muzaffarpur	38	21	1
+Mahim	38	33	0
+Muslim	38	20	0
+Mainpuri	38	25	0
+Palispattu	38	27	0
+Arrah	38	26	0
+Cashmir	38	15	0
+Palghaut	38	18	0
+Bentota Resthouse	38	25	0
+Kumbukmulla	38	11	0
+Desastara Kalutara	38	25	0
+Santo Domingo	38	20	0
+Kananke	38	23	0
+Naimbala	38	27	0
+Gangulandeniya	38	26	0
+Komari	38	35	0
+Mayinoluwa	38	34	0
+Sourabaya	38	24	0
+Paddiruppu	38	27	0
+Bowatta	38	26	0
+Vallipuram	38	16	0
+Roseneath	38	25	0
+Talahaganwaduwa	38	12	0
+Punahela	38	24	0
+Boyagoda	38	24	1
+Angunna	38	17	0
+Kaluwamodera	38	8	0
+Haris	38	31	0
+Peraliya	38	37	0
+Coventry	38	22	1
+Stratford	38	22	0
+Yoda	38	22	0
+Dwaraka	38	11	0
+Kumarapallam	38	21	0
+Koholana	38	13	0
+Lyallpur	38	23	0
+Jaunpur	38	19	0
+Mudigere	38	19	0
+Unao	38	24	0
+Balaghat	38	22	0
+Vizianagram	38	24	0
+Bayswater	38	17	1
+Waga Railway	38	24	0
+Galkisse	38	30	0
+Simon	38	24	0
+Hong	38	16	0
+Cameron Highlands	38	20	0
+Lydenburg	38	19	0
+Onore	38	13	0
+Pannimulla	38	5	0
+Pamankade	38	21	0
+Burnside	38	17	0
+Aratumedilla	38	9	0
+Rajagriha	38	14	0
+Dambadiwa	38	24	0
+Eluwapola	38	8	0
+Puttalam-Chilaw	38	23	0
+Malasne	38	7	0
+Battersea	38	15	1
+Cincinnati	38	10	1
+Mount Aboo	38	10	0
+Kennedy Town	38	14	0
+Ahmadnagpur	38	7	0
+Sirguja	38	8	0
+Juni	38	7	0
+Achimota	38	17	0
+Johor	38	17	1
+Daya	38	9	0
+Placentia	38	19	0
+Moneragala	37	29	1
+Koddamunai	37	29	0
+Normandy	37	25	0
+Stellenbosch	37	25	0
+Furruckabad	37	19	0
+Hatalispaha Korale	37	19	0
+Wellesley	37	30	0
+Bombay City	37	22	0
+Clare	37	13	0
+Preston	37	27	1
+Hemmingford Branch	37	34	0
+Kapuhenpola	37	31	0
+Welihinda	37	25	0
+Tiranagama	37	24	0
+Negampaha	37	24	0
+Yakbedda	37	16	0
+Hikkaduwa Resthouse	37	26	0
+Degalla	37	22	0
+Indian History	37	25	0
+Matheran	37	22	0
+Navatkuda	37	28	0
+Medamulana	37	8	0
+Spanish Town	37	24	1
+Jacksonville	37	6	0
+Giragama	37	21	1
+Nanuoya Railway	37	20	0
+Sinna	37	28	0
+Kadukkulam	37	31	0
+Mallowapitiya	37	37	0
+Demaladuwa	37	24	0
+Pinikahana	37	28	0
+Unambuwe	37	7	0
+Kiyanduwa	37	14	0
+Malahewa	37	37	0
+Getaheta	37	35	0
+Bailey	37	20	0
+Tambagalla	37	24	0
+Galkulama	37	35	0
+Horetuduwa	37	24	0
+Mahalla	37	20	0
+Horawela	37	25	0
+Selangore	37	10	0
+Ulapane-Riverside	37	33	0
+Blackheath	37	16	0
+Lohardaga	37	19	0
+Ghat	37	19	0
+Maymyo	37	19	0
+Kemmendine	37	13	0
+Kapar	37	18	0
+Dewamedi Udukaha	37	19	0
+Pidakumbura	37	7	0
+Moratuwella	37	31	0
+Rilpolu	37	34	0
+Habarane	37	25	0
+Katsina	37	16	0
+Italian Somaliland	37	30	1
+Bartica	37	26	1
+Miami	37	22	1
+Deut	37	20	0
+Bustar	37	18	0
+Malittenna	37	13	0
+Malitenna	37	19	0
+Namaqualand	37	28	0
+Saldanha	37	31	0
+Njoro	37	18	0
+Dakar	37	17	1
+Metikutuwa	37	8	0
+Magul Otota	37	23	0
+Siyambalagaswewa	37	13	0
+Labuhengoda	37	7	0
+Egmore	37	15	0
+Uturawala	37	11	0
+Maradana Kelani	37	19	0
+Aranyaka	37	13	0
+Kapurdigiri	37	14	0
+Louis	37	36	0
+Rajagaha	37	16	0
+Ormus	37	27	0
+Nuvara Eliya	37	7	0
+Repton	37	15	0
+Austin	37	22	0
+Rawul Pindee	37	8	0
+Initium	37	14	0
+Kulburga	37	7	0
+Ramisseram	37	18	0
+Sattara	37	9	0
+From Trincomalee	37	15	0
+Stace	37	16	0
+Anse Royale	37	22	0
+Kanye	37	14	0
+Pulau Jerejak	36	23	0
+Sana	36	11	0
+Nana	36	19	0
+Anuradhapura Railway	36	27	0
+Saunders	36	35	0
+Montana	36	23	1
+Elie	36	30	0
+Wehera	36	17	0
+Werahera	36	18	0
+Kiri	36	31	0
+Insein	36	16	0
+Masjid Bunder	36	7	0
+Totagoda	36	36	0
+Rozelle	36	35	0
+Sealkote	36	18	0
+Katni	36	28	0
+Kattiawar	36	7	0
+Kara	36	26	0
+Mungpoo	36	27	0
+Asiatic Turkey	36	22	0
+Mioyen Egoda	36	25	0
+Weligampitiya	36	23	0
+Bandirippuwa	36	22	0
+Tonquin	36	28	0
+Pattaimeni	36	19	0
+Kandumulla	36	20	0
+Gangapahala	36	26	0
+Dehideniya	36	13	0
+Talpawela	36	31	0
+Lord Salisbury	36	16	0
+Wattehena	36	23	0
+Udukiriwila	36	25	0
+Frankfort	36	22	0
+Dolosage	36	23	0
+Siyano	36	19	0
+Ariyalai	36	22	0
+Islington	36	13	1
+Kelat	36	9	0
+Unichchai	36	27	0
+Hediwatta	36	9	0
+Betul	36	21	0
+Chhindwara	36	22	0
+Sitapur	36	19	0
+Sirhind	36	17	0
+Sobraon	36	20	0
+Holkar	36	28	0
+Blundell	36	10	0
+Stirling	36	25	1
+Bagh	36	11	0
+Boer	36	16	0
+Pingalella	36	24	0
+Dumbera	36	22	0
+Toulon	36	17	1
+Barberton	36	18	0
+Prov	36	27	0
+Luke	36	18	0
+Angunawala	36	20	0
+Bolabotuwa	36	23	0
+Rohri	36	19	0
+British Somaliland	36	15	1
+Lake Victoria	36	19	1
+Bawdwin	36	16	0
+Drigh	36	13	0
+Gawalagama	36	8	0
+Deiyandara	36	22	0
+Nandi	36	14	0
+Passara Resthouse	36	18	0
+Turuwila	36	15	0
+Silavaturai	36	19	0
+Pambe	36	8	0
+Vijaya	36	28	0
+Newera-Ellia	36	6	0
+Dongola	36	14	0
+Himalaya	36	24	0
+Clusius	36	13	0
+Pharm	36	14	0
+Hort	36	26	0
+Pollanarua	36	11	0
+Onderneeming	36	18	1
+Burman	36	24	0
+Yenangyaung	36	12	0
+Polannaruwa	36	6	0
+Port Edward	36	11	0
+Patani	36	24	1
+Ramanathan	36	14	0
+Cameroon	36	6	1
+Mazabuka	36	12	0
+Inagua	36	23	0
+From Mannar	36	14	0
+From Chilaw	36	14	0
+Cheval Paar	36	7	0
+Bandarawatta	35	33	0
+British Universities	35	32	0
+Panwell	35	23	0
+Nawagattegama	35	20	0
+Jaffna Kachcheri	35	34	0
+Banduragoda	35	22	0
+Badulla-Haldummulla	35	32	0
+Kambussawala	35	30	0
+Alutkura	35	19	0
+Kohuliyadda	35	8	0
+Sitinamaluwa	35	9	0
+Etul Kotte	35	31	0
+Maligawa	35	12	0
+Ekiriya	35	21	1
+Laurie	35	31	0
+Belihul	35	23	0
+Mapitigama	35	26	0
+Uragaha	35	32	0
+Godamuke	35	32	0
+Cottaganga Branch	35	33	0
+Midnapur	35	24	0
+Nilgiris	35	28	0
+Memonwada	35	7	0
+Vegiriya	35	6	0
+Suffolk	35	26	1
+Tounghoo	35	21	0
+Purnea	35	18	0
+Belvedere	35	21	0
+Kiniyai	35	23	0
+Tampakamam	35	29	0
+Servia	35	14	0
+Monte Video	35	24	0
+Dondra Head	35	28	1
+Torquay	35	21	0
+Menik	35	14	0
+Kuranda	35	16	0
+Periya	35	18	0
+Koslande	35	33	0
+Adampan	35	27	0
+Mount Mary	35	24	0
+Horagalla	35	26	0
+Nugatenna-Deanstone	35	35	0
+Polwatte	35	33	0
+Yapahu	35	31	0
+Haldumulla	35	30	0
+Nugadanda	35	12	0
+Hattotuwa	35	10	0
+Medawatta	35	35	0
+Freemasons	35	7	0
+Gardner	35	18	0
+Dalmatia	35	30	1
+Hiyare	35	28	0
+Weluwe	35	27	0
+Mattegoda	35	23	0
+Woodside	35	11	0
+Mettupalaiyam	35	15	0
+Barakao	35	7	0
+Trichy	35	20	0
+Musjid Bunder	35	6	0
+Barrackpore Trunk	35	11	0
+Hangiliella	35	9	0
+Kigezi	35	24	0
+Seven Korles	35	20	0
+Meddekanda	35	6	0
+Lake Magadi	35	13	0
+Kumbukwewa	35	18	0
+Hetemma	35	5	0
+Batoum	35	19	0
+Modera	35	29	0
+Para Rubber	35	20	0
+Tambagala	35	9	0
+Galgodagama	35	8	0
+Palle Beragama	35	6	0
+Keppitiyagoda	35	22	0
+Bammana	35	12	0
+Mahingamuwa	35	7	0
+Hapurudeniya	35	6	0
+Agare	35	14	0
+Anglo	35	19	0
+Simhalese	35	6	0
+Malwah	35	13	0
+Otaheite	35	31	0
+Econ	35	8	0
+Panjab	35	17	0
+Iskardo	35	12	0
+Tanjong Malim	35	18	0
+Mahomedan	35	16	0
+Zeeland	35	14	0
+Limbe	35	16	0
+Parakrama	35	12	0
+Australasian	35	20	0
+Fort Jameson	35	18	0
+Hargeisa	35	10	0
+Seyidie	35	8	0
+Navarro	35	7	0
+Dambedenia	35	14	0
+Monampitya	35	11	0
+Utakamand	35	5	0
+From Batticaloa	35	13	0
+Benth	35	12	0
+Mettapollium	35	6	0
+Drayton	34	28	0
+Dunbar	34	30	0
+Loheia	34	9	0
+Bhaugulpore	34	16	0
+Tippera	34	22	0
+Sellankandal	34	18	0
+Wattegedara	34	13	0
+Gauravilla	34	33	0
+Kurunduwatta	34	32	0
+Viti Levu	34	28	1
+Katupota	34	33	0
+Attapitiya	34	10	0
+Weragala	34	13	0
+Aturugiriya	34	32	0
+Ketepola	34	16	0
+Medakanda	34	21	0
+Havelock Town	34	31	0
+Sault	34	15	0
+Detroit	34	15	1
+Kitulampitiya	34	29	0
+Atuboda	34	8	0
+Malda	34	26	0
+Galle Bazaar	34	29	0
+Chindwara	34	16	0
+Mississippi	34	18	1
+Nevada	34	29	1
+Provence	34	21	1
+Koswadiya	34	13	0
+Bonn	34	21	1
+Diego Garcia	34	18	1
+Peria	34	23	0
+Koswatte	34	9	0
+Ihala Katuneriya	34	15	0
+Sapugoda	34	26	0
+Pasun	34	16	0
+Alutmawatta	34	25	0
+Kotuwila	34	24	0
+Maryland	34	27	1
+Tammannewa	34	16	0
+Dehipe	34	22	0
+Kiralawa	34	25	0
+Uduwara	34	26	1
+Lebanon	34	28	1
+Lower Badulla	34	8	0
+Udapane	34	24	0
+Atureliya	34	10	0
+Baddegama Resthouse	34	32	0
+Lewes	34	7	0
+Campola	34	26	0
+Lewpotdeniya	34	9	0
+Carmel	34	26	0
+Gurudeniya	34	17	0
+Lenawa	34	12	0
+Inguruwatta	34	15	0
+Kandavalai	34	18	0
+Chitaldrug	34	24	0
+Barakar	34	29	0
+Tumkur	34	20	0
+Belgachia	34	14	0
+William	34	29	0
+Kotte-Kaduwela	34	34	0
+Uduwela	34	12	0
+Waverley	34	23	0
+Iringa	34	17	0
+Pambegama	34	9	0
+Berber	34	14	0
+Omdurman	34	20	1
+Laing	34	11	0
+Maritzburg	34	20	0
+Kavirondo	34	8	0
+Chinsurah	34	19	0
+Haliellegama	34	9	0
+Kattankudy	34	23	0
+Neboda Group	34	22	0
+Aralupitiya	34	31	0
+Saintamarutu	34	6	0
+Inanition	34	26	0
+Kondadeniya	34	9	0
+Galwadiya	34	7	0
+Malwatu	34	19	0
+Bramley Branch	34	30	0
+Wahalakananke	34	6	0
+Niwitigala	34	7	0
+Karandanayagama	34	9	0
+Chaul	34	11	0
+Calecut	34	7	0
+Mahagam	34	25	0
+Kentucky	34	30	1
+Khasia	34	21	0
+Gangaruwa	34	30	0
+Ghuznee	34	7	0
+Hokkaido	34	11	0
+Valparai	34	11	0
+Sidapur	34	10	0
+Zungeru	34	15	0
+Balapokuna	34	13	0
+Pollonnaruwa	34	10	0
+Christiansborg	34	19	0
+Kintampo	34	15	0
+Crossett	34	7	0
+Cheltenham Coll	34	12	0
+Karonga	34	20	1
+Serowe	34	12	0
+Kibos	34	13	0
+Walauwewatta	33	31	0
+Pulluhena	33	23	0
+Nupe	33	26	0
+Kalani	33	21	0
+Pallekelle	33	26	0
+Pattiwila	33	24	0
+Marapona	33	24	0
+Denegama	33	24	0
+Mulgampola	33	25	0
+Delft Centre	33	20	0
+Victoria Park	33	27	0
+Oceania	33	27	1
+Woodstock	33	24	0
+British Territory	33	25	0
+Ayodhya	33	19	0
+Myingyan	33	22	0
+Panamure	33	17	0
+Virgil	33	24	0
+Harispattuwa	33	18	0
+Araly	33	24	0
+Hirimbure	33	22	0
+Tamblegampattu	33	6	0
+Panichchankeni	33	12	0
+Korai	33	30	0
+Soudan	33	23	0
+Sirsa	33	25	0
+Minnesota	33	23	1
+Brittany	33	28	1
+Maine	33	23	1
+Tiflis	33	24	0
+Bogota	33	24	0
+Lansigama	33	16	0
+Rukam	33	27	0
+Abbotsford	33	23	0
+Hatton Railway	33	33	0
+Avara	33	20	0
+Mawittara	33	17	0
+Darrawella	33	22	0
+Welihena	33	20	0
+Dehiwini	33	24	0
+Arabokka	33	22	0
+Waduweliwitiya	33	13	0
+Norwich	33	25	1
+Balakaduwa	33	29	0
+Alagalla	33	28	0
+Glen Alpin	33	15	0
+Golahela	33	10	0
+Tellipalai	33	21	0
+Karagastenna	33	12	0
+Petiyagoda	33	23	0
+Analaitivu	33	30	0
+Maningomuwa	33	12	0
+Tudella	33	22	0
+Matare	33	15	0
+Chandpur	33	22	0
+Jambu	33	16	0
+Kanauj	33	12	0
+Palwatta	33	30	0
+Kaits	33	20	0
+Saskatchewan	33	24	1
+Minna	33	24	0
+Abercorn	33	22	0
+Fukien	33	17	0
+Agege	33	17	0
+Bypore	33	26	0
+Iriyagolla	33	13	0
+Portuguese India	33	17	1
+Meddeketiye	33	10	0
+Maligawatte	33	14	0
+Ambagahahena	33	8	0
+Palatuduwa	33	10	0
+Diyatilaka	33	7	0
+Jasin	33	12	0
+Erukkilampiddi	33	14	0
+Heenagama	33	6	0
+Iriyatota	33	5	0
+Kinchigune	33	11	0
+Dodanwatawana	33	6	0
+Brahmanism	33	24	0
+Tambapanni	33	24	0
+Oost	33	17	0
+Middelburg	33	24	1
+Rohuna	33	15	0
+Eden	33	26	0
+Godakaha	33	26	0
+Jabbalpur	33	8	0
+Bombay Times	33	14	0
+Fokien	33	25	0
+Bactriana	33	17	0
+Nejd	33	12	0
+Monghir	33	19	0
+Jerdon	33	9	0
+Karawanna	33	6	0
+Szechwan	33	11	0
+Boulogne	33	22	0
+Bendigo	33	12	1
+Rawul Pindi	33	9	0
+Nepaul	33	23	0
+Sagara	33	9	0
+Kassapa	33	11	0
+Buddhist Centre	33	8	0
+Merida	33	15	0
+Charlestown	33	25	0
+Glendairy	33	17	0
+From Mullaitivu	33	12	0
+Kemaman	33	8	0
+Major Forbes	32	17	0
+Spithead	32	20	0
+Derbyshire	32	31	1
+Zurich	32	27	1
+Rhodes	32	30	0
+Kabilidowa	32	7	0
+Bandara	32	23	0
+Elliot	32	18	0
+Illawatura	32	23	0
+Latpandura	32	21	0
+Siyambalagahawatta	32	30	0
+Agrapatna	32	25	0
+Moratumulla	32	23	0
+Rosita	32	29	0
+Cheddipalayam Resthouse	32	24	0
+Baduwatta	32	20	0
+Talwatugoda	32	32	0
+Chetty	32	32	0
+Ambawella	32	18	0
+Katmandu	32	22	0
+Anglo-Vernacular	32	23	0
+Ernakulam	32	19	0
+Dodabetta	32	27	0
+Hultsdorf	32	23	0
+Kattakadu	32	24	0
+Hamadan	32	18	0
+Kolonnagam	32	27	0
+Kurseong	32	24	1
+Bulandshahr	32	26	0
+Barbadoes	32	24	0
+Shropshire	32	22	1
+Welikumbura	32	9	0
+Eramudugoda	32	13	0
+Yakdessa	32	21	0
+Padupola	32	30	1
+Templer	32	24	0
+Yatawatta	32	26	0
+Talavillu	32	21	0
+Ulukkulama	32	21	0
+Horowapotana	32	25	0
+Alankulam	32	24	0
+Katuneka	32	18	0
+Bogomuwa	32	10	0
+Watura	32	8	0
+Calais	32	17	1
+Eriyagama	32	22	0
+Castilloa	32	15	0
+Kangesanturai	32	17	0
+Yezd	32	18	0
+Equatorial Africa	32	20	1
+Pahalawitiyala	32	12	0
+Ampana	32	8	0
+Macarthy	32	17	0
+Kahagala	32	15	0
+Patiala	32	22	0
+Ormuz	32	18	0
+Hartlepool	32	7	0
+Dodoma	32	16	0
+Tuscany	32	22	1
+Morogoro	32	16	0
+Nuwera Eliya	32	20	0
+Madeiyawa	32	13	0
+Rustenburg	32	24	0
+Windhoek	32	6	1
+Wirasole Kadawat	32	18	0
+Telulla	32	7	0
+Deyandara	32	8	0
+Parell	32	13	0
+Palitana	32	19	0
+Jain	32	22	0
+Nugadandawela	32	5	0
+Daluwakgoda	32	12	0
+Hunnakumbura	32	5	0
+Konduruwawala	32	5	0
+Dutch Borneo	32	17	1
+Dampelessa	32	8	0
+Watarekka	32	5	0
+Butterworth	32	14	1
+Nederlandsch-Indie	32	21	0
+Ambalam	32	28	0
+Weranja	32	7	0
+Tangiers	32	18	0
+Ribeiro	32	20	0
+Caliture	32	10	0
+Degaldoruwa	32	9	0
+Circassia	32	18	0
+Vere	32	25	0
+Ariana	32	12	0
+Manu	32	15	0
+Indian Seas	32	19	0
+Vrij	32	13	0
+Bawean	32	12	0
+Jena	32	10	1
+Ramakrishna	32	10	0
+Waidya	32	14	0
+Bowen	32	18	1
+Kalgoorlie	32	17	0
+Welassey	32	5	0
+Shen	32	8	0
+Maturatte	32	16	0
+Grenville	32	23	0
+Thome High	32	5	0
+Callum	32	9	0
+Chiromo	32	20	1
+Iquitos	32	11	1
+Ellawella	32	19	0
+Alor Gajah	32	13	1
+Marlborough Coll	32	7	0
+Sungei Patani	32	11	0
+Miriswatta	31	30	0
+Mayiliddi	31	25	0
+Kathiawar State	31	22	0
+Polgahawatta	31	30	0
+Nigombo	31	11	0
+Ella Wella	31	31	0
+Galawela	31	27	0
+Kraaltown	31	16	0
+Chaldea	31	17	0
+Rosetta	31	11	0
+Asaba	31	19	1
+Chundicully	31	20	0
+Pahala Medagoda	31	9	0
+Sutton	31	27	0
+Udumalagala	31	18	0
+Berawamulla	31	25	0
+Horawapotana	31	29	0
+Murunkan	31	20	1
+Polattukanda	31	10	0
+Navaly	31	19	0
+Madduvilnadu	31	26	0
+Trineomalee	31	23	0
+Nikapota	31	23	0
+Maliban	31	29	0
+Karanda	31	28	0
+Mahakeliya	31	20	0
+Totagamuwa	31	21	0
+Fairfield	31	24	0
+Anspruch	31	10	0
+Pingarawa	31	17	0
+Minietiliya	31	10	0
+Deogarh	31	12	0
+George Watson	31	12	0
+Waudby	31	10	0
+Bogra	31	16	0
+Usan	31	31	0
+Norton	31	25	0
+Yapahuwa	31	17	0
+Koralawella	31	21	0
+Gintota Welipitmodara	31	17	0
+Rewah	31	25	0
+Guntoor	31	19	0
+Golaghat	31	23	0
+Ganesh Khind	31	6	0
+Kaduganava	31	18	0
+Leamington	31	19	0
+Guindy	31	17	1
+Cooch Behar	31	16	0
+Hormuz	31	17	0
+Gonawila	31	12	0
+Achchankulam	31	23	0
+Maidstone	31	25	1
+Golconda Estate	31	13	0
+Pahalagama	31	11	0
+Karampakam	31	22	0
+Muppana	31	27	0
+Malagomuwa	31	8	0
+Periyapalai	31	21	0
+Kanakarayankulam	31	26	0
+Upper Hewaheta	31	22	0
+Mexican	31	15	0
+Consols	31	20	0
+Toduwawa	31	19	0
+Kolonna Korale	31	25	0
+Engeland	31	8	0
+Marawila Resthouse	31	29	0
+Diyatalawa Camp	31	26	0
+Greenock	31	17	1
+Dombagammana	31	13	0
+Chung	31	19	0
+Kandapolla	31	22	0
+Taluwa	31	9	0
+Unnichchai	31	18	0
+Edanduwawa	31	6	0
+Secundra	31	21	0
+Tonbridge	31	13	0
+Andawala	31	12	0
+Madampella	31	30	0
+Karunkodditivu	31	16	0
+Maradana Ward	31	25	0
+Lashio	31	16	0
+Hains	31	5	0
+Topsis	31	7	0
+Merchant Taylors	31	20	0
+Liyangahatota	31	21	0
+Batalagodawewa	31	23	0
+Balukawela	31	8	0
+Haig	31	12	0
+Serere	31	11	0
+Kyoto	31	11	1
+Sittarakala	31	15	0
+Metiwalalanda	31	5	0
+Maha Galboda	31	12	0
+Horapawita	31	10	0
+Kalagam Korale	31	26	0
+Buddhagaya	31	17	0
+Bithur	31	14	0
+Teppa	31	9	0
+Dikirikewa	31	7	0
+Puliyanagara	31	11	0
+Mahamukalanyaya	31	14	0
+Batepola	31	16	0
+Mahawelagama	31	10	0
+Kudagalara	31	6	0
+Malay States	31	28	0
+Harbin	31	12	0
+Kalah	31	11	0
+Vessagiriya	31	16	0
+Erivan	31	14	0
+Hevagam	31	5	0
+Tarkwa	31	21	1
+Torres Strait	31	17	1
+Galicia	31	23	0
+Gard	31	20	1
+Kota Tinggi	31	9	1
+Salaga	31	9	0
+Brahmanical	31	21	0
+Manaus	31	15	1
+Trineomalie	31	8	0
+Nimal	31	10	0
+Grenier	31	23	0
+Thailand	31	11	0
+Nederland	31	17	0
+Batang Padang	31	25	1
+Teso	31	18	0
+Corosal	31	17	0
+From Kurunegala	31	15	0
+Juny	31	6	0
+Impl	31	6	0
+Yeji	31	9	0
+Ordnung	30	10	0
+Udaiyarvalavu	30	28	0
+Katuhampola	30	16	0
+Karawaku	30	14	0
+Freemantle	30	26	0
+Cheviateru	30	18	0
+Perim	30	23	1
+Helamada	30	18	0
+Raygam	30	24	0
+Collingwood	30	12	0
+Haputale Railway	30	29	0
+Stomatitis	30	25	0
+Innamaluwa	30	19	0
+Lunugalla	30	18	0
+Yatiwawala	30	17	0
+Henepola	30	15	0
+Ambatenna	30	15	0
+Makewita	30	20	0
+Diyagama	30	27	0
+Dorape	30	26	0
+Abhayagiriya	30	20	0
+Bomiriya	30	25	0
+Demuwata	30	28	0
+Lunawa	30	27	1
+Toppur	30	23	0
+Manmunai Pattu	30	18	0
+Seabeach	30	24	0
+Newark	30	18	0
+Waziristan	30	11	1
+Triplicane	30	18	0
+Marlborough College	30	15	0
+Nasirabad	30	15	0
+Walalgoda	30	22	0
+Vavuniya District	30	22	1
+Sinimodara	30	30	0
+Galie	30	27	0
+Hazareebagh	30	18	0
+Lincolnshire	30	25	1
+Bennett	30	10	0
+Ghazipore	30	20	0
+Quito	30	16	1
+Fulham	30	19	0
+Mongol	30	13	0
+Lombardy	30	29	1
+Shahjahanpur	30	18	0
+Kotugoda	30	23	0
+Tanmakkeni	30	13	0
+Valvettiturai	30	19	0
+Fairieland	30	27	0
+Prague	30	12	1
+Unambuwa	30	13	0
+Liyanagemulla	30	18	0
+Deanstone	30	30	0
+Asgiri Pallesiya	30	14	0
+Navatkadu	30	10	0
+Kalawana	30	27	0
+Pindeniya	30	21	0
+Sita Eliya	30	22	1
+Wanarajah	30	26	0
+Ambalantota Resthouse	30	21	0
+Puloly	30	14	0
+Hyde	30	17	0
+Watarappola	30	19	0
+Parambe	30	22	0
+Calle	30	16	0
+Mapanawatura	30	20	0
+Urulewatta	30	25	0
+Metiyagane	30	10	0
+Kotawila	30	22	0
+Hausa	30	15	0
+Wazirabad	30	14	0
+Rotherham	30	15	1
+Hokandara	30	19	0
+Harasgama	30	18	0
+Wekada	30	16	1
+Nantes	30	22	1
+Ukku Banda	30	7	0
+Gonda	30	18	0
+Jumma Masjid	30	17	0
+Pakokku	30	17	0
+Erskine	30	5	0
+Cadell	30	6	0
+Trinco	30	28	0
+Morottoo	30	16	0
+Czechoslovakia	30	19	1
+Masai	30	16	0
+Nederlandsch Oost	30	15	0
+Palkada	30	8	0
+Bombure	30	19	0
+Hindum	30	22	0
+Pindeni	30	18	0
+Somnath	30	19	0
+Indra	30	18	0
+Percival	30	29	0
+Miyanakandura	30	6	0
+Beri	30	17	0
+Indigetawela	30	9	0
+Rambukkana Resthouse	30	15	0
+Templers	30	6	0
+Tapah	30	16	1
+Kitalawa	30	7	0
+Adule	30	21	0
+Borrowdale	30	13	0
+Tamils Eighteen	30	8	0
+Chumba	30	16	0
+Rannad	30	16	0
+Sindia	30	17	0
+Kurunaigalla	30	12	0
+Veddah	30	28	0
+Noumea	30	13	0
+Morphou	30	16	0
+Arau	30	9	0
+Warri	30	18	1
+Nyeri	30	8	0
+Punta Gorda	30	23	0
+Mihintele	30	7	0
+Ancon	30	6	0
+Bequia	30	27	0
+Skeldon	30	23	0
+Udaiyavalavu	29	27	0
+Mahabalipuram	29	22	0
+Ramiseram	29	19	0
+Godapola	29	24	0
+Kenilworth	29	23	0
+Royapuram	29	15	0
+Mannampitiya	29	28	0
+Cameron	29	17	0
+Kudawaskaduwa	29	24	0
+Pokunewatta	29	28	0
+Koratota	29	24	0
+Tangalla District	29	23	0
+Lower Bulatagama	29	28	0
+Gannawa	29	11	0
+Unduruwa	29	22	0
+Yalagama	29	18	0
+Bentara	29	23	0
+Wanchai	29	11	0
+Alwaye	29	24	0
+Budapest	29	19	1
+Nadiad	29	12	1
+Victoria Garden	29	6	0
+Nagercoil	29	16	1
+Badami	29	11	0
+Gamdevi	29	6	0
+Panch Mahals	29	22	0
+Bombay Suburban	29	11	0
+Pelpola	29	23	0
+Mipe	29	27	0
+Karagampitiya	29	23	0
+Woon	29	16	0
+Palamow	29	17	0
+Chester	29	21	1
+Rohilkund	29	21	0
+Dumbura	29	21	0
+Liberian	29	24	0
+Kumaun	29	19	0
+Anavulundan	29	22	0
+Putukkudiyiruppu	29	20	0
+Vitanaivalavu	29	28	0
+Erattakulama	29	6	0
+Upper Dimbula	29	19	0
+Devipatam	29	17	0
+Kirillapane	29	20	0
+Polgolla	29	19	0
+Gurubebila	29	23	0
+Kohilawatta	29	29	0
+Cande	29	5	0
+Yalegama	29	13	0
+Ambalama	29	21	0
+Alawala	29	17	0
+Symonds	29	22	0
+Bulugammana	29	8	0
+Udattawa	29	21	0
+Kiriwandeniya	29	8	0
+Montevideo	29	16	1
+Udumulla	29	14	0
+Kaffir	29	13	0
+Elipitiya	29	12	0
+Malangama	29	10	0
+Hewowita	29	16	0
+Ginnaaliya	29	15	0
+Rochester	29	17	0
+Bournemouth	29	15	1
+Swahili	29	14	0
+Southsea	29	11	0
+Krishnagar	29	14	0
+Silavatturai	29	16	0
+Ging	29	21	0
+Weddagala	29	6	0
+Nayapane	29	19	0
+Horampella	29	17	0
+Watakolakanda	29	12	0
+Jalaun	29	13	0
+Assam Valley	29	17	0
+Chikmagalur	29	15	0
+Sprott	29	7	0
+Banka	29	23	0
+Euston	29	20	0
+Chundikulam	29	24	0
+Netley	29	13	0
+Katha	29	20	0
+Walgowwagoda	29	15	0
+Kadirana	29	23	0
+Marandhan	29	8	0
+Rahatungoda	29	24	0
+Mahawelli	29	21	0
+Ufipa	29	7	0
+Skouriotissa	29	17	0
+Mora	29	27	0
+Punaryn	29	22	0
+Sarikkamulla	29	7	0
+Parahera	29	22	0
+Pahalawewa	29	12	0
+Mullaittivu District	29	27	0
+Amane	29	11	0
+Kandane	29	16	0
+Sita	29	17	0
+Fatehpur	29	16	0
+Mylapore	29	17	0
+Uruwala	29	14	0
+Getamana	29	7	0
+Walliwala	29	8	0
+Walganeliya	29	7	0
+Mattalan	29	11	0
+Kiangsi	29	10	0
+Kadavata	29	6	0
+Bussora	29	18	0
+Turkish Arabia	29	14	0
+Cumbum	29	16	0
+Jonpur	29	10	0
+Karnul	29	7	0
+Lower Assam	29	22	1
+Cinghalese	29	7	0
+Landak	29	22	0
+Nishapur	29	11	0
+Gondwana	29	13	0
+Arethusa	29	13	0
+Kwangsi	29	16	1
+Lindi	29	16	0
+Aruvi	29	13	0
+Visaka	29	10	0
+Kudat	29	20	1
+Burao	29	14	0
+Rabaul	29	9	0
+From Puttalam	29	14	0
+Piel	29	5	0
+Dyak	29	5	0
+Sigatoka	29	12	0
+Zanzibar Town	29	9	0
+Trans-Jordan	29	5	0
+Victoria Coll	29	9	0
+Yattatawala	28	28	0
+Talawitiya	28	24	0
+Talalla	28	21	0
+Nagore	28	20	0
+Seeduwa	28	23	0
+Maryborough	28	23	0
+Palugahawatta	28	27	0
+Katugoda	28	21	0
+Cheribon	28	20	0
+Babarenda	28	19	0
+Batecalou	28	10	0
+Balane	28	12	0
+Blomendhal	28	17	0
+Rosmead	28	27	0
+Udayapata	28	24	0
+Malwala	28	20	0
+Kokuvil	28	25	0
+Puneryn	28	22	0
+Pallama	28	14	0
+Pambala	28	20	0
+Chilaw-Puttalam	28	15	0
+British Sikkim	28	16	0
+Sikhim	28	15	0
+Alston	28	26	0
+Patabendimulla	28	21	0
+Merwara	28	18	0
+Woburn	28	18	0
+Caracas	28	23	1
+Ichang	28	12	0
+Rajshahye	28	15	0
+Mymensing	28	16	0
+Woosung	28	10	0
+Kuram	28	14	0
+Duwa	28	28	0
+Madulsuma	28	20	0
+Hena	28	18	0
+Kooda	28	15	0
+Irupalai	28	16	0
+Mahabutgomuwa	28	20	0
+Akwatta	28	21	0
+Kirillawala	28	19	0
+Weweldeniya	28	19	0
+Wilapola	28	11	0
+Oddusuddan	28	18	0
+Kilakkumulai	28	18	0
+Kurunduwatte	28	24	0
+Talawila	28	19	0
+Lady Havelock	28	22	0
+Kurumbapitiya	28	8	0
+Nakalagam	28	21	0
+Pindenioya	28	14	0
+Gouravilla	28	26	0
+Scottish	28	25	0
+Anguruwatota	28	19	0
+Madurawala	28	23	0
+Bandipola	28	11	0
+Karandupone	28	20	0
+Mirat	28	16	0
+Pushtu	28	18	0
+Malabar Point	28	13	0
+Christendom	28	21	0
+Wegampattuwa	28	23	0
+Medagaladeniya	28	9	0
+Sagamam	28	21	0
+Rajpur	28	13	0
+Madanapalle	28	10	0
+Babula	28	9	0
+Henry	28	16	0
+Kalighat	28	9	0
+Gujranwala	28	16	0
+Rajput	28	13	0
+Vijayanagar	28	17	0
+Amunumulla	28	8	0
+Tuticoreen	28	12	0
+Chavagacherry	28	14	0
+Katanga	28	14	0
+Njala	28	15	0
+Dixcove	28	24	0
+Bukalasa	28	10	0
+Suriname	28	18	1
+Tripolitania	28	16	1
+Nigerian	28	14	0
+Bata	28	22	0
+Wadamaldeniya	28	25	0
+Welimaluwa	28	11	0
+Pambola	28	17	0
+Warakawa	28	14	0
+Rishra	28	17	0
+Chungking	28	9	0
+Luxor	28	13	0
+Patawala	28	8	0
+Pukulam	28	17	0
+Ihalatalawa	28	6	0
+Udupila	28	23	0
+Colombuturai	28	6	0
+Kherla	28	12	0
+Guam	28	11	1
+Aurangzeb	28	18	0
+Batapotaela	28	6	0
+Badagane	28	7	0
+Kongahagedara	28	5	0
+Ankumbura	28	13	1
+Narangalla	28	10	0
+Batugedera	28	18	0
+Dravidian	28	18	0
+Bithynia	28	22	0
+Jeremiah	28	16	0
+Patala	28	13	0
+Eladetta	28	13	0
+Tien	28	11	0
+Calpee	28	19	0
+Bassora	28	16	0
+Khatmandu	28	14	0
+High Asia	28	10	0
+Pirivena	28	9	0
+Gotami	28	17	0
+Seoul	28	11	1
+Macdonnell	28	5	0
+Lake Nyasa	28	20	0
+Volta River	28	22	0
+Tropical Asia	28	11	0
+Kairah	28	5	0
+Buckingham	28	14	0
+Marudu	28	14	0
+Warsaw	28	24	1
+Ndola	28	11	0
+Riverdale	28	8	0
+Fredericton	28	19	0
+Kasturiar	28	9	0
+Negapatnam	28	9	0
+Trans-Volta	28	15	0
+Kotiagala	28	7	0
+Addiscombe	28	14	0
+Ambogammoa	28	13	0
+Indor	28	5	0
+Tampin	28	18	1
+Garbutt	28	22	0
+Wiesbaden	28	8	1
+Port Egmont	28	16	0
+Dibbs	28	6	0
+Pekan	28	21	1
+Kismayu	28	5	0
+Padang Besar	28	13	0
+Kuala Krai	28	10	0
+Athalassa	28	17	0
+Kotmalia	27	14	0
+Nikawagampaha	27	20	0
+Ambatelenpahala	27	20	0
+Rambukwella	27	18	0
+Kurla	27	14	0
+Malapalawatta	27	25	0
+Mulhalkelle	27	22	0
+Roehampton Estate	27	27	0
+Valluvedditturai	27	14	0
+Ittapan	27	19	0
+Parawahera	27	26	0
+Ceilon	27	11	0
+Blomendahl	27	21	0
+Choisy	27	14	0
+Badula	27	15	0
+Colombogam	27	19	0
+Uppingham	27	19	0
+Bhuleshwar	27	8	0
+Canberra	27	17	1
+Irish	27	14	0
+Gangaihala	27	21	0
+Kahaduwa	27	22	0
+Aluwihara	27	22	0
+Cherra	27	17	0
+Beaufort	27	16	0
+Lassa	27	16	0
+Monrovia	27	16	1
+Moji	27	15	0
+Wellasse	27	19	0
+Windsor Forest	27	25	0
+Yakkessa	27	16	0
+Goorook	27	24	0
+Kalpiiya	27	23	0
+Pottuvil Resthouse	27	21	0
+Etgala	27	23	0
+Welikanda	27	25	0
+Maha Uswewa	27	22	0
+Gudamewatta	27	26	0
+Ellagala	27	13	0
+Ragama Camp	27	25	0
+Achchuveli	27	19	0
+Conde	27	5	0
+Paranawadiya	27	19	0
+Pamunuwa	27	19	0
+Dodanwela	27	15	0
+Pannipitiya	27	19	1
+Buenos Aires	27	16	1
+Tamatave	27	18	0
+Tirukovil	27	21	0
+Menikkadawara	27	10	0
+Mulhalkele	27	17	0
+Ganga Pahala	27	15	0
+Topari	27	15	0
+Bulutota	27	23	0
+Idandukita	27	19	0
+Akuresa	27	19	0
+Vaddukkoddai	27	20	0
+Rabai	27	6	1
+Armenian	27	20	0
+Howagam	27	20	0
+Udapola Medalasse	27	16	0
+Bulugahawatta	27	25	0
+Dodantale	27	14	0
+Pandateruppu	27	25	0
+Amban	27	14	0
+Dharampur	27	14	0
+Bapty	27	5	0
+British Isles	27	7	1
+Sarasalai	27	17	0
+Narsinghpur	27	20	0
+Elamaldeniya	27	7	0
+Dematapassa	27	6	0
+Korale	27	20	0
+Cultura	27	22	0
+Borbhetta	27	12	0
+Davao	27	11	0
+Faizabad	27	14	0
+Northumberland	27	16	1
+Kassala	27	18	1
+Mossel	27	22	0
+Vereeniging	27	8	0
+Colenso	27	12	0
+Matabele	27	12	0
+Bhuvaneshwar	27	8	0
+Alipur	27	21	0
+Morris	27	22	0
+Carney	27	22	0
+Harrispattu	27	20	0
+Kondavil	27	13	0
+Labuyaya	27	9	0
+Godaveri	27	14	0
+Mineri	27	23	0
+Karametiya	27	8	0
+Galkanda	27	18	0
+Karagahawela	27	10	0
+Kekiriobada	27	5	0
+Kohukumbura	27	8	0
+Birbhum	27	14	0
+Maligakande	27	20	0
+Russel Square	27	9	0
+Melpattu	27	22	0
+Kituldora	27	12	0
+Etoya	27	5	0
+Dawatawa	27	9	0
+Getakulawa	27	6	0
+Yatawatte Branch	27	23	0
+Puliyadi	27	19	0
+Kussale	27	9	0
+Upham	27	23	0
+Padawiya	27	15	0
+Passau	27	8	0
+Wijayo	27	17	0
+Ritigala	27	18	0
+Westminster School	27	13	0
+Wesak	27	9	0
+Nemuch	27	12	0
+Astracan	27	11	0
+Moka	27	23	0
+Hupeh	27	10	0
+Taldua	27	14	0
+Barbuda	27	14	1
+Valencia	27	18	1
+Taipo	27	12	0
+Segamat	27	11	0
+Pondoland	27	14	1
+Irak	27	12	0
+Balambangan	27	16	0
+Wight Contrib	27	6	0
+Bentong	27	17	0
+Dharmarama	27	6	0
+Rajamalwatta	27	10	0
+Suakim	27	20	0
+Abaco	27	19	0
+Livingstone College	27	5	0
+Balliol Coll	27	14	0
+Hewesse	27	10	0
+Ruminacaddee	27	5	0
+Winchester Coll	27	10	0
+Tongatabu	27	15	0
+Chelt	27	6	0
+Penaga	27	10	0
+Pitiwella	26	16	0
+Remittent Fever	26	23	0
+Basel	26	16	1
+Ratmalakolawatta	26	26	0
+Panawitiya	26	13	0
+Nibong Tebal	26	15	0
+Solomon	26	22	0
+Juanpore	26	9	0
+Marshall	26	23	0
+Jaffna Town	26	16	0
+Pahalakumbukwewa	26	24	0
+Delmar Estate	26	17	0
+Akurana	26	20	0
+Galduwa	26	24	0
+Wilgoda	26	20	0
+Wallaha	26	17	0
+Ambagomuwa	26	17	0
+Muddarawala	26	22	0
+Kattankudiyiruppu	26	23	0
+Heligoland	26	9	1
+Kahatagasdigiliya	26	16	1
+Bewegung	26	10	0
+Magdalen College	26	14	0
+Ferozepur	26	17	0
+Barcelona	26	17	1
+Vepery	26	15	0
+London University	26	15	0
+Babulnath	26	6	0
+Kuda Galboda	26	17	0
+Wisconsin	26	18	1
+Malaga	26	14	0
+Menado	26	20	0
+Burliar	26	11	1
+Peruvian	26	21	0
+Songad	26	6	0
+Scott	26	21	0
+Piedmont	26	22	1
+Lagalla	26	15	0
+Budaun	26	16	0
+Relapanawa	26	18	0
+Amazonas	26	20	1
+Balapitmodara	26	22	0
+Bunyan	26	19	0
+Mahaoya	26	19	1
+Atigala	26	24	0
+Andadola	26	10	0
+Chunnagam	26	20	0
+Iratperiyakulam	26	21	0
+Hulangomuwa	26	19	0
+Kendewa	26	15	0
+Arama	26	15	0
+Kukul Korale	26	15	0
+Kachchirawa	26	16	0
+Argentine	26	20	0
+Kadugannawa-Alagalla	26	26	0
+Darien	26	21	0
+Uylankulam	26	16	0
+Mannheim	26	15	1
+Pahala Kumbukwewa	26	21	0
+Mawela	26	11	0
+Gannewe	26	14	0
+Dorakumbura	26	21	0
+Christ Jesus	26	14	0
+Alnwick	26	12	0
+Douglas	26	25	1
+Munnar	26	16	0
+Dehiwinne	26	11	0
+Kiula	26	11	0
+Ambulugala	26	25	0
+Mampuri	26	23	0
+Ketawalamulla	26	23	0
+Sutna	26	12	0
+Kathgodam	26	12	0
+Thazi	26	12	0
+Owen Dunn	26	6	0
+Foras	26	8	0
+Ormiston	26	11	0
+Shaikh Othman	26	14	0
+Hatamune	26	8	0
+Mahratta	26	17	0
+Barrackpur	26	16	0
+Rerawawewa	26	23	0
+Chevoe	26	15	0
+Point Calimere	26	23	0
+Musoma	26	13	0
+Rees	26	14	0
+Ondo	26	18	1
+Harvard University	26	25	0
+Kurunegalla	26	19	0
+Tunbridge Wells	26	20	0
+Wimbledon	26	16	0
+Wewita	26	17	0
+Jajpur	26	8	0
+Assamese	26	20	0
+Ganemulla	26	18	0
+Pyrandawa	26	9	0
+Marambe	26	10	0
+Ganhela	26	5	0
+Pepiliyana	26	6	0
+Thumpenkeni	26	19	0
+Alupolla	26	18	0
+Dambadeni Udukah	26	6	0
+Alupotagama	26	7	0
+Katugampola Korale	26	15	0
+Devundara	26	21	0
+Netalaporuwa	26	7	0
+Polmote	26	5	0
+Idamelanda	26	10	0
+Etambe	26	6	0
+Wattegama Railway	26	18	0
+Kawudumunna	26	9	0
+Giraketikumbura	26	7	0
+Hooper	26	16	0
+Mamadala	26	14	0
+Wegiriya	26	10	0
+Kadirapola	26	5	0
+Galle Gangaboda	26	24	0
+Kuala Kubu	26	16	0
+Kuala Pilah	26	16	1
+Utterakuru	26	5	0
+Evora	26	12	0
+Cambaya	26	10	0
+Nagpoor	26	7	0
+Saharawan	26	14	0
+European Russia	26	17	1
+Vihara	26	13	0
+Zorapore	26	9	0
+Ramree	26	15	0
+Lapland	26	18	0
+Swarga	26	11	0
+Badakhshan	26	12	0
+Flores	26	11	0
+Sungei Buloh	26	11	0
+Walajah	26	9	0
+Kitulwatte	26	9	0
+Shaukiwan	26	16	0
+Tabreez	26	12	0
+Bagan Serai	26	20	1
+Vayitri	26	10	0
+Pollibetta	26	10	1
+Willis	26	14	0
+Jinaratana	26	7	0
+Gainesville	26	7	0
+Funafuti	26	15	0
+Valparaiso	26	15	0
+Hythe	26	17	0
+Mahaica	26	18	0
+Lower Tugela	26	15	0
+Transkei	26	14	1
+Dict	26	13	0
+Penang Island	26	9	1
+Sherbro Judicial	26	9	0
+Tongan	26	10	0
+Pahala	25	19	0
+Aviswella	25	21	0
+Siyana	25	18	0
+Gorakagahawatta	25	25	0
+Maghada	25	24	0
+Constantia	25	22	0
+Beruwewela	25	23	0
+Mailapitiya	25	24	0
+Horawella	25	21	0
+Suduwella	25	16	0
+Tembiliyana	25	21	0
+Pakhoi	25	10	0
+Imaiyanan	25	17	0
+Wadigamangawa	25	24	0
+Rudd	25	25	0
+Mandandawela	25	18	0
+Vallai	25	23	0
+Valaichchenai Resthouse	25	23	0
+Narantanai	25	18	0
+Devicolam	25	10	0
+Parape	25	11	0
+Campion Branch	25	23	0
+Yeotmal	25	12	0
+Samvat	25	14	0
+Dedugala	25	17	0
+Madukanda	25	24	0
+Maradana Cinnamon	25	21	0
+Fussellawa	25	18	0
+Madawalatenna	25	18	0
+Panapitiya	25	22	0
+Kegalia	25	15	0
+Bashahr	25	11	0
+Saharanpore	25	18	0
+Manbhoom	25	14	0
+Braybrooke	25	21	0
+Deyannewela	25	19	0
+Kongodamulla	25	23	0
+Palugaswewa	25	16	0
+Kondesalle	25	15	0
+Koggalla	25	21	0
+Mutwal Point	25	13	0
+Nuwara Elyya	25	21	0
+Hegoda	25	13	0
+Delpotton	25	17	0
+Himidum	25	23	0
+Tirukkovil Resthouse	25	23	0
+Idaikkurichchi	25	17	0
+Medamulla	25	25	0
+Maraluwawa	25	10	0
+Kosalankissa	25	22	0
+Reuter	25	20	0
+Panankamam	25	23	0
+Kattankuddy	25	11	0
+Moore	25	20	0
+Dikwewa	25	12	0
+Etukal	25	15	0
+Farieland	25	16	0
+Galature	25	20	0
+Chekku	25	15	0
+Christiania	25	18	0
+Kimbulapitiya	25	22	0
+Kiriyankalli	25	17	0
+Meegahawatta	25	23	0
+Divulapitiya	25	15	0
+Pitakatuwana	25	5	0
+Kumbalwelapalata	25	12	0
+Ranne	25	17	0
+Longridge	25	7	0
+Walgampattu	25	19	0
+Huluganga	25	25	0
+Katukelle	25	17	0
+Kaltota	25	20	0
+Naseby	25	15	0
+Weston	25	13	0
+Warwickshire	25	13	1
+Vanderstraaten	25	15	0
+Wilagedara	25	9	0
+Nalladarankattuwa	25	14	0
+Nawadagala	25	9	0
+Handurukanda	25	11	0
+Mukalangomuwa	25	12	0
+Giridih	25	13	0
+Jhang	25	18	0
+Bijnor	25	16	0
+Bihta	25	5	0
+Panna	25	20	0
+Koppa	25	12	0
+Westminster Bridge	25	13	0
+Kennery	25	9	0
+Daulatabad	25	14	0
+Wenagama	25	7	0
+Americas	25	6	1
+Itinerating	25	13	0
+Yayinna	25	18	0
+Jamrud	25	13	0
+Jamalpur	25	16	0
+Moshi	25	10	0
+Maradankulama	25	8	0
+Marichchikkaddi	25	9	0
+Udammitta	25	16	0
+Uruwela	25	22	0
+Dickmans	25	13	0
+Neligama	25	10	0
+Fatehgarh	25	16	0
+Ihala Medagoda	25	8	0
+Chillaw	25	18	0
+Udukahala	25	16	0
+Ratmalagara	25	6	0
+Giruwa Pattuwa	25	11	0
+Etbatuwa	25	8	0
+Walapona	25	9	0
+Delmaga	25	7	0
+Veddukkadu	25	25	0
+Attanayala	25	5	0
+Peddawa	25	9	0
+Kawdana	25	11	0
+Kuala Lipis	25	17	1
+Gotama	25	23	0
+Cochij	25	5	0
+Leviticus	25	18	0
+Mousakande	25	7	0
+Dorsetshire	25	21	0
+Corpus Christi	25	18	0
+Eire	25	14	0
+Zabulistan	25	11	0
+Kach Gandava	25	8	0
+Siak	25	16	0
+Chelsea	25	20	1
+Murkundah	25	9	0
+Alipoota	25	7	0
+Roma	25	23	0
+Daventry	25	13	0
+Haiphong	25	13	1
+Lango	25	18	0
+Upper Ouva	25	18	0
+Mussoori	25	8	0
+Akropong	25	22	0
+Nsuta	25	14	0
+York Arcade	25	9	0
+Epitamulla	25	5	0
+Ampang	25	5	0
+Cubbon	25	6	0
+Sprue	25	6	0
+Arima	25	21	1
+Pasir	25	18	0
+Bogambara Prison	25	9	0
+From Kandy	25	14	0
+From Matale	25	14	0
+Willd	25	9	0
+Rohona	25	5	0
+Kitui	25	10	0
+Pointe	25	18	0
+Malacca Town	25	12	0
+Paris Exhibn	25	6	0

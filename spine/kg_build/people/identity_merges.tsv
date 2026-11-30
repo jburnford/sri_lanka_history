@@ -1,0 +1,766 @@
+name_id	surname	initials	keep	join	keep_ids	join_ids	full_name	confidence
+N0001	ferguson	j	C	B	D087717;D092180;D092204;D099826;D099877;D137846	D008699	John Ferguson	high
+N0003	robertson	jm	I	A	D033544	D003333;D103291	J. M. Robertson	medium
+N0003	robertson	jm	I	B	D033544	D007065	J. M. Robertson	medium
+N0003	robertson	jm	I	C	D033544	D008551;D110514	J. M. Robertson	medium
+N0003	robertson	jm	I	D	D033544	D008413	J. M. Robertson	medium
+N0003	robertson	jm	I	E	D033544	D010624	J. M. Robertson	medium
+N0003	robertson	jm	I	F	D033544	D048323;D100597	J. M. Robertson	medium
+N0003	robertson	jm	I	G	D033544	D031507	J. M. Robertson	medium
+N0003	robertson	jm	I	H	D033544	D032478	J. M. Robertson	medium
+N0003	robertson	jm	I	J	D033544	D033656	J. M. Robertson	medium
+N0004	lewis	f	A	C	BB:lewis:f;D015566;D091636;D098757;D113650;D131123;D137219	D037037	Frederick Lewis	high
+N0006	mitchell	ww	A	B	D000020	col:kgp_col1911-p735b14	William Wilson Mitchell	high
+N0009	sinha	r	C	F	D022824	D112735	Sri Wikrama Raja Sinha	high
+N0010	harward	j	E	A	col:kgp_col1915-p727b19	D000997;D004821	John Harward	high
+N0010	harward	j	E	B	col:kgp_col1915-p727b19	BB:harward:j	John Harward	high
+N0010	harward	j	E	C	col:kgp_col1915-p727b19	D009174	John Harward	high
+N0010	harward	j	E	D	col:kgp_col1915-p727b19	D016811	John Harward	high
+N0012	ferguson	w	A	C	D005759;D022524;col:kgp_col1867-p228b23;D033468;D061872;D107640	D010380	William Ferguson	medium
+N0012	ferguson	w	A	J	D005759;D022524;col:kgp_col1867-p228b23;D033468;D061872;D107640	D035885	William Ferguson	medium
+N0012	ferguson	w	B	D	BB:ferguson:w	D011423	William Ferguson	high
+N0012	ferguson	w	B	E	BB:ferguson:w	D016055	William Ferguson	high
+N0012	ferguson	w	B	H	BB:ferguson:w	D019563	William Ferguson	high
+N0015	tennent	e	E	A	col:kgp_col1867-p265b23;Q3161065;D000009	D002001	James Emerson Tennent	high
+N0015	tennent	e	E	B	col:kgp_col1867-p265b23;Q3161065;D000009	D003588	James Emerson Tennent	high
+N0015	tennent	e	E	C	col:kgp_col1867-p265b23;Q3161065;D000009	D013345	James Emerson Tennent	high
+N0015	tennent	e	E	D	col:kgp_col1867-p265b23;Q3161065;D000009	D082406	James Emerson Tennent	high
+N0015	tennent	e	E	F	col:kgp_col1867-p265b23;Q3161065;D000009	D055151	James Emerson Tennent	high
+N0020	ramanathan	p	A	C	D000574;col:kgp_col1927-p1012b6;D039615	BB:ramanathan:p	Sir Ponnambalam Ramanathan	high
+N0020	ramanathan	p	A	D	D000574;col:kgp_col1927-p1012b6;D039615	D023735	Sir Ponnambalam Ramanathan	high
+N0020	ramanathan	p	A	E	D000574;col:kgp_col1927-p1012b6;D039615	D027680	Sir Ponnambalam Ramanathan	high
+N0020	ramanathan	p	A	G	D000574;col:kgp_col1927-p1012b6;D039615	D036845	Sir Ponnambalam Ramanathan	high
+N0020	ramanathan	p	A	H	D000574;col:kgp_col1927-p1012b6;D039615	D037855	Sir Ponnambalam Ramanathan	high
+N0024	stewart	g	D	E	D010235	D010677	G. Stewart	medium
+N0030	vanlangenberg	j	G	A	BB:vanlangenberg:j	D024203;D040339;D093674	James Van Langenberg	high
+N0030	vanlangenberg	j	G	C	BB:vanlangenberg:j	D016896	James Van Langenberg	high
+N0030	vanlangenberg	j	G	I	BB:vanlangenberg:j	D037936	James Van Langenberg	high
+N0031	hastings	w	B	C	D068961	D068964	Warren Hastings	high
+N0033	capper	j	A	B	D003560;D010335	D014789	John Capper	high
+N0033	capper	j	A	C	D003560;D010335	D021391	John Capper	high
+N0033	capper	j	A	D	D003560;D010335	D029477	John Capper	high
+N0033	capper	j	A	E	D003560;D010335	D030134	John Capper	high
+N0033	capper	j	A	F	D003560;D010335	D030433	John Capper	high
+N0033	capper	j	A	H	D003560;D010335	D051580	John Capper	high
+N0033	capper	j	A	I	D003560;D010335	D052693	John Capper	high
+N0033	capper	j	A	J	D003560;D010335	D052810	John Capper	high
+N0033	capper	j	B	A	D014789	D003560;D010335	John Capper	high
+N0033	capper	j	B	C	D014789	D021391	John Capper	high
+N0033	capper	j	B	D	D014789	D029477	John Capper	high
+N0033	capper	j	B	E	D014789	D030134	John Capper	high
+N0033	capper	j	B	F	D014789	D030433	John Capper	high
+N0033	capper	j	B	H	D014789	D051580	John Capper	high
+N0033	capper	j	B	I	D014789	D052693	John Capper	high
+N0033	capper	j	B	J	D014789	D052810	John Capper	high
+N0039	drieberg	c	A	B	BB:drieberg:c	D023131	C. Drieberg	high
+N0039	drieberg	c	A	C	BB:drieberg:c	D025022	C. Drieberg	high
+N0039	drieberg	c	A	D	BB:drieberg:c	D025885	C. Drieberg	high
+N0039	drieberg	c	A	E	BB:drieberg:c	D026656	C. Drieberg	high
+N0039	drieberg	c	A	G	BB:drieberg:c	D040346	C. Drieberg	high
+N0039	drieberg	c	A	I	BB:drieberg:c	D049193	C. Drieberg	high
+N0039	drieberg	c	A	J	BB:drieberg:c	D083535	C. Drieberg	high
+N0039	drieberg	c	B	A	D023131	BB:drieberg:c	C. Drieberg	high
+N0039	drieberg	c	B	C	D023131	D025022	C. Drieberg	high
+N0039	drieberg	c	B	D	D023131	D025885	C. Drieberg	high
+N0039	drieberg	c	B	E	D023131	D026656	C. Drieberg	high
+N0039	drieberg	c	B	G	D023131	D040346	C. Drieberg	high
+N0039	drieberg	c	B	I	D023131	D049193	C. Drieberg	high
+N0039	drieberg	c	B	J	D023131	D083535	C. Drieberg	high
+N0039	drieberg	c	G	A	D040346	BB:drieberg:c	C. Drieberg	high
+N0039	drieberg	c	G	B	D040346	D023131	C. Drieberg	high
+N0039	drieberg	c	G	C	D040346	D025022	C. Drieberg	high
+N0039	drieberg	c	G	D	D040346	D025885	C. Drieberg	high
+N0039	drieberg	c	G	E	D040346	D026656	C. Drieberg	high
+N0039	drieberg	c	G	I	D040346	D049193	C. Drieberg	high
+N0039	drieberg	c	G	J	D040346	D083535	C. Drieberg	high
+N0040	arunachalam	p	B	A	D001071;D004532	BB:arunachalam:p;col:kgp_col1918-p679b18	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	B	D	D001071;D004532	D041878	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	B	E	D001071;D004532	D095513	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	B	G	D001071;D004532	D106099	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	B	H	D001071;D004532	Q3396263	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	A	B	BB:arunachalam:p;col:kgp_col1918-p679b18	D001071;D004532	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	A	D	BB:arunachalam:p;col:kgp_col1918-p679b18	D041878	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	A	E	BB:arunachalam:p;col:kgp_col1918-p679b18	D095513	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	A	G	BB:arunachalam:p;col:kgp_col1918-p679b18	D106099	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	A	H	BB:arunachalam:p;col:kgp_col1918-p679b18	Q3396263	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	D	A	D041878	BB:arunachalam:p;col:kgp_col1918-p679b18	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	D	B	D041878	D001071;D004532	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	D	E	D041878	D095513	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	D	G	D041878	D106099	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	D	H	D041878	Q3396263	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	G	A	D106099	BB:arunachalam:p;col:kgp_col1918-p679b18	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	G	B	D106099	D001071;D004532	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	G	D	D106099	D041878	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	G	E	D106099	D095513	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	G	H	D106099	Q3396263	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	H	A	Q3396263	BB:arunachalam:p;col:kgp_col1918-p679b18	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	H	B	Q3396263	D001071;D004532	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	H	D	Q3396263	D041878	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	H	E	Q3396263	D095513	Ponnambalam Arunachalam	high
+N0040	arunachalam	p	H	G	Q3396263	D106099	Ponnambalam Arunachalam	high
+N0045	perera	ew	B	E	D005035	D045503	E. W. Perera	high
+N0045	perera	ew	E	B	D045503	D005035	E. W. Perera	high
+N0047	morgan	r	A	B	D051275	D051289	Sir Richard Francis Morgan	medium
+N0047	morgan	r	H	I	D077077	D077329	Richard Morgan	high
+N0047	morgan	r	H	J	D077077	D077365	Richard Morgan	high
+N0047	morgan	r	I	H	D077329	D077077	Richard Morgan	high
+N0047	morgan	r	I	J	D077329	D077365	Richard Morgan	high
+N0048	fraser	j	C	E	D008174;D014123;D022221;D053460;D054665	D013968;D028896;D034351;D050921;D055401;D056299;D068522	John Fraser	high
+N0048	fraser	j	F	A	D005287;D135311	D006343;D009467;D038255;D038270;D090407;D135932	Joseph Fraser	high
+N0048	fraser	j	F	B	D005287;D135311	D006173;D048226;D090215;D096531;D098405;D130504;D135741;D135742;D135773	Joseph Fraser	high
+N0048	fraser	j	F	D	D005287;D135311	D003325;D127847	Joseph Fraser	high
+N0048	fraser	j	F	G	D005287;D135311	D006235;D048252	Joseph Fraser	high
+N0051	gordon	j	B	C	D007609;D017140;D017141;D024570;D090449;D103536;D128432;D128436;D128437;D128439	D017027;D127400;D135308	John Gordon	high
+N0051	gordon	j	B	E	D007609;D017140;D017141;D024570;D090449;D103536;D128432;D128436;D128437;D128439	D016154	John Gordon	high
+N0051	gordon	j	B	F	D007609;D017140;D017141;D024570;D090449;D103536;D128432;D128436;D128437;D128439	D016322	John Gordon	high
+N0051	gordon	j	B	G	D007609;D017140;D017141;D024570;D090449;D103536;D128432;D128436;D128437;D128439	D018299	John Gordon	high
+N0053	campbell	jn	A	F	D000001;D046844	D126443	John N. Campbell	high
+N0056	trimen	h	B	A	col:kgp_col1889-p554b20	BB:trimen:h	Henry Trimen	high
+N0056	trimen	h	B	C	col:kgp_col1889-p554b20	Q2462643	Henry Trimen	high
+N0060	chitty	c	I	C	D000197	D050252	Simon Casie Chitty	high
+N0060	chitty	c	I	D	D000197	D060555	Simon Casie Chitty	high
+N0062	thomson	j	F	G	D053601	D054772	J. Thomson, M.D.	high
+N0062	thomson	j	F	I	D053601	D055496	J. Thomson, M.D.	high
+N0063	douglas	j	A	G	D001536	D083129	John Douglas, C.M.G.	high
+N0063	douglas	j	A	H	D001536	D083281	John Douglas, C.M.G.	high
+N0063	douglas	j	A	I	D001536	D087873	John Douglas, C.M.G.	high
+N0063	douglas	j	A	J	D001536	D107450	John Douglas, C.M.G.	high
+N0067	ismail	m	B	D	D015663	D113622	Magdon Ismail	high
+N0080	eden	t	A	B	D004529	D004573	Thomas Eden	high
+N0080	eden	t	A	C	D004529	D015419	Thomas Eden	high
+N0080	eden	t	A	D	D004529	D022411	Thomas Eden	high
+N0080	eden	t	B	A	D004573	D004529	Thomas Eden	high
+N0080	eden	t	B	C	D004573	D015419	Thomas Eden	high
+N0080	eden	t	B	D	D004573	D022411	Thomas Eden	high
+N0080	eden	t	C	A	D015419	D004529	Thomas Eden	high
+N0080	eden	t	C	B	D015419	D004573	Thomas Eden	high
+N0080	eden	t	C	D	D015419	D022411	Thomas Eden	high
+N0080	eden	t	D	A	D022411	D004529	Thomas Eden	high
+N0080	eden	t	D	B	D022411	D004573	Thomas Eden	high
+N0080	eden	t	D	C	D022411	D015419	Thomas Eden	high
+N0082	green	s	A	B	D035793	D087733;D132828	Staniforth Green	high
+N0082	green	s	A	H	D035793	D108107	Staniforth Green	high
+N0082	green	s	B	A	D087733;D132828	D035793	Staniforth Green	medium
+N0082	green	s	B	H	D087733;D132828	D108107	Staniforth Green	medium
+N0082	green	s	D	E	D059976	D061891	S. Green	medium
+N0082	green	s	D	F	D059976	D075453	S. Green	medium
+N0082	green	s	E	D	D061891	D059976	S. Green	high
+N0082	green	s	E	F	D061891	D075453	S. Green	high
+N0084	rahim	a	C	H	BB:rahim:ala;D023268	D088390	A. L. Abdul Rahim	high
+N0088	bois	h	C	A	D010881	D004325	Henry Bois	high
+N0088	bois	h	C	B	D010881	D007481	Henry Bois	high
+N0088	bois	h	C	D	D010881	D023734	Henry Bois	high
+N0088	bois	h	C	E	D010881	D041884	Henry Bois	high
+N0088	bois	h	C	H	D010881	D079883	Henry Bois	high
+N0088	bois	h	D	A	D023734	D004325	Henry Bois	high
+N0088	bois	h	D	B	D023734	D007481	Henry Bois	high
+N0088	bois	h	D	C	D023734	D010881	Henry Bois	high
+N0088	bois	h	D	E	D023734	D041884	Henry Bois	high
+N0088	bois	h	D	H	D023734	D079883	Henry Bois	high
+N0088	bois	h	B	A	D007481	D004325	Henry Bois	medium
+N0088	bois	h	B	C	D007481	D010881	Henry Bois	medium
+N0088	bois	h	B	D	D007481	D023734	Henry Bois	medium
+N0088	bois	h	B	E	D007481	D041884	Henry Bois	medium
+N0088	bois	h	B	H	D007481	D079883	Henry Bois	medium
+N0088	bois	h	E	A	D041884	D004325	Henry Bois	medium
+N0088	bois	h	E	B	D041884	D007481	Henry Bois	medium
+N0088	bois	h	E	C	D041884	D010881	Henry Bois	medium
+N0088	bois	h	E	D	D041884	D023734	Henry Bois	medium
+N0088	bois	h	E	H	D041884	D079883	Henry Bois	medium
+N0089	dezoysa	l	A	B	BB:dezoysa:l;D078963;D107316	D014405	Louis de Zoysa	high
+N0090	hooker	jd	B	A	D025813	D072021	Joseph D. Hooker	high
+N0092	robertson	j	C	A	D024283;D095686;D127317	BB:robertson:j;D078676;D079018	J. Robertson	medium
+N0092	robertson	j	C	G	D024283;D095686;D127317	D023197	J. Robertson	medium
+N0092	robertson	j	C	J	D024283;D095686;D127317	D040447	J. Robertson	medium
+N0097	young	a	A	H	D006099;D008965	D038080	Annie Young	high
+N0101	bamber	k	C	A	D000324	D004130	Montague Kelway Bamber	high
+N0102	jayatilaka	db	F	A	Q5292197	D007495	Sir Don Baron Jayatilaka	high
+N0102	jayatilaka	db	F	B	Q5292197	D009186	Sir Don Baron Jayatilaka	high
+N0102	jayatilaka	db	F	C	Q5292197	D016837	Sir Don Baron Jayatilaka	high
+N0117	gordon	ah	A	B	D000608	D035510	Arthur Hamilton Gordon	high
+N0117	gordon	ah	A	D	D000608	D045640	Arthur Hamilton Gordon	high
+N0117	gordon	ah	B	A	D035510	D000608	Arthur Hamilton Gordon	high
+N0117	gordon	ah	B	D	D035510	D045640	Arthur Hamilton Gordon	high
+N0120	nell	a	A	B	BB:nell:a;D001851;D090001;D123384	D048848	Andreas Nell	high
+N0120	nell	a	A	C	BB:nell:a;D001851;D090001;D123384	D083990	Andreas Nell	high
+N0120	nell	a	A	D	BB:nell:a;D001851;D090001;D123384	D095366	Andreas Nell	high
+N0120	nell	a	A	E	BB:nell:a;D001851;D090001;D123384	D117197	Andreas Nell	high
+N0120	nell	a	A	F	BB:nell:a;D001851;D090001;D123384	D118256	Andreas Nell	high
+N0120	nell	a	A	G	BB:nell:a;D001851;D090001;D123384	D118349	Andreas Nell	high
+N0120	nell	a	A	H	BB:nell:a;D001851;D090001;D123384	D134037	Andreas Nell	high
+N0120	nell	a	A	I	BB:nell:a;D001851;D090001;D123384	BB:nell:amo	Andreas Nell	high
+N0123	hardy	s	G	A	D011040	D078418	R. Spence Hardy	high
+N0123	hardy	s	G	B	D011040	D082462	R. Spence Hardy	high
+N0123	hardy	s	G	C	D011040	D092332	R. Spence Hardy	high
+N0123	hardy	s	G	D	D011040	D102713	R. Spence Hardy	high
+N0123	hardy	s	G	E	D011040	D132920	R. Spence Hardy	high
+N0123	hardy	s	G	F	D011040	D001793	R. Spence Hardy	high
+N0123	hardy	s	G	H	D011040	D019118	R. Spence Hardy	high
+N0124	ferguson	d	A	D	D025040	D028298	Donald W. Ferguson	medium
+N0124	ferguson	d	A	E	D025040	D107639	Donald W. Ferguson	medium
+N0127	john	m	A	B	D049637	D069393	M. John	high
+N0129	thompson	j	E	A	D015173;D117969	D006511	Jacob Thompson	high
+N0132	forbes	j	H	I	D022117;D068524	D021944	James Forbes	high
+N0132	forbes	j	H	J	D022117;D068524	D022223	James Forbes	high
+N0134	misso	jb	A	D	D000475	D014974	Joao Bonifacio Misso	high
+N0134	misso	jb	A	E	D000475	D029566	Joao Bonifacio Misso	high
+N0134	misso	jb	A	G	D000475	D078128	Joao Bonifacio Misso	high
+N0134	misso	jb	C	B	BB:misso:jb	D000544	John B. Misso	high
+N0134	misso	jb	D	A	D014974	D000475	Joao Bonifacio Misso	high
+N0134	misso	jb	D	E	D014974	D029566	Joao Bonifacio Misso	high
+N0134	misso	jb	D	G	D014974	D078128	Joao Bonifacio Misso	high
+N0134	misso	jb	G	A	D078128	D000475	Joao Bonifacio Misso	high
+N0134	misso	jb	G	D	D078128	D014974	Joao Bonifacio Misso	high
+N0134	misso	jb	G	E	D078128	D029566	Joao Bonifacio Misso	high
+N0135	haly	a	A	B	BB:haly:a	D008651	Amyrald Haly	high
+N0135	haly	a	A	C	BB:haly:a	col:kgp_col1897-p505b16	Amyrald Haly	high
+N0135	haly	a	A	D	BB:haly:a	D108209	Amyrald Haly	high
+N0135	haly	a	A	F	BB:haly:a	Q123010396	Amyrald Haly	high
+N0135	haly	a	B	A	D008651	BB:haly:a	Amyrald Haly	high
+N0135	haly	a	B	C	D008651	col:kgp_col1897-p505b16	Amyrald Haly	high
+N0135	haly	a	B	D	D008651	D108209	Amyrald Haly	high
+N0135	haly	a	B	F	D008651	Q123010396	Amyrald Haly	high
+N0135	haly	a	C	A	col:kgp_col1897-p505b16	BB:haly:a	Amyrald Haly	high
+N0135	haly	a	C	B	col:kgp_col1897-p505b16	D008651	Amyrald Haly	high
+N0135	haly	a	C	D	col:kgp_col1897-p505b16	D108209	Amyrald Haly	high
+N0135	haly	a	C	F	col:kgp_col1897-p505b16	Q123010396	Amyrald Haly	high
+N0135	haly	a	F	A	Q123010396	BB:haly:a	Amyrald Haly	high
+N0135	haly	a	F	B	Q123010396	D008651	Amyrald Haly	high
+N0135	haly	a	F	C	Q123010396	col:kgp_col1897-p505b16	Amyrald Haly	high
+N0135	haly	a	F	D	Q123010396	D108209	Amyrald Haly	high
+N0137	grenier	s	B	A	BB:grenier:s	D015243	Samuel Grenier	high
+N0137	grenier	s	B	C	BB:grenier:s	D023108	Samuel Grenier	high
+N0137	grenier	s	B	D	BB:grenier:s	D035772	Samuel Grenier	high
+N0137	grenier	s	B	E	BB:grenier:s	col:kgp_col1888-p481b17	Samuel Grenier	high
+N0137	grenier	s	B	F	BB:grenier:s	D079863	Samuel Grenier	high
+N0137	grenier	s	B	I	BB:grenier:s	D092764	Samuel Grenier	high
+N0137	grenier	s	B	J	BB:grenier:s	D108119	Samuel Grenier	high
+N0139	roles	fc	A	B	D000705	D095399	F. Crosbie Roles	high
+N0141	dealwis	al	A	B	BB:dealwis:al;D007679;D043321;D086190;D129091;D136495	D106858	A. L. de Alwis	medium
+N0141	dealwis	al	B	A	D106858	BB:dealwis:al;D007679;D043321;D086190;D129091;D136495	A. L. de Alwis	medium
+N0143	creasy	eb	E	I	D022520	D043351	Sir Edward Creasy	high
+N0151	elliott	e	A	F	BB:elliott:e	D035936	Edward Elliott	high
+N0151	elliott	e	A	G	BB:elliott:e	D074826;D075582	Edward Elliott	high
+N0157	gray	a	G	A	BB:gray:a	D011614	Albert Gray	high
+N0157	gray	a	G	E	BB:gray:a	col:kgp_col1877-p377b6	Albert Gray	high
+N0157	gray	a	G	F	BB:gray:a	D039332	Albert Gray	high
+N0159	lane	m	B	A	D000738	D136117	M. Elton Lane	high
+N0162	green	jp	A	B	D004757	D008533	John Philip Green	medium
+N0162	green	jp	A	D	D004757	D021065	John Philip Green	medium
+N0162	green	jp	A	E	D004757	D031472	John Philip Green	medium
+N0162	green	jp	A	H	D004757	D056475	John Philip Green	medium
+N0162	green	jp	A	I	D004757	D062214	John Philip Green	medium
+N0162	green	jp	A	J	D004757	D063565	John Philip Green	medium
+N0170	dawson	r	B	A	D008353	D008183	Robert Dawson	medium
+N0170	dawson	r	B	C	D008353	D010610;D056400	Robert Dawson	medium
+N0170	dawson	r	B	D	D008353	D014421	Robert Dawson	medium
+N0170	dawson	r	B	E	D008353	D020233	Robert Dawson	medium
+N0170	dawson	r	B	F	D008353	D022623	Robert Dawson	medium
+N0170	dawson	r	B	H	D008353	D030014	Robert Dawson	medium
+N0170	dawson	r	B	I	D008353	D033113	Robert Dawson	medium
+N0170	dawson	r	B	J	D008353	D057359;D106844	Robert Dawson	medium
+N0170	dawson	r	C	A	D010610;D056400	D008183	Robert Dawson	high
+N0170	dawson	r	C	B	D010610;D056400	D008353	Robert Dawson	high
+N0170	dawson	r	C	D	D010610;D056400	D014421	Robert Dawson	high
+N0170	dawson	r	C	E	D010610;D056400	D020233	Robert Dawson	high
+N0170	dawson	r	C	F	D010610;D056400	D022623	Robert Dawson	high
+N0170	dawson	r	C	H	D010610;D056400	D030014	Robert Dawson	high
+N0170	dawson	r	C	I	D010610;D056400	D033113	Robert Dawson	high
+N0170	dawson	r	C	J	D010610;D056400	D057359;D106844	Robert Dawson	high
+N0171	desilva	ca	A	C	BB:desilva:ca	D004963	C. A. de Silva	high
+N0171	desilva	ca	B	E	D001227	D027575	Charles Andrew de Silva	medium
+N0171	desilva	ca	C	A	D004963	BB:desilva:ca	C. A. de Silva	high
+N0172	dias	cp	C	B	D003762	D001602	C. P. Dias	high
+N0172	dias	cp	C	D	D003762	D015713	C. P. Dias	high
+N0172	dias	cp	C	F	D003762	D043306	C. P. Dias	high
+N0172	dias	cp	C	G	D003762	D089632	C. P. Dias	high
+N0172	dias	cp	C	H	D003762	D095478	C. P. Dias	high
+N0172	dias	cp	D	B	D015713	D001602	C. P. Dias	high
+N0172	dias	cp	D	C	D015713	D003762	C. P. Dias	high
+N0172	dias	cp	D	F	D015713	D043306	C. P. Dias	high
+N0172	dias	cp	D	G	D015713	D089632	C. P. Dias	high
+N0172	dias	cp	D	H	D015713	D095478	C. P. Dias	high
+N0176	henry	g	E	A	BB:henry:gmr;Q3101777	BB:henry:g	G. M. R. Henry	high
+N0176	henry	g	E	F	BB:henry:gmr;Q3101777	BB:henry:gm;D112990	G. M. R. Henry	high
+N0179	bamber	mk	A	B	D000324	D095383	Montague Kelway Bamber	high
+N0181	clark	w	F	G	D081087	D106607	William Clark	high
+N0181	clark	w	F	H	D081087	D112149	William Clark	high
+N0182	parker	h	B	A	col:kgp_col1905-p693b5	BB:parker:h	Henry Parker	high
+N0182	parker	h	B	C	col:kgp_col1905-p693b5	D013053	Henry Parker	high
+N0182	parker	h	B	D	col:kgp_col1905-p693b5	D036434	Henry Parker	high
+N0182	parker	h	B	G	col:kgp_col1905-p693b5	D083241	Henry Parker	high
+N0182	parker	h	B	H	col:kgp_col1905-p693b5	D099754	Henry Parker	high
+N0182	parker	h	B	I	col:kgp_col1905-p693b5	D109872	Henry Parker	high
+N0183	bailey	j	A	B	D000538;col:kgp_col1867-p209b14;D008219;D020497;D020586	D001808	John Bailey	high
+N0183	bailey	j	A	J	D000538;col:kgp_col1867-p209b14;D008219;D020497;D020586	D014634	John Bailey	high
+N0183	bailey	j	C	D	D003452;D052071;D068022	D005533	Joseph Bailey	high
+N0188	henry	gm	A	B	BB:henry:gm;D112990	BB:henry:gmr;Q3101777	George M. R. Henry	high
+N0188	henry	gm	A	C	BB:henry:gm;D112990	BB:henry:g	George M. R. Henry	high
+N0188	henry	gm	B	A	BB:henry:gmr;Q3101777	BB:henry:gm;D112990	George M. R. Henry	high
+N0188	henry	gm	B	C	BB:henry:gmr;Q3101777	BB:henry:g	George M. R. Henry	high
+N0188	henry	gm	C	A	BB:henry:g	BB:henry:gm;D112990	George M. R. Henry	high
+N0188	henry	gm	C	B	BB:henry:g	BB:henry:gmr;Q3101777	George M. R. Henry	high
+N0191	jackson	wh	A	B	col:kgp_col1917-p787b9;BB:jackson:wh;D024237;D024245;D036852;D037914;D089681;D125856;D125858;D127319	D001209	William Henry Jackson	high
+N0195	parsons	j	A	B	col:kgp_col1877-p405b3;BB:parsons:j;D004069;D020570;D025429;D071743;D073331;D078663;D079032	D010580;D030937;D035418;D071887;D078916	J. Parsons	high
+N0195	parsons	j	A	C	col:kgp_col1877-p405b3;BB:parsons:j;D004069;D020570;D025429;D071743;D073331;D078663;D079032	D004068	J. Parsons	high
+N0195	parsons	j	A	D	col:kgp_col1877-p405b3;BB:parsons:j;D004069;D020570;D025429;D071743;D073331;D078663;D079032	D010584;D071892	J. Parsons	high
+N0195	parsons	j	A	E	col:kgp_col1877-p405b3;BB:parsons:j;D004069;D020570;D025429;D071743;D073331;D078663;D079032	D010571	J. Parsons	high
+N0195	parsons	j	A	G	col:kgp_col1877-p405b3;BB:parsons:j;D004069;D020570;D025429;D071743;D073331;D078663;D079032	D020080	J. Parsons	high
+N0195	parsons	j	A	H	col:kgp_col1877-p405b3;BB:parsons:j;D004069;D020570;D025429;D071743;D073331;D078663;D079032	D022511	J. Parsons	high
+N0195	parsons	j	A	I	col:kgp_col1877-p405b3;BB:parsons:j;D004069;D020570;D025429;D071743;D073331;D078663;D079032	D033644	J. Parsons	high
+N0195	parsons	j	A	J	col:kgp_col1877-p405b3;BB:parsons:j;D004069;D020570;D025429;D071743;D073331;D078663;D079032	D053751	J. Parsons	high
+N0204	robinson	h	F	B	D078231	D027299	Sir Hercules Robinson	high
+N0204	robinson	h	F	D	D078231	D036449	Sir Hercules Robinson	high
+N0204	robinson	h	F	G	D078231	D078470	Sir Hercules Robinson	high
+N0204	robinson	h	F	H	D078231	D078471	Sir Hercules Robinson	high
+N0204	robinson	h	F	I	D078231	D078476	Sir Hercules Robinson	high
+N0204	robinson	h	F	J	D078231	D078483	Sir Hercules Robinson	high
+N0206	perera	dj	A	B	BB:perera:dj;D026214	D001556	D. Joseph Perera	medium
+N0206	perera	dj	B	A	D001556	BB:perera:dj;D026214	D. Joseph Perera	medium
+N0212	bailey	a	A	C	BB:bailey:a	D015370	Allanson Bailey	high
+N0212	bailey	a	A	I	BB:bailey:a	D078379	Allanson Bailey	high
+N0212	bailey	a	A	J	BB:bailey:a	D078478	Allanson Bailey	high
+N0212	bailey	a	C	A	D015370	BB:bailey:a	Allanson Bailey	high
+N0212	bailey	a	C	I	D015370	D078379	Allanson Bailey	high
+N0212	bailey	a	C	J	D015370	D078478	Allanson Bailey	high
+N0214	desilva	ja	E	F	D066896	D067593	J. A. De Silva	high
+N0215	gray	j	F	E	D036098;D036104	D033431;D075996;D081468	John Gray	medium
+N0217	desilva	ge	B	C	D005481	D018528	George Ellis de Silva	high
+N0220	hill	j	B	D	D001917;D049217;D090089	D005294	James Hill	medium
+N0220	hill	j	B	E	D001917;D049217;D090089	D009665;D091539	James Hill	medium
+N0220	hill	j	B	G	D001917;D049217;D090089	D017014	James Hill	medium
+N0220	hill	j	B	H	D001917;D049217;D090089	D017015	James Hill	medium
+N0220	hill	j	B	I	D001917;D049217;D090089	D018542	James Hill	medium
+N0220	hill	j	J	C	D036425;D049099	D002102;D096027	John Hill	high
+N0221	coomaraswamy	p	E	G	D037494	D038641	P. Coomaraswamy	high
+N0221	coomaraswamy	p	E	H	D037494	D048457	P. Coomaraswamy	high
+N0221	coomaraswamy	p	E	I	D037494	D083788	P. Coomaraswamy	high
+N0221	coomaraswamy	p	E	J	D037494	D092474	P. Coomaraswamy	high
+N0222	steuart	g	B	C	D030006	D051835	George Steuart	high
+N0222	steuart	g	B	D	D030006	D069560	George Steuart	high
+N0222	steuart	g	B	E	D030006	D075742	George Steuart	high
+N0223	pearson	j	A	B	col:kgp_col1924-p934b18;D013417	BB:pearson:j	Joseph Pearson	high
+N0229	turner	e	A	B	D000986;D002209;D018568;D024313;D049098;D093935;D099482;D114067;D135310	D015437;D083305;D088040;D092775;D113587;D133289	Edgar Turner	high
+N0229	turner	e	A	C	D000986;D002209;D018568;D024313;D049098;D093935;D099482;D114067;D135310	D009877	Edgar Turner	high
+N0229	turner	e	A	D	D000986;D002209;D018568;D024313;D049098;D093935;D099482;D114067;D135310	D016908	Edgar Turner	high
+N0229	turner	e	A	E	D000986;D002209;D018568;D024313;D049098;D093935;D099482;D114067;D135310	D016954	Edgar Turner	high
+N0229	turner	e	A	G	D000986;D002209;D018568;D024313;D049098;D093935;D099482;D114067;D135310	D023302	Edgar Turner	high
+N0229	turner	e	A	H	D000986;D002209;D018568;D024313;D049098;D093935;D099482;D114067;D135310	D024231	Edgar Turner	high
+N0229	turner	e	A	I	D000986;D002209;D018568;D024313;D049098;D093935;D099482;D114067;D135310	D024397	Edgar Turner	high
+N0229	turner	e	A	J	D000986;D002209;D018568;D024313;D049098;D093935;D099482;D114067;D135310	D038119	Edgar Turner	high
+N0242	duncan	w	I	J	D072579	D074273	W. Duncan	medium
+N0242	duncan	w	C	E	D042488;D097074;D120357	D047816	William Duncan	medium
+N0242	duncan	w	C	F	D042488;D097074;D120357	D118808;D120068	William Duncan	medium
+N0245	stewart	c	A	I	D010231;D031278;D033523;D059603	D079118	Charles Stewart	high
+N0246	baker	s	A	B	D057313;D072496	D092177	Samuel Baker	high
+N0246	baker	s	A	C	D057313;D072496	D092178	Samuel Baker	high
+N0246	baker	s	A	D	D057313;D072496	D099823	Samuel Baker	high
+N0246	baker	s	A	E	D057313;D072496	D099824	Samuel Baker	high
+N0250	russell	e	B	E	D095400	D004271	Eric L. Russell	medium
+N0251	duncan	j	C	D	D000850;D023552;D093939	D005357	James Duncan	medium
+N0251	duncan	j	C	H	D000850;D023552;D093939	D024170	James Duncan	medium
+N0251	duncan	j	C	I	D000850;D023552;D093939	D024312	James Duncan	medium
+N0252	martyn	h	B	G	D006686	D076747	H. Martyn	high
+N0252	martyn	h	A	F	BB:martyn:h;D003975	D071860	H. Martyn	high
+N0262	green	e	D	F	BB:green:ee;Q5342787	D000277	E. Ernest Green	high
+N0264	horton	w	D	C	D010913	D000169	Sir Robert J. Wilmot Horton	high
+N0267	desilva	ae	C	J	D007402;D028264;D130039	D117350	A. E. de Silva	medium
+N0267	desilva	ae	J	C	D117350	D007402;D028264;D130039	A. E. de Silva	high
+N0271	nicolls	js	A	C	D016969;D047162	D123404	J. S. Nicolls	medium
+N0271	nicolls	js	C	A	D123404	D016969;D047162	J. S. Nicolls	high
+N0277	fernando	wa	D	E	D050470	D069958	W. A. Fernando	medium
+N0277	fernando	wa	E	D	D069958	D050470	W. A. Fernando	medium
+N0292	skinner	t	A	D	D003070;col:kgp_col1877-p414b18;D008234;D010105;D014383;D019281;BB:skinner:t;D029000;D032481;D033044;D034381;D050990;D056424;D057888;D064838;D070398;D071873;D072809;D073333;D078591;D078677;D079052;D080142	D018329	Thomas Skinner	high
+N0292	skinner	t	A	E	D003070;col:kgp_col1877-p414b18;D008234;D010105;D014383;D019281;BB:skinner:t;D029000;D032481;D033044;D034381;D050990;D056424;D057888;D064838;D070398;D071873;D072809;D073333;D078591;D078677;D079052;D080142	D022222	Thomas Skinner	high
+N0292	skinner	t	A	F	D003070;col:kgp_col1877-p414b18;D008234;D010105;D014383;D019281;BB:skinner:t;D029000;D032481;D033044;D034381;D050990;D056424;D057888;D064838;D070398;D071873;D072809;D073333;D078591;D078677;D079052;D080142	D034352;D068523	Thomas Skinner	high
+N0292	skinner	t	A	G	D003070;col:kgp_col1877-p414b18;D008234;D010105;D014383;D019281;BB:skinner:t;D029000;D032481;D033044;D034381;D050990;D056424;D057888;D064838;D070398;D071873;D072809;D073333;D078591;D078677;D079052;D080142	D028431	Thomas Skinner	high
+N0292	skinner	t	A	H	D003070;col:kgp_col1877-p414b18;D008234;D010105;D014383;D019281;BB:skinner:t;D029000;D032481;D033044;D034381;D050990;D056424;D057888;D064838;D070398;D071873;D072809;D073333;D078591;D078677;D079052;D080142	D028897	Thomas Skinner	high
+N0292	skinner	t	A	J	D003070;col:kgp_col1877-p414b18;D008234;D010105;D014383;D019281;BB:skinner:t;D029000;D032481;D033044;D034381;D050990;D056424;D057888;D064838;D070398;D071873;D072809;D073333;D078591;D078677;D079052;D080142	D033041	Thomas Skinner	high
+N0297	modder	fh	A	B	D002045	D009224	Frank H. Modder	high
+N0297	modder	fh	A	C	D002045	D018332	Frank H. Modder	high
+N0297	modder	fh	A	D	D002045	D039606	Frank H. Modder	high
+N0297	modder	fh	A	F	D002045	D083814	Frank H. Modder	high
+N0297	modder	fh	A	G	D002045	D087724	Frank H. Modder	high
+N0297	modder	fh	A	H	D002045	D092181	Frank H. Modder	high
+N0297	modder	fh	A	I	D002045	D092198	Frank H. Modder	high
+N0297	modder	fh	A	J	D002045	D099827	Frank H. Modder	high
+N0304	shand	jl	A	B	D000335;D009818;D011013	D027983	John Loudon Shand	high
+N0304	shand	jl	B	A	D027983	D000335;D009818;D011013	John Loudon Shand	high
+N0309	ondatje	e	A	E	D023111	col:kgp_col1914-p782b17;BB:ondatje:ef;D005857	Ebenezer Francis Ondatje	medium
+N0309	ondatje	e	B	D	D039810	D089595	E. Ondatje	medium
+N0309	ondatje	e	D	B	D089595	D039810	E. Ondatje	medium
+N0309	ondatje	e	E	A	col:kgp_col1914-p782b17;BB:ondatje:ef;D005857	D023111	Ebenezer Francis Ondatje	high
+N0313	alvis	a	I	A	Q113301400	D003289	Arthur Alvis	high
+N0313	alvis	a	I	B	Q113301400	D005276	Arthur Alvis	high
+N0313	alvis	a	I	C	Q113301400	D005496	Arthur Alvis	high
+N0313	alvis	a	I	D	Q113301400	D016899	Arthur Alvis	high
+N0313	alvis	a	I	E	Q113301400	D024264	Arthur Alvis	high
+N0313	alvis	a	I	F	Q113301400	D105916	Arthur Alvis	high
+N0313	alvis	a	I	G	Q113301400	D113575	Arthur Alvis	high
+N0313	alvis	a	I	H	Q113301400	D118213	Arthur Alvis	high
+N0325	bartlett	f	A	B	BB:bartlett:f;col:kgp_col1918-p683b10;D002761	D003772	Frank Bartlett	high
+N0325	bartlett	f	A	C	BB:bartlett:f;col:kgp_col1918-p683b10;D002761	D009152	Frank Bartlett	high
+N0325	bartlett	f	A	D	BB:bartlett:f;col:kgp_col1918-p683b10;D002761	D011720	Frank Bartlett	high
+N0325	bartlett	f	A	E	BB:bartlett:f;col:kgp_col1918-p683b10;D002761	D024207	Frank Bartlett	high
+N0325	bartlett	f	A	F	BB:bartlett:f;col:kgp_col1918-p683b10;D002761	D024389	Frank Bartlett	high
+N0325	bartlett	f	A	G	BB:bartlett:f;col:kgp_col1918-p683b10;D002761	D024390	Frank Bartlett	high
+N0325	bartlett	f	A	H	BB:bartlett:f;col:kgp_col1918-p683b10;D002761	D040582	Frank Bartlett	high
+N0325	bartlett	f	A	I	BB:bartlett:f;col:kgp_col1918-p683b10;D002761	D040585	Frank Bartlett	high
+N0325	bartlett	f	A	J	BB:bartlett:f;col:kgp_col1918-p683b10;D002761	D112893	Frank Bartlett	high
+N0327	lorenz	ca	A	B	D000260	D082577	Charles Ambrose Lorenz	high
+N0335	coomaraswamy	ak	A	B	BB:coomaraswamy:ak;D001830	D022912	Ananda K. Coomaraswamy	high
+N0335	coomaraswamy	ak	A	C	BB:coomaraswamy:ak;D001830	D084933	Ananda K. Coomaraswamy	high
+N0335	coomaraswamy	ak	A	D	BB:coomaraswamy:ak;D001830	Q379589	Ananda K. Coomaraswamy	high
+N0335	coomaraswamy	ak	D	A	Q379589	BB:coomaraswamy:ak;D001830	Ananda K. Coomaraswamy	high
+N0335	coomaraswamy	ak	D	B	Q379589	D022912	Ananda K. Coomaraswamy	high
+N0335	coomaraswamy	ak	D	C	Q379589	D084933	Ananda K. Coomaraswamy	high
+N0338	coles	s	C	A	D078763	D035459	Rev. S. Coles	high
+N0338	coles	s	C	B	D078763	D065469;D075437	Rev. S. Coles	high
+N0338	coles	s	C	D	D078763	D081092	Rev. S. Coles	high
+N0338	coles	s	C	G	D078763	D106632	Rev. S. Coles	high
+N0346	johnston	a	A	B	D002998;D020313;D022399	D007116;D045542	Sir Alexander Johnston	high
+N0346	johnston	a	A	E	D002998;D020313;D022399	D071492	Sir Alexander Johnston	high
+N0346	johnston	a	A	G	D002998;D020313;D022399	Q4719255	Sir Alexander Johnston	high
+N0352	russell	j	F	A	D078638	D008188	Lord John Russell	high
+N0352	russell	j	F	C	D078638	D029210	Lord John Russell	high
+N0352	russell	j	F	G	D078638	D133818	Lord John Russell	high
+N0353	sanders	wrb	A	B	col:kgp_col1912-p766b14;BB:sanders:wrb	D003128	William Rutherford Bogle Sanders	high
+N0353	sanders	wrb	A	C	col:kgp_col1912-p766b14;BB:sanders:wrb	BB:sanders:wrbl	William Rutherford Bogle Sanders	high
+N0353	sanders	wrb	B	A	D003128	col:kgp_col1912-p766b14;BB:sanders:wrb	William Rutherford Bogle Sanders	high
+N0353	sanders	wrb	B	C	D003128	BB:sanders:wrbl	William Rutherford Bogle Sanders	high
+N0357	short	c	B	A	col:kgp_col1911-p767b19;BB:short:emdc	D040400	Edward Morrison De Courcy Short	high
+N0357	short	c	B	C	col:kgp_col1911-p767b19;BB:short:emdc	D000118	Edward Morrison De Courcy Short	high
+N0365	campbell	ng	A	B	D000035	D016022	Neill G. Campbell	high
+N0365	campbell	ng	A	C	D000035	D047581	Neill G. Campbell	high
+N0365	campbell	ng	A	D	D000035	D114916	Neill G. Campbell	high
+N0365	campbell	ng	A	E	D000035	D022987	Neill G. Campbell	high
+N0366	grant	c	A	J	D017704	D085550	Cobham Grant	high
+N0368	black	j	A	C	D000331;D010282	D031439	John Black	high
+N0368	black	j	A	D	D000331;D010282	D032217	John Black	high
+N0368	black	j	A	H	D000331;D010282	D051556	John Black	high
+N0368	black	j	A	I	D000331;D010282	D053935	John Black	high
+N0368	black	j	A	J	D000331;D010282	D056480	John Black	high
+N0369	mann	hh	A	C	D013209	D099841	Harold H. Mann	high
+N0369	mann	hh	A	D	D013209	D099843	Harold H. Mann	high
+N0369	mann	hh	A	E	D013209	D099844	Harold H. Mann	high
+N0369	mann	hh	A	F	D013209	D099846	Harold H. Mann	high
+N0375	bell	j	H	C	D112578	D020615	John Bell	medium
+N0375	bell	j	C	H	D020615	D112578	John Bell	high
+N0382	hall	e	D	C	D098518	D096664	Eric Hall	medium
+N0382	hall	e	D	I	D098518	D122478	Eric Hall	medium
+N0382	hall	e	I	C	D122478	D096664	Eric Hall	medium
+N0382	hall	e	I	D	D122478	D098518	Eric Hall	medium
+N0385	thaine	rn	A	B	col:kgp_col1925-p1001b7;D001685	col:kgp_col1928-p1189b14;BB:thaine:rn	Robert Niemann Thaine	high
+N0386	bell	h	A	B	D003318;D012089	D009310;D026318;D049243	Hodgson Bell	high
+N0386	bell	h	A	C	D003318;D012089	D011745	Hodgson Bell	high
+N0386	bell	h	A	E	D003318;D012089	D095787	Hodgson Bell	high
+N0386	bell	h	A	F	D003318;D012089	D096060	Hodgson Bell	high
+N0386	bell	h	A	H	D003318;D012089	D126156	Hodgson Bell	high
+N0388	sinclair	w	A	B	D004494;D008988;D037390;D039726;D084070;D084092;D088812;D094098;D113037;D134161;D134184	D003320	William Sinclair	high
+N0388	sinclair	w	A	C	D004494;D008988;D037390;D039726;D084070;D084092;D088812;D094098;D113037;D134161;D134184	D015680;D027148	William Sinclair	high
+N0388	sinclair	w	A	D	D004494;D008988;D037390;D039726;D084070;D084092;D088812;D094098;D113037;D134161;D134184	D011721	William Sinclair	high
+N0388	sinclair	w	A	E	D004494;D008988;D037390;D039726;D084070;D084092;D088812;D094098;D113037;D134161;D134184	D019421;D125431	William Sinclair	high
+N0388	sinclair	w	A	F	D004494;D008988;D037390;D039726;D084070;D084092;D088812;D094098;D113037;D134161;D134184	D015679	William Sinclair	high
+N0388	sinclair	w	A	G	D004494;D008988;D037390;D039726;D084070;D084092;D088812;D094098;D113037;D134161;D134184	D017064	William Sinclair	high
+N0388	sinclair	w	A	H	D004494;D008988;D037390;D039726;D084070;D084092;D088812;D094098;D113037;D134161;D134184	D018300	William Sinclair	high
+N0388	sinclair	w	A	I	D004494;D008988;D037390;D039726;D084070;D084092;D088812;D094098;D113037;D134161;D134184	D026317;D100602	William Sinclair	high
+N0390	morris	w	G	A	D022194;D027588;D112690	D001279;col:kgp_col1867-p249b19;BB:morris:w	William Morris	high
+N0390	morris	w	G	B	D022194;D027588;D112690	D006862;D008369	William Morris	high
+N0390	morris	w	G	C	D022194;D027588;D112690	D006715;D020900;D078924	William Morris	high
+N0390	morris	w	G	D	D022194;D027588;D112690	D010535;D010566	William Morris	high
+N0390	morris	w	G	E	D022194;D027588;D112690	D006861	William Morris	high
+N0390	morris	w	G	F	D022194;D027588;D112690	D006976	William Morris	high
+N0390	morris	w	G	H	D022194;D027588;D112690	D008214	William Morris	high
+N0390	morris	w	G	I	D022194;D027588;D112690	D010544	William Morris	high
+N0390	morris	w	G	J	D022194;D027588;D112690	D013553	William Morris	high
+N0390	morris	w	J	A	D013553	D001279;col:kgp_col1867-p249b19;BB:morris:w	William Morris	high
+N0390	morris	w	J	B	D013553	D006862;D008369	William Morris	high
+N0390	morris	w	J	C	D013553	D006715;D020900;D078924	William Morris	high
+N0390	morris	w	J	D	D013553	D010535;D010566	William Morris	high
+N0390	morris	w	J	E	D013553	D006861	William Morris	high
+N0390	morris	w	J	F	D013553	D006976	William Morris	high
+N0390	morris	w	J	G	D013553	D022194;D027588;D112690	William Morris	high
+N0390	morris	w	J	H	D013553	D008214	William Morris	high
+N0390	morris	w	J	I	D013553	D010544	William Morris	high
+N0390	morris	w	A	B	D001279;col:kgp_col1867-p249b19;BB:morris:w	D006862;D008369	William Morris	high
+N0390	morris	w	A	C	D001279;col:kgp_col1867-p249b19;BB:morris:w	D006715;D020900;D078924	William Morris	high
+N0390	morris	w	A	D	D001279;col:kgp_col1867-p249b19;BB:morris:w	D010535;D010566	William Morris	high
+N0390	morris	w	A	E	D001279;col:kgp_col1867-p249b19;BB:morris:w	D006861	William Morris	high
+N0390	morris	w	A	F	D001279;col:kgp_col1867-p249b19;BB:morris:w	D006976	William Morris	high
+N0390	morris	w	A	G	D001279;col:kgp_col1867-p249b19;BB:morris:w	D022194;D027588;D112690	William Morris	high
+N0390	morris	w	A	H	D001279;col:kgp_col1867-p249b19;BB:morris:w	D008214	William Morris	high
+N0390	morris	w	A	I	D001279;col:kgp_col1867-p249b19;BB:morris:w	D010544	William Morris	high
+N0390	morris	w	A	J	D001279;col:kgp_col1867-p249b19;BB:morris:w	D013553	William Morris	high
+N0390	morris	w	I	A	D010544	D001279;col:kgp_col1867-p249b19;BB:morris:w	William Morris	high
+N0390	morris	w	I	B	D010544	D006862;D008369	William Morris	high
+N0390	morris	w	I	C	D010544	D006715;D020900;D078924	William Morris	high
+N0390	morris	w	I	D	D010544	D010535;D010566	William Morris	high
+N0390	morris	w	I	E	D010544	D006861	William Morris	high
+N0390	morris	w	I	F	D010544	D006976	William Morris	high
+N0390	morris	w	I	G	D010544	D022194;D027588;D112690	William Morris	high
+N0390	morris	w	I	H	D010544	D008214	William Morris	high
+N0390	morris	w	I	J	D010544	D013553	William Morris	high
+N0391	swan	j	J	A	col:kgp_col1867-p264b19	D000567;D079798	Joseph Swan	medium
+N0391	swan	j	J	E	col:kgp_col1867-p264b19	D006957	Joseph Swan	medium
+N0391	swan	j	J	H	col:kgp_col1867-p264b19	D013828	Joseph Swan	medium
+N0391	swan	j	A	E	D000567;D079798	D006957	Joseph Swan	medium
+N0391	swan	j	A	H	D000567;D079798	D013828	Joseph Swan	medium
+N0391	swan	j	A	J	D000567;D079798	col:kgp_col1867-p264b19	Joseph Swan	medium
+N0391	swan	j	F	C	D008235	D002181	James Swan	high
+N0391	swan	j	F	I	D008235	D021187;D074541	James Swan	high
+N0393	grenier	j	A	C	col:kgp_col1906-p678b4	BB:grenier:j	Joseph Grenier	high
+N0393	grenier	j	A	G	col:kgp_col1906-p678b4	D108118	Joseph Grenier	high
+N0397	wood	j	J	D	D049667	D030178	John Wood	medium
+N0397	wood	j	J	E	D049667	D030658	John Wood	medium
+N0402	ross	a	E	I	D044276	D082042	Alexander Ross	medium
+N0405	fraser	h	E	F	D045153	D045192	Hugh Fraser	high
+N0406	bois	s	A	B	D000068	D004534	Stanley Bois	high
+N0406	bois	s	A	C	D000068	D007945;D119848	Stanley Bois	high
+N0406	bois	s	A	D	D000068	D096447;D096853	Stanley Bois	high
+N0406	bois	s	A	E	D000068	D092467	Stanley Bois	high
+N0406	bois	s	A	F	D000068	D092469	Stanley Bois	high
+N0406	bois	s	A	G	D000068	D094777	Stanley Bois	high
+N0406	bois	s	A	H	D000068	D120348	Stanley Bois	high
+N0406	bois	s	A	I	D000068	D120455	Stanley Bois	high
+N0406	bois	s	A	J	D000068	D125614	Stanley Bois	high
+N0412	thomson	a	A	B	D009149	D011566	Alexander Thomson	medium
+N0412	thomson	a	A	C	D009149	D016153	Alexander Thomson	medium
+N0412	thomson	a	A	E	D009149	D025680	Alexander Thomson	medium
+N0416	davidson	r	A	C	D002747;D037453;D084307	D016295	Robert Davidson	high
+N0416	davidson	r	A	D	D002747;D037453;D084307	D016301	Robert Davidson	high
+N0416	davidson	r	A	E	D002747;D037453;D084307	D016304	Robert Davidson	high
+N0416	davidson	r	A	G	D002747;D037453;D084307	D016320	Robert Davidson	high
+N0416	davidson	r	A	H	D002747;D037453;D084307	D016321	Robert Davidson	high
+N0416	davidson	r	A	I	D002747;D037453;D084307	D016336	Robert Davidson	high
+N0417	vanrooyen	c	A	B	BB:vanrooyen:c	D014639	C. Van Rooyen	medium
+N0417	vanrooyen	c	A	D	BB:vanrooyen:c	D076655	C. Van Rooyen	medium
+N0417	vanrooyen	c	A	E	BB:vanrooyen:c	D078987	C. Van Rooyen	medium
+N0417	vanrooyen	c	A	F	BB:vanrooyen:c	D082270	C. Van Rooyen	medium
+N0417	vanrooyen	c	A	H	BB:vanrooyen:c	D111570	C. Van Rooyen	medium
+N0417	vanrooyen	c	E	A	D078987	BB:vanrooyen:c	C. Van Rooyen	medium
+N0417	vanrooyen	c	E	B	D078987	D014639	C. Van Rooyen	medium
+N0417	vanrooyen	c	E	D	D078987	D076655	C. Van Rooyen	medium
+N0417	vanrooyen	c	E	F	D078987	D082270	C. Van Rooyen	medium
+N0417	vanrooyen	c	E	H	D078987	D111570	C. Van Rooyen	medium
+N0418	walker	gf	A	B	D000083	D015098	Giles F. Walker	high
+N0418	walker	gf	A	C	D000083	D083732	Giles F. Walker	high
+N0418	walker	gf	B	A	D015098	D000083	Giles F. Walker	high
+N0418	walker	gf	B	C	D015098	D083732	Giles F. Walker	high
+N0421	tamby	s	B	C	D014449	D021046	S. Tamby	high
+N0428	thompson	w	G	B	D021066	D031523;D033002;D053782;D055000;D071398;D072832;D075493	William Thompson	medium
+N0428	thompson	w	G	C	D021066	D014023;D053814;D053928;D053931	William Thompson	medium
+N0428	thompson	w	G	H	D021066	D030012;D055035	William Thompson	medium
+N0433	barnes	e	A	B	D000357	D001295	Sir Edward Barnes	high
+N0433	barnes	e	A	D	D000357	D010100	Sir Edward Barnes	high
+N0433	barnes	e	A	E	D000357	D010988	Sir Edward Barnes	high
+N0433	barnes	e	A	F	D000357	D019233	Sir Edward Barnes	high
+N0433	barnes	e	A	H	D000357	D019840	Sir Edward Barnes	high
+N0441	skeen	w	A	B	D001129;BB:skeen:w	D020926;D079826	William Skeen	high
+N0441	skeen	w	A	D	D001129;BB:skeen:w	col:kgp_col1867-p262b3	William Skeen	high
+N0441	skeen	w	A	G	D001129;BB:skeen:w	D082387	William Skeen	high
+N0441	skeen	w	B	A	D020926;D079826	D001129;BB:skeen:w	William Skeen	high
+N0441	skeen	w	B	D	D020926;D079826	col:kgp_col1867-p262b3	William Skeen	high
+N0441	skeen	w	B	G	D020926;D079826	D082387	William Skeen	high
+N0441	skeen	w	G	A	D082387	D001129;BB:skeen:w	William Skeen	high
+N0441	skeen	w	G	B	D082387	D020926;D079826	William Skeen	high
+N0441	skeen	w	G	D	D082387	col:kgp_col1867-p262b3	William Skeen	high
+N0443	byrde	h	A	C	D000233	D015705	Henry Byrde	medium
+N0443	byrde	h	A	D	D000233	D017045	Henry Byrde	medium
+N0443	byrde	h	A	E	D000233	D019423	Henry Byrde	medium
+N0443	byrde	h	C	A	D015705	D000233	Henry Byrde	high
+N0443	byrde	h	C	D	D015705	D017045	Henry Byrde	high
+N0443	byrde	h	C	E	D015705	D019423	Henry Byrde	high
+N0443	byrde	h	D	A	D017045	D000233	Henry Byrde	high
+N0443	byrde	h	D	C	D017045	D015705	Henry Byrde	high
+N0443	byrde	h	D	E	D017045	D019423	Henry Byrde	high
+N0446	philip	a	A	H	D001683;D049120;D135309	D110198	Alexander Philip	high
+N0449	gordon	w	A	B	D031371;D033436;D033926;D064111;D065385;D065400	D057397;D074386	W. Gordon	high
+N0449	gordon	w	A	J	D031371;D033436;D033926;D064111;D065385;D065400	D065503	W. Gordon	high
+N0456	boyd	r	A	B	D003427;D028894;D051534;D077074;D077144;D078143	D022112	Robert Boyd	high
+N0456	boyd	r	A	D	D003427;D028894;D051534;D077074;D077144;D078143	D044664	Robert Boyd	high
+N0456	boyd	r	A	E	D003427;D028894;D051534;D077074;D077144;D078143	D077175	Robert Boyd	high
+N0458	robertson	a	E	F	D028451	D029594	A. Robertson	high
+N0458	robertson	a	E	I	D028451	D050309	A. Robertson	high
+N0460	hill	b	B	A	col:kgp_col1917-p777b11	BB:hill:b;D133579	Bertram Hill	high
+N0460	hill	b	B	C	col:kgp_col1917-p777b11	D009620	Bertram Hill	high
+N0460	hill	b	B	D	col:kgp_col1917-p777b11	D026038	Bertram Hill	high
+N0460	hill	b	B	E	col:kgp_col1917-p777b11	D049106	Bertram Hill	high
+N0460	hill	b	B	F	col:kgp_col1917-p777b11	D083615	Bertram Hill	high
+N0460	hill	b	B	G	col:kgp_col1917-p777b11	D083736	Bertram Hill	high
+N0460	hill	b	B	H	col:kgp_col1917-p777b11	D086945	Bertram Hill	high
+N0460	hill	b	B	I	col:kgp_col1917-p777b11	D130763	Bertram Hill	high
+N0460	hill	b	B	J	col:kgp_col1917-p777b11	D135440	Bertram Hill	high
+N0463	didi	i	A	B	D011539	D017734	Haji Ibrahim Didi Ibn Hadji Ali Didi	high
+N0463	didi	i	B	A	D017734	D011539	Haji Ibrahim Didi Ibn Hadji Ali Didi	high
+N0469	hamilton	c	A	B	D067360;D067855;D068541;D112689;D127279	D067844	Christopher Hamilton	medium
+N0469	hamilton	c	A	C	D067360;D067855;D068541;D112689;D127279	D112513	Christopher Hamilton	medium
+N0469	hamilton	c	C	A	D112513	D067360;D067855;D068541;D112689;D127279	Christopher Hamilton	high
+N0469	hamilton	c	C	B	D112513	D067844	Christopher Hamilton	high
+N0471	perera	am	C	B	D052107	D029663	A. M. Perera	medium
+N0471	perera	am	B	C	D029663	D052107	A. M. Perera	medium
+N0486	gregory	w	B	A	D028906	D013661	W. Gregory	high
+N0486	gregory	w	B	C	D028906	D034621	W. Gregory	high
+N0486	gregory	w	F	G	D082485	D082491	Sir William Gregory	high
+N0494	stewart	a	B	I	D029017;D029020;D050937	D028898;D050922	Arthur Stewart	high
+N0496	hamilton	w	D	E	D056026;D057756	D060442	W. Hamilton	high
+N0496	hamilton	w	D	G	D056026;D057756	D073249	W. Hamilton	high
+N0498	stuart	c	B	H	D002645	D078516	C. Urquhart Stuart	medium
+N0498	stuart	c	B	I	D002645	D102658	C. Urquhart Stuart	medium
+N0499	perera	jm	B	D	D031197	D054361	J. M. Perera	high
+N0504	dickman	c	A	D	BB:dickman:c	D011179	C. Dickman	high
+N0504	dickman	c	A	H	BB:dickman:c	D026690	C. Dickman	high
+N0504	dickman	c	C	G	D010378	D018328	C. C. Dickman	high
+N0504	dickman	c	C	J	D010378	col:kgp_col1886-p431b8	C. C. Dickman	high
+N0504	dickman	c	G	C	D018328	D010378	C. Dickman	high
+N0504	dickman	c	G	J	D018328	col:kgp_col1886-p431b8	C. Dickman	high
+N0504	dickman	c	H	A	D026690	BB:dickman:c	C. Dickman	high
+N0504	dickman	c	H	D	D026690	D011179	C. Dickman	high
+N0504	dickman	c	J	C	col:kgp_col1886-p431b8	D010378	C. Dickman	medium
+N0504	dickman	c	J	G	col:kgp_col1886-p431b8	D018328	C. Dickman	medium
+N0507	bruce	c	A	B	col:kgp_col1917-p712b24	BB:bruce:c	Sir Charles Bruce	high
+N0507	bruce	c	A	D	col:kgp_col1917-p712b24	D099705	Sir Charles Bruce	high
+N0509	alston	gh	A	F	D000021	D133747	George H. Alston	high
+N0510	gray	w	B	E	D017202;D085475;D127986;D127989;D130626	D096263;D100105;D101017	William Gray	high
+N0511	mitchell	w	B	G	BB:mitchell:w	D079271	W. Mitchell	high
+N0517	brodhurst	hw	B	A	col:kgp_col1913-p644b4;BB:brodhurst:hwfc	BB:brodhurst:hw;D002558;D106395	Henry William Frederick Cottingham Brodhurst	high
+N0517	brodhurst	hw	B	C	col:kgp_col1913-p644b4;BB:brodhurst:hwfc	D004147	Henry William Frederick Cottingham Brodhurst	high
+N0517	brodhurst	hw	B	D	col:kgp_col1913-p644b4;BB:brodhurst:hwfc	BB:brodhurst:hwfcl	Henry William Frederick Cottingham Brodhurst	high
+N0517	brodhurst	hw	B	E	col:kgp_col1913-p644b4;BB:brodhurst:hwfc	D083357	Henry William Frederick Cottingham Brodhurst	high
+N0524	perera	wa	G	D	D110149	D021452	W. A. Perera	high
+N0525	wright	wh	B	C	D006974	D034011	William Henry Wright	medium
+N0526	loos	j	C	B	col:kgp_col1877-p392b6	D008513;D021511	James Loos	high
+N0526	loos	j	C	D	col:kgp_col1877-p392b6	D020004	James Loos	high
+N0526	loos	j	C	E	col:kgp_col1877-p392b6	D021232	James Loos	high
+N0526	loos	j	C	F	col:kgp_col1877-p392b6	D022577	James Loos	high
+N0526	loos	j	C	G	col:kgp_col1877-p392b6	D030785	James Loos	high
+N0526	loos	j	C	H	col:kgp_col1877-p392b6	D031092	James Loos	high
+N0526	loos	j	C	I	col:kgp_col1877-p392b6	D031120	James Loos	high
+N0526	loos	j	C	J	col:kgp_col1877-p392b6	D035089	James Loos	high
+N0526	loos	j	D	B	D020004	D008513;D021511	James Loos	high
+N0526	loos	j	D	C	D020004	col:kgp_col1877-p392b6	James Loos	high
+N0526	loos	j	D	E	D020004	D021232	James Loos	high
+N0526	loos	j	D	F	D020004	D022577	James Loos	high
+N0526	loos	j	D	G	D020004	D030785	James Loos	high
+N0526	loos	j	D	H	D020004	D031092	James Loos	high
+N0526	loos	j	D	I	D020004	D031120	James Loos	high
+N0526	loos	j	D	J	D020004	D035089	James Loos	high
+N0526	loos	j	B	C	D008513;D021511	col:kgp_col1877-p392b6	James Loos	high
+N0526	loos	j	B	D	D008513;D021511	D020004	James Loos	high
+N0526	loos	j	B	E	D008513;D021511	D021232	James Loos	high
+N0526	loos	j	B	F	D008513;D021511	D022577	James Loos	high
+N0526	loos	j	B	G	D008513;D021511	D030785	James Loos	high
+N0526	loos	j	B	H	D008513;D021511	D031092	James Loos	high
+N0526	loos	j	B	I	D008513;D021511	D031120	James Loos	high
+N0526	loos	j	B	J	D008513;D021511	D035089	James Loos	high
+N0526	loos	j	F	B	D022577	D008513;D021511	James Loos	high
+N0526	loos	j	F	C	D022577	col:kgp_col1877-p392b6	James Loos	high
+N0526	loos	j	F	D	D022577	D020004	James Loos	high
+N0526	loos	j	F	E	D022577	D021232	James Loos	high
+N0526	loos	j	F	G	D022577	D030785	James Loos	high
+N0526	loos	j	F	H	D022577	D031092	James Loos	high
+N0526	loos	j	F	I	D022577	D031120	James Loos	high
+N0526	loos	j	F	J	D022577	D035089	James Loos	high
+N0529	sinclair	j	B	H	D020286	D053944	James Sinclair	medium
+N0529	sinclair	j	B	I	D020286	D053946	James Sinclair	medium
+N0529	sinclair	j	G	E	D073374;D073378	D032501	James Sinclair, M.D.	high
+N0529	sinclair	j	C	A	D025620	D016775	James Sinclair	medium
+N0529	sinclair	j	C	D	D025620	D028299	James Sinclair	medium
+N0533	storey	h	A	B	D001103;D001907;D002113;D004496;D011889;D011890;D017104;D019032;D038253;D040697;D042405	D026268;D038151	Harry Storey	high
+N0533	storey	h	A	C	D001103;D001907;D002113;D004496;D011889;D011890;D017104;D019032;D038253;D040697;D042405	D024422	Harry Storey	high
+N0533	storey	h	A	D	D001103;D001907;D002113;D004496;D011889;D011890;D017104;D019032;D038253;D040697;D042405	D038024	Harry Storey	high
+N0533	storey	h	A	E	D001103;D001907;D002113;D004496;D011889;D011890;D017104;D019032;D038253;D040697;D042405	D047327	Harry Storey	high
+N0533	storey	h	A	F	D001103;D001907;D002113;D004496;D011889;D011890;D017104;D019032;D038253;D040697;D042405	D048469	Harry Storey	high
+N0533	storey	h	A	H	D001103;D001907;D002113;D004496;D011889;D011890;D017104;D019032;D038253;D040697;D042405	D089840	Harry Storey	high
+N0533	storey	h	A	J	D001103;D001907;D002113;D004496;D011889;D011890;D017104;D019032;D038253;D040697;D042405	D096057	Harry Storey	high
+N0539	beven	e	G	B	D078857	D005005;D048070	Edwin Beven	high
+N0539	beven	e	G	D	D078857	D023333	Edwin Beven	high
+N0539	beven	e	G	E	D078857	D024268	Edwin Beven	high
+N0539	beven	e	G	H	D078857	D080977	Edwin Beven	high
+N0539	beven	e	B	D	D005005;D048070	D023333	Edwin Beven	high
+N0539	beven	e	B	E	D005005;D048070	D024268	Edwin Beven	high
+N0539	beven	e	B	G	D005005;D048070	D078857	Edwin Beven	high
+N0539	beven	e	B	H	D005005;D048070	D080977	Edwin Beven	high
+N0539	beven	e	D	B	D023333	D005005;D048070	Edwin Beven	high
+N0539	beven	e	D	E	D023333	D024268	Edwin Beven	high
+N0539	beven	e	D	G	D023333	D078857	Edwin Beven	high
+N0539	beven	e	D	H	D023333	D080977	Edwin Beven	high
+N0543	stewart	d	A	D	D104269;D104270;D104274;D104279;D104281;D104284;D104287;D104304;D104309;D104313;D104316;D104323;D104328;D104331;D104332;D104334;D104335;D104337;D104341;D104343;D104347;D104350;D104353;D104354;D104357;D104358;D104360;D104362;D104365	D104375;D104376;D104378;D104380;D104381	Donald Stewart	high
+N0543	stewart	d	A	F	D104269;D104270;D104274;D104279;D104281;D104284;D104287;D104304;D104309;D104313;D104316;D104323;D104328;D104331;D104332;D104334;D104335;D104337;D104341;D104343;D104347;D104350;D104353;D104354;D104357;D104358;D104360;D104362;D104365	D057199;D057200;D074243;D074244	Donald Stewart	high
+N0543	stewart	d	A	I	D104269;D104270;D104274;D104279;D104281;D104284;D104287;D104304;D104309;D104313;D104316;D104323;D104328;D104331;D104332;D104334;D104335;D104337;D104341;D104343;D104347;D104350;D104353;D104354;D104357;D104358;D104360;D104362;D104365	D104367;D104372	Donald Stewart	high
+N0543	stewart	d	A	J	D104269;D104270;D104274;D104279;D104281;D104284;D104287;D104304;D104309;D104313;D104316;D104323;D104328;D104331;D104332;D104334;D104335;D104337;D104341;D104343;D104347;D104350;D104353;D104354;D104357;D104358;D104360;D104362;D104365	D057018	Donald Stewart	high
+N0543	stewart	d	B	C	D020442;D053494;D056312;D057959;D060605;D062794;D064876;D070408;D073392;D074973	D010577;D020365;D030938	D. Stewart	high
+N0543	stewart	d	C	B	D010577;D020365;D030938	D020442;D053494;D056312;D057959;D060605;D062794;D064876;D070408;D073392;D074973	D. Stewart	high
+N0543	stewart	d	D	A	D104375;D104376;D104378;D104380;D104381	D104269;D104270;D104274;D104279;D104281;D104284;D104287;D104304;D104309;D104313;D104316;D104323;D104328;D104331;D104332;D104334;D104335;D104337;D104341;D104343;D104347;D104350;D104353;D104354;D104357;D104358;D104360;D104362;D104365	Donald Stewart	high
+N0543	stewart	d	D	F	D104375;D104376;D104378;D104380;D104381	D057199;D057200;D074243;D074244	Donald Stewart	high
+N0543	stewart	d	D	I	D104375;D104376;D104378;D104380;D104381	D104367;D104372	Donald Stewart	high
+N0543	stewart	d	D	J	D104375;D104376;D104378;D104380;D104381	D057018	Donald Stewart	high
+N0543	stewart	d	F	A	D057199;D057200;D074243;D074244	D104269;D104270;D104274;D104279;D104281;D104284;D104287;D104304;D104309;D104313;D104316;D104323;D104328;D104331;D104332;D104334;D104335;D104337;D104341;D104343;D104347;D104350;D104353;D104354;D104357;D104358;D104360;D104362;D104365	Donald Stewart	high
+N0543	stewart	d	F	D	D057199;D057200;D074243;D074244	D104375;D104376;D104378;D104380;D104381	Donald Stewart	high
+N0543	stewart	d	F	I	D057199;D057200;D074243;D074244	D104367;D104372	Donald Stewart	high
+N0543	stewart	d	F	J	D057199;D057200;D074243;D074244	D057018	Donald Stewart	high
+N0544	jackson	a	A	D	BB:jackson:a	D114117	Arthur Jackson	high
+N0544	jackson	a	A	E	BB:jackson:a	D122656	Arthur Jackson	high
+N0545	anstruther	p	A	D	D000399	D005831	Philip Anstruther	high
+N0545	anstruther	p	A	E	D000399	D007962	Philip Anstruther	high
+N0545	anstruther	p	A	F	D000399	D010018;D068507	Philip Anstruther	high
+N0545	anstruther	p	A	G	D000399	D019263;D044617	Philip Anstruther	high
+N0545	anstruther	p	A	H	D000399	D013792	Philip Anstruther	high
+N0545	anstruther	p	A	I	D000399	D015412	Philip Anstruther	high
+N0548	elliot	h	C	A	D001139	D089311	R. H. Huyshe Elliot	high
+N0548	elliot	h	C	B	D001139	D093941	R. H. Huyshe Elliot	high
+N0549	mann	h	B	C	D099841	D099843	Harold H. Mann	high
+N0549	mann	h	B	D	D099841	D099844	Harold H. Mann	high
+N0549	mann	h	B	E	D099841	D099846	Harold H. Mann	high
+N0553	roberts	c	B	F	D001028	D126011	J. Coryton Roberts	high
+N0554	clark	a	A	C	BB:clark:a;D092698;D092722;D099712;D127720	D013035	Alfred Clark	medium
+N0554	clark	a	A	D	BB:clark:a;D092698;D092722;D099712;D127720	D016907	Alfred Clark	medium
+N0554	clark	a	A	F	BB:clark:a;D092698;D092722;D099712;D127720	D082605	Alfred Clark	medium
+N0554	clark	a	A	I	BB:clark:a;D092698;D092722;D099712;D127720	D087743	Alfred Clark	medium
+N0557	westland	j	A	B	D000258;D101265	D005486	James Westland	medium
+N0557	westland	j	A	C	D000258;D101265	D016956;D135315	James Westland	medium
+N0557	westland	j	A	F	D000258;D101265	D040692;D042973	James Westland	medium
+N0557	westland	j	A	G	D000258;D101265	D082569	James Westland	medium
+N0557	westland	j	A	H	D000258;D101265	D092448	James Westland	medium
+N0557	westland	j	A	I	D000258;D101265	D111771	James Westland	medium
+N0557	westland	j	A	J	D000258;D101265	D125529	James Westland	medium
+N0558	stewart	r	F	B	D120791;D126794;D127839	D017221;D024592;D096953	Robert Stewart	medium
+N0558	stewart	r	F	E	D120791;D126794;D127839	D096159;D135568;D135572	Robert Stewart	medium
+N0558	stewart	r	F	G	D120791;D126794;D127839	D038173	Robert Stewart	medium
+N0563	dickson	f	I	J	D077545	D078189	Francis Dickson	medium
+N0565	chelliah	s	B	G	D027697;D113057	D117920	Sinnatamby Chelliah	high
+N0567	francis	r	A	B	D013835;D014042;D020546;D073328	D029984;D031466;D071272	R. Francis	high
+N0567	francis	r	A	C	D013835;D014042;D020546;D073328	D020585	R. Francis	high
+N0567	francis	r	A	J	D013835;D014042;D020546;D073328	D072607	R. Francis	high
+N0568	turner	g	B	C	D064115	D064442	G. Turner	high
+N0572	perera	je	C	I	D004483	D042756	James E. Perera	medium
+N0576	duncan	whg	A	B	D107472	D125731	W. H. G. Duncan	high
+N0577	warren	j	A	D	D007949;D041832	D120333	James Warren	medium
+N0580	bird	g	A	C	D014279;D074327	D027297;D072967	George Bird	high
+N0580	bird	g	A	D	D014279;D074327	D019936	George Bird	high
+N0580	bird	g	A	H	D014279;D074327	D052224	George Bird	high
+N0580	bird	g	A	J	D014279;D074327	D054798	George Bird	high
+N0580	bird	g	C	A	D027297;D072967	D014279;D074327	George Bird	high
+N0580	bird	g	C	D	D027297;D072967	D019936	George Bird	high
+N0580	bird	g	C	H	D027297;D072967	D052224	George Bird	high
+N0580	bird	g	C	J	D027297;D072967	D054798	George Bird	high
+N0580	bird	g	H	A	D052224	D014279;D074327	George Bird	medium
+N0580	bird	g	H	C	D052224	D027297;D072967	George Bird	medium
+N0580	bird	g	H	D	D052224	D019936	George Bird	medium
+N0580	bird	g	H	J	D052224	D054798	George Bird	medium
+N0580	bird	g	J	A	D054798	D014279;D074327	George Bird	medium
+N0580	bird	g	J	C	D054798	D027297;D072967	George Bird	medium
+N0580	bird	g	J	D	D054798	D019936	George Bird	medium
+N0580	bird	g	J	H	D054798	D052224	George Bird	medium
+N0587	perera	dh	F	A	D018014	BB:perera:dh	D. H. Perera	medium
+N0592	reid	t	A	B	col:kgp_col1932-p1022b20;BB:reid:t;D039424	D039434	Thomas Reid	high
+N0592	reid	t	A	C	col:kgp_col1932-p1022b20;BB:reid:t;D039424	D040314	Thomas Reid	high
+N0592	reid	t	A	D	col:kgp_col1932-p1022b20;BB:reid:t;D039424	D045561	Thomas Reid	high
+N0592	reid	t	A	E	col:kgp_col1932-p1022b20;BB:reid:t;D039424	D113673;D123814	Thomas Reid	high
+N0592	reid	t	A	F	col:kgp_col1932-p1022b20;BB:reid:t;D039424	D088173	Thomas Reid	high
+N0592	reid	t	A	G	col:kgp_col1932-p1022b20;BB:reid:t;D039424	D091906	Thomas Reid	high
+N0592	reid	t	A	H	col:kgp_col1932-p1022b20;BB:reid:t;D039424	D093538	Thomas Reid	high
+N0592	reid	t	A	I	col:kgp_col1932-p1022b20;BB:reid:t;D039424	D095795	Thomas Reid	high
+N0592	reid	t	A	J	col:kgp_col1932-p1022b20;BB:reid:t;D039424	D112900	Thomas Reid	high
+N0596	rose	w	F	E	D032378;D057211	D021639	W. Rose	high
+N0598	swamy	c	D	B	D035520	D003601	Sir Mutu Coomara Swamy	high
+N0598	swamy	c	C	A	col:kgp_col1907-p728b3	D007087	Ponnambalam Coomára Swamy	high

@@ -1,0 +1,18 @@
+{
+ "nodes_defined": 4751,
+ "nodes_found": 4740,
+ "by_kind": {
+  "place": 1571,
+  "body": 3169
+ },
+ "pages_with_entity": 309852,
+ "mentions": 1175917,
+ "edges": {
+  "place-place": 136524,
+  "place-commodity": 60813,
+  "body-body": 70836,
+  "body-commodity": 78416,
+  "body-place": 72618
+ },
+ "places_with_wikidata": 343
+}

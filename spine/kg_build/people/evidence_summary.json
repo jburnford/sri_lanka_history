@@ -1,0 +1,33 @@
+{
+ "fragments_joined": 10099,
+ "name_forms": 7490,
+ "passages": 1760579,
+ "verdicts": {
+  "not a person (address or direction)": 545,
+  "outside Ceylon (Indian directories)": 257,
+  "several known people, context does not separate": 2343,
+  "one known person, corpus agrees": 998,
+  "prominent, lists do not account for it": 1653,
+  "mostly a firm name": 94,
+  "not initials (office after surname, as in C.J.)": 22,
+  "prominent, not in the lists": 1166,
+  "not a person (abbreviation)": 25,
+  "mixed": 324,
+  "not a person (title and forename)": 58,
+  "several known people, context separates them": 5
+ },
+ "mentions_by_verdict": {
+  "not a person (address or direction)": 112703,
+  "outside Ceylon (Indian directories)": 80496,
+  "several known people, context does not separate": 768908,
+  "one known person, corpus agrees": 319061,
+  "prominent, lists do not account for it": 260592,
+  "mostly a firm name": 23424,
+  "not initials (office after surname, as in C.J.)": 6180,
+  "prominent, not in the lists": 150489,
+  "not a person (abbreviation)": 7408,
+  "mixed": 43386,
+  "not a person (title and forename)": 9244,
+  "several known people, context separates them": 615
+ }
+}

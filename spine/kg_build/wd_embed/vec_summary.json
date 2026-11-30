@@ -1,0 +1,15 @@
+{
+ "places": {
+  "queries": 1230,
+  "name fits, province differs": 164,
+  "nothing close": 935,
+  "check first": 55,
+  "worth a look": 76
+ },
+ "commodities": {
+  "queries": 283,
+  "check first": 79,
+  "nothing close": 168,
+  "worth a look": 36
+ }
+}

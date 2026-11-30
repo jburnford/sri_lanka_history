@@ -1,0 +1,571 @@
+arrack	new_concept		Arrack	htc:0077	Spirit distilled from palm toddy in Ceylon and sold under excise rents.	high
+kurakkan	new_concept		Kurakkan (Finger Millet)	htc:1068	Grain of Eleusine coracana, sown on chena land and eaten as a staple when rice was scarce.	high
+palmyra	new_concept		Palmyra Fibre	htc:0869	Brush fibre from the palmyra palm, separately recorded in Ceylon’s import and export returns. [Tropical Agriculturist, 1896](https://bangi.pulasan.my/_media/lampiran/tva_prl_0034565_tva_prl_0034565_the_tropical_agriculturist_vol_15_no_10_1896.pdf)	high
+sarong	new_concept		Sarongs	htc:0177	Cloth worn wrapped around the lower body. Ceylon records identify silk examples and imports of brightly dyed sarongs.	high
+buffaloes	new_concept		Water Buffaloes	htc:0027	Domestic buffaloes kept as draught livestock and driven over wet paddy fields to work the soil.	high
+banian	new_concept		Cotton Banians	htc:0177	Knitted cotton undershirts manufactured in southern India and separately indexed among Ceylon’s clothing imports.	high
+fodder	variant_of_existing	htc:1168			The packaged feed and purchased bullock feed fit the general animal-food heading. Hay, straw and oilcake have more specific entries when named.	medium
+nests	new_concept		Edible Birds’ Nests	htc:0236	Swiftlet nests collected as food and entered by the package in trade with British India.	high
+jaggery	new_concept		Jaggery	htc:0284	Coarse solid sugar made from palm sap or cane juice. The Northern Province return specifically records manufacture from palmyra sap.	high
+satinwood	new_concept		Ceylon Satinwood	htc:0169	Timber of Chloroxylon swietenia, called buruta in Ceylon, exported as satinwood and prized for figured veneer.	high
+mangrove	new_concept		Mangrove Bark	htc:0640	Rhizophora bark used to tan hides, listed as kadol or kandalpattai in Ceylon forest rates per hundredweight.	high
+milla	new_concept		Milla Wood	htc:0216	Timber of Vitex altissima, priced in Ceylon forest schedules and used locally for fence posts.	high
+jakwood	new_concept		Jak Wood	htc:0169	Timber of the jak tree, bought as planks and scantling and used in Ceylon for tables, cupboards and display cases.	high
+palu	new_concept		Palu Wood	htc:0216	Timber of Manilkara hexandra, also called palai, felled for public works and listed among Ceylon’s exports.	high
+bangles	new_concept		Bangles	htc:0953	Rigid bracelets sold as personal ornaments. Ceylon returns record glass bangles by weight alongside glass beads.	high
+cabbage	new_concept		Cabbages	htc:0085	Leaf vegetable raised from seed in kitchen gardens, including successful plantings at Tangalla and Hambantota.	high
+crotalaria	merge_with	sunn			The fibre passage identifies Crotalaria juncea as sunn hemp. Other Crotalaria species appear as green manures and disease hosts.	high
+derris	new_concept		Derris Root	htc:0122	Dried root harvested for insecticides and sold at prices determined by rotenone content or the yield of ether extract.	high
+alumina	new_concept		Alumina	htc:0506	Aluminium oxide separately enumerated in a trade return. The advertisement for aluminium sulphate concerns a different chemical.	high
+cabook	new_concept		Cabook (Laterite Building Stone)	htc:0857	Laterite quarried in Ceylon under Crown royalties and sold locally in cut building blocks by the thousand.	high
+bhang	new_concept		Bhang	htc:0122	Hemp-leaf drug licensed for retail sale at Trincomalee and distinguished from ganja in Ceylon’s controls. [Indian Hemp Drugs Commission, 1893–94](https://deriv.nls.uk/dcn9/7443/74434756.9.htm)	high
+talipot	new_concept		Talipot Leaves	htc:0194	Leaves of Corypha umbraculifera rated as forest produce and purchased by the hundred for local building work.	high
+pineapples	merge_with	pineapple			Plural fruit name in crop and export returns. The experiment with leaf fibre concerns a separate material.	high
+laterite	merge_with	cabook			The quarried building material is the stone called cabook in Ceylon. Geological occurrences alone do not attest production.	high
+varaku	new_concept		Varaku Millet	htc:1068	Dry grain cultivated in northern Ceylon and priced by the bushel. Period accounts differ over its botanical identification.	high
+sugarcane	new_concept		Sugar Cane	htc:0194	Cultivated cane whose sweet stalks were sold in cut lengths for chewing. The existing juice heading covers the expressed liquid.	high
+corundum	new_concept		Corundum	htc:1905	Crystalline alumina occurring at Badulla and traded by the ton as an abrasive. [Simmonds, 1892, scan p. 120](https://archive.org/details/b21780535/page/n120)	high
+drapery	variant_of_existing	htc:1885			The import and retail uses denote an assortment of manufactured textile dry goods.	medium
+superphosphate	variant_of_existing	htc:0854			The gazetteer already lists “superphosphates” under Fertilizers. The Blue Book uses the singular for the same manure.	high
+slag	new_concept		Basic Slag	htc:0854	Phosphatic steelmaking residue imported by the hundredweight and applied as manure. The import heading specifies basic slag.	high
+balata	new_concept		Balata	htc:0696	Gutta-like latex sold in sheets and blocks and used for industrial belting. The quoted raw supplies came from the Americas.	high
+sunn	new_concept		Sunn Hemp	htc:0414	Bast fibre of Crotalaria juncea, also called san or Bombay hemp, sold by weight for cordage and sacking.	high
+nicotine	new_concept		Nicotine	htc:0506	Alkaloid obtained commercially from tobacco and used in insecticidal preparations.	high
+shale	new_concept		Oil Shale	htc:0230	Bituminous shale worked for mineral oil. The mining lease cited is Scottish, while the Ceylon Blue Book identifies shale as an oil source.	medium
+cadjan	new_concept		Cadjans	htc:1368	Plaited palm-leaf panels used for roofs, walls and cart covers, entered by number in Ceylon’s trade returns.	high
+haberdashery	variant_of_existing	htc:1885			Imported sewing and dress accessories grouped as manufactured dry goods. The Blue Book combines them with millinery.	medium
+cadjans	merge_with	cadjan			Counted imports from British India and the panels used for thatching are the plural of cadjan.	high
+insecticide	new_concept		Insecticides	htc:0506	Preparations manufactured or mixed to control insect pests, including a soap, rosin and fish-oil dressing supplied for agricultural use.	high
+sarongs	merge_with	sarong			The dyed piece-goods return identifies imports of the same wrap garment.	high
+dolichos	not_a_commodity				The genus covers several different pulses here. Dolichos lablab identifies lablab beans, while other combinations identify horse gram or yam bean.	high
+halmilla	new_concept		Halmilla (Trincomalee Wood)	htc:0216	Timber of Berrya cordifolia, felled in quantity and used for structural beams. Ceylon forest schedules also call it Trincomalee wood.	high
+garlic	new_concept		Garlic	htc:0085	Bulbs of Allium sativum sold by the pound and used to flavour curries.	high
+incense	new_concept		Incense	htc:0823	Aromatic material burned in worship and priced by the pound in Ceylon. Incense could contain spices as well as fragrant resins.	medium
+ganja	new_concept		Ganja	htc:0122	Hemp drug consisting of flowering tops, sold in Colombo and separately named alongside bhang in import controls. [Indian Hemp Drugs Commission, 1893–94](https://deriv.nls.uk/dcn9/7443/74435571.9.htm)	high
+doon	new_concept		Doon Wood	htc:0216	Ceylon timber listed as doon at forest rates distinct from hilldoon. The schedules identify dun as shingle-tree wood.	high
+gourd	new_concept		Vegetable Gourds	htc:0085	Edible gourds, including bottle and snake gourds, grown in village gardens and sold in Colombo bazaars.	high
+pineapple	new_concept		Pineapples	htc:0402	Tropical fruit cultivated as a crop in Ceylon and elsewhere. The export valuation quoted for the plural is Bahamian.	high
+grevillea	new_concept		Silky Oak Wood	htc:0216	Timber of Grevillea robusta, the introduced silky oak identified by name in Ceylon’s forest schedule.	high
+sharks	new_concept		Sharks’ Fins	htc:0351	Fins taken from sharks and exported from Ceylon to Hong Kong by the hundredweight.	high
+banians	merge_with	banian			The Blue Book indexes cotton banians as imports. The roadside planting passage uses the tree sense.	high
+borassus	merge_with	palmirah			The full botanical name in the jaggery return identifies the cultivated palmyra palm. Other occurrences describe standing vegetation.	high
+rotenone	unsure				The price is for dried derris root graded by rotenone content. A period Ceylon invoice or formulation naming rotenone as the supplied article would settle it.	medium
+chlorine	new_concept		Chlorine	htc:0506	Chemical gas valued by the pound in the tariff. Water analyses reporting chlorine content are a separate usage.	high
+tephrosia	new_concept		Tephrosia Seed	htc:0012	Planting material for leguminous green-manure crops, including Tephrosia candida supplied from Peradeniya. [USDA plant inventory, 1915, p. 97](https://www.ars-grin.gov/npgs/pi_books/scans/43/pi043_104.pdf)	medium
+palmirah	new_concept		Palmyra Palms	htc:0574	Cultivated palms valued individually by sex and age, yielding nuts, sap, fibre and timber. The prices here concern standing trees.	high
+monazite	new_concept		Monazite Sand	htc:0382	Mineral sand containing rare earths and thorium, explicitly indexed among Ceylon’s exports.	high
+lacquer	variant_of_existing	htc:1902			The coating sense falls under Varnish. Ure describes shellac lacquer under that headword. Lacquer works are establishments.	medium
+dolomite	new_concept		Dolomite	htc:1905	Magnesian limestone mined commercially and applied to tea soils. The mine advertisement is Indian, while Ceylon sources also record local deposits.	high
+dadap	new_concept		Dadap Cuttings	htc:0574	Erythrina planting stock used for shade on tea and cacao estates. Ceylon’s 1907 railway schedule lists dadap cuttings as freight.	high
+kollu	new_concept		Kollu (Horse Gram)	htc:0925	Pulse identified as Dolichos biflorus, grown on dry land and priced by the bushel in Ceylon. [Ceylon Court catalogue, p. 32](https://noolaham.net/project/974/97376/97376.pdf)	high
+crucibles	new_concept		Crucibles	htc:0678	Refractory melting pots made of clay or graphite mixtures. Ceylon plumbago supplied the crucible industry.	high
+jelutong	new_concept		Jelutong	htc:0565	Latex tapped from Dyera costulata in the Malay Peninsula, shipped commercially and named in Ceylon’s 1915 rubber regulations.	high
+breadfruit	new_concept		Breadfruit	htc:0402	Starchy tree fruit cooked as a local staple in Ceylon alongside jak. Forest schedules separately identify wild breadfruit timber.	high
+dipterocarpus	variant_of_existing	htc:doc_gurjun			The oleoresin tapped from hora belongs to the existing Wood Oil concept. Timber schedules and other Dipterocarpus species require separate readings.	medium
+pandanus	new_concept		Screw-Pine Leaves	htc:0194	Plaiting leaves used locally for mats. Kew records Ceylon chair mats made from Pandanus humilis. [Kew museum guide](https://upload.wikimedia.org/wikipedia/commons/e/e9/Official_guide_to_the_museums_of_economic_botany_%28IA_no2officialmuseum00londuoft%29.pdf)	high
+donkeys	new_concept		Donkeys	htc:0277	Domestic asses counted separately from mules in livestock returns and named in Ceylon’s railway livestock regulations.	high
+papaw	new_concept		Papaws	htc:0402	Fruit of Carica papaya, reckoned individually in Ceylon market returns. Its milky juice also supplied the separate product papain.	high
+palmyrah	merge_with	palmyra			The export passage names palmyrah fibre alongside coir and kitul fibre. The nut return concerns another product of the palm.	high
+kumbuk	new_concept		Kumbuk Wood	htc:0216	Timber of Terminalia arjuna, called marutu in Tamil, felled for public works and assessed for bridge construction.	high
+oilmanstores	not_a_commodity				“Oilman’s stores” is a genuine freight and revenue category for assorted shop goods. The cases and charges do not identify their contents.	high
+varagu	merge_with	varaku			The same northern land measure and dry-grain crop appear as “varagu culture” and “varaku culture” in parallel returns.	high
+almirah	new_concept		Almirahs	htc:0155	Freestanding cupboards or wardrobes, including jakwood cabinets listed individually in Ceylon inventories.	high
+hakuru	merge_with	jaggery			The store account explicitly translates sudu hakuru as white jaggery and records delivery in pieces. Caste names are separate uses.	high
+titanium	new_concept		Titanium Oxide Pigment	htc:0475	Manufactured titanium oxide sold for paints, lacquers and printing inks. The advertisement identifies British manufacture.	high
+palmyras	merge_with	palmirah			Plural of the cultivated palm. The crop reports describe its fruiting season and condition of its tender nuts.	high
+datura	new_concept		Datura Drug	htc:0122	Datura plant material used in medicinal smoking preparations. The 1901 Ceylon Gazette also lists datura and its preparations among regulated substances.	high
+ranai	new_concept		Ranai Wood	htc:0216	Timber of Alseodaphne semecarpifolia, felled as logs in Batticaloa and Trincomalee and offered for sale by volume.	high
+grapefruit	new_concept		Grapefruit	htc:0402	Citrus fruit grown on Ceylon estates and traded fresh or canned. The cited overseas return distinguishes it from oranges.	high
+sunflower	new_concept		Sunflower Oil	htc:1095	Seed oil traded for food and paint manufacture in the United States. The cotton trial uses Sunflower as a variety name.	medium
+sapu	new_concept		Sapu Wood	htc:0216	Champak timber priced in Ceylon forest schedules and advertised as seasoned wood. Michelia champaca is explicitly identified as sapu.	high
+dura	unsure				The grain is Sudanese durra sorghum. A period identification of the exported variety would establish whether it matches Sorghum cernuum under Texas Millet.	medium
+pumpkins	merge_with	pumpkin			Yellow pumpkins are priced individually and recorded as a chena vegetable.	high
+turtles	variant_of_existing	htc:0752			The gazetteer explicitly includes “turtle” under Fish. The freight tariff here concerns live animals, while separate headings cover shell.	high
+durian	new_concept		Durians	htc:0402	Fruit grown in Ceylon gardens, with harvests reported alongside mangoes and selected seed retained for propagation.	high
+garnets	variant_of_existing	htc:1034			The gazetteer already records singular “garnet” under Precious Stones Unset not Diamonds.	high
+grewia	not_a_commodity				The genus spans several named woods and a prospective fibre called caleya. The bare name does not identify a single harvested material.	high
+almirahs	merge_with	almirah			Plural of the cupboard name. The advertisements include steel examples as well as the wooden cabinets found in Ceylon inventories.	high
+carrots	new_concept		Carrots	htc:0085	Edible roots grown as vegetables and listed by the dozen in Ceylon market returns. Carrot Seed is a separate existing concept.	high
+asparagus	new_concept		Asparagus	htc:0085	Vegetable cultivated for its young shoots, also traded canned or bottled. [Simmonds, 1892, scan p. 28](https://archive.org/details/b21780535/page/n28)	high
+saccharine	new_concept		Saccharin	htc:0506	Artificial sweetener assessed by weight, including tablets taxed according to their saccharin content.	high
+zizyphus	new_concept		Indian Jujubes	htc:0402	Fruit of Zizyphus jujuba, called ber in the horticultural account and masan in the Ceylon schedule. Local export is unconfirmed.	medium
+tourmaline	new_concept		Tourmaline	htc:1034	Gemstone recorded among Ceylon stones and identified in a gold ring in the Ceylon Gazette.	high
+paspalum	not_a_commodity				Paspalum millet is a chena grain, while P. conjugatum and P. dilatatum appear as fodder grasses. The genus alone cannot distinguish them.	high
+custard	new_concept		Custard Apples	htc:0402	Locally grown fruit listed separately from soursops and wood apples. The commodity name in these passages is the complete compound “custard apple.”	high
+gramophones	new_concept		Gramophones	htc:0366	Record-playing machines enumerated by number among Ceylon’s musical-instrument imports.	high
+vigna	not_a_commodity				The genus denotes several crops and host plants. Nigerian Yawa fibre comes specifically from the flowering stalks of Vigna sinensis var. textilis.	high
+mimusops	new_concept		Munamal Wood	htc:0216	Timber of Mimusops elengi, priced under munamal in the forest schedule. The American species yielding balata represents a separate product.	high
+vateria	variant_of_existing	htc:doc_dammer			The passage explicitly identifies the resin collected from Vateria acuminata as white dammar. The genus also occurs in timber and seed contexts.	high
+ilmenite	new_concept		Ilmenite	htc:0382	Iron-titanium mineral concentrated in Ceylon beach sands and separately enumerated among base-metal ores and concentrates.	high
+fungicides	merge_with	fungicide			Plural of the crop-protection preparation supplied to farmers and sold through distributors.	high
+albizzia	new_concept		Mara Wood	htc:0216	Timber of Albizzia lebbek entered as mara in Ceylon’s priced forest schedule. The Peradeniya seed distribution concerns another species.	high
+mungo	unsure				Two examples are names. The rate table lacks headings, and historical Phaseolus mungo usage needs a vernacular crop name to distinguish black from green gram.	low
+bisulphite	new_concept		Sodium Bisulphite	htc:0506	Chemical imported as soda bisulphite and used in crystalline form as a reagent.	high
+nipa	new_concept		Nipa Thatch	htc:0194	Nipa palm leaves used as a building material in Southeast Asian houses. The Ceylon occurrences also describe living coastal vegetation.	medium
+vitex	merge_with	milla			The priced row explicitly pairs Vitex altissima with milla. Vitex negundo and the other species listed cannot be assigned to this timber.	high
+corypha	merge_with	talipot			The forest-produce schedule identifies the rated talipot as Corypha umbraculifera. Flowering palms in the avenue are botanical occurrences.	high
+papaya	merge_with	papaw			The botanical list explicitly equates Carica papaya with papaw. Papain is the extract obtained from the fruit.	high
+eleusine	merge_with	kurakkan			The Ceylon chena account identifies kurakkan by the full name Eleusine coracana, transcribed “corocana.”	high
+cannabinus	new_concept		Deccan Hemp	htc:0414	Bast fibre of Hibiscus cannabinus, called ambalpala in the Ceylon Gazette and used for cordage and sacking.	high
+pumpkin	new_concept		Pumpkins	htc:0085	Edible gourds grown in Ceylon chenas, priced individually in markets and issued by weight in rations.	high
+mendora	new_concept		Mendora Wood	htc:0216	Valued Ceylon timber entered under mendora in forest rate tables. Period schedules use both Vatica roxburghiana and Hopea cordifolia.	high
+civet	new_concept		Civet	htc:0823	Aromatic glandular secretion of civet cats used in perfumery and named among duty-free exports. [Simmonds, 1892, scan p. 103](https://archive.org/details/b21780535/page/n103)	high
+lunumidella	new_concept		Lunumidella Wood	htc:0216	Timber of Melia dubia, rated by the cubic foot and advertised locally as sawn ceiling boards.	high
+michelia	merge_with	sapu			The timber return groups M. champaca and M. nilagirica under sapu. Other schedules distinguish the latter as walsapu.	high
+reepers	variant_of_existing	htc:0333			Local building laths cut from palm or jak, priced by lineal length. [Simmonds, 1892, scan p. 328](https://archive.org/details/b21780535/page/n328)	high
+nedun	new_concept		Nedun Wood	htc:0169	Ceylon cabinet wood listed in forest rate tables. The vernacular trade name is consistent despite differing botanical identifications.	high
+beli	new_concept		Bael Fruit	htc:0402	Fruit of Aegle marmelos, called beli in Ceylon and also traded preserved for medicinal use. [Simmonds, 1892, scan p. 32](https://archive.org/details/b21780535/page/n32)	high
+padlocks	new_concept		Padlocks	htc:0390	Portable locks manufactured as hardware and purchased for Ceylon’s customs transhipment warehouse.	high
+jambu	new_concept		Jambu (Rose Apple)	htc:0402	Local name for rose-apple fruit. The priced compound wal jambu occurs in a timber schedule. [Trimen, Flora of Ceylon, II](https://floraofsrilanka.com/uploads/library/library_resource_1658371165_Part%20II.pdf)	medium
+lagerstroemia	new_concept		Muruta Wood	htc:0216	Timber of Lagerstroemia speciosa, called muruta and rated by the cubic foot in Ceylon. The Indian timber citation names another species.	high
+solder	new_concept		Solder	htc:0539	Fusible metal alloy sold for joining metals and listed separately from soldering fluid in Ceylon’s tariff.	high
+vanadium	new_concept		Vanadium Ore Concentrates	htc:0382	Vanadium-bearing ore concentrated for export. The quantified return concerns southern Africa and establishes no Ceylon production.	high
+pulleys	variant_of_existing	htc:1055			The Blue Book expressly includes machine pulleys with shafting, belting and gearing under millwork. This mapping concerns power-transmission pulleys.	high
+formalin	new_concept		Formalin	htc:0506	Aqueous formaldehyde solution used in latex experiments, specimen preservation and treatment of diseased planting material.	high
+hoppers	new_concept		Hoppers (Rice Cakes)	htc:0334	Ceylon rice cakes sold individually for breakfast and issued in prison diets as a substitute for bread. Local preparation and consumption are documented.	high
+auriculata	new_concept		Ranawara Bark	htc:0640	Tanning bark of Cassia auriculata, called avarai in Tamil, collected under forest rights and rated by the hundredweight.	high
+coix	new_concept		Adlay	htc:0421	Grain of Coix lachryma-jobi, promoted as a food crop through distribution of seed. The crop passage gives no export figures.	high
+opal	new_concept		Opal	htc:1034	Gemstone sold by dealers in Ceylon, including stones brought from elsewhere. Local sale is attested independently of local mining.	high
+congee	new_concept		Rice Congee	htc:0334	Watery rice gruel prepared locally for prison and sick diets. The ration schedule measures the rice used per serving.	high
+marmelos	merge_with	beli			Aegle marmelos is explicitly glossed as bael and Sinhala beli. The epithet identifies the fruit only in that botanical combination.	high
+vatica	merge_with	mendora			The Ceylon schedule explicitly identifies Vatica roxburghiana as mendora. The Southeast Asian resak passage concerns a broader timber group.	high
+kainit	new_concept		Kainit	htc:0854	Crude potash salt mined, crushed and imported into Ceylon as manure under its own trade name.	high
+lithosperma	merge_with	dadap			The full name Erythrina lithosperma identifies the dadap used for estate planting stock. The epithet alone is insufficient.	high
+bulu	new_concept		Bulu Wood	htc:0216	Timber of Terminalia belerica, entered by the cubic foot in Ceylon forest schedules. Myrobalans covers the dried fruit.	high
+benzene	new_concept		Benzene	htc:0506	Aromatic hydrocarbon used as a solvent and included in a motor-spirit tariff. Petroleum benzine is a different trade material.	high
+cinematograph	new_concept		Cinematograph Films	htc:1854	Motion-picture film imported under a separate ad valorem duty. The taxable article in the Blue Book is the film.	high
+anona	merge_with	custard			The passage expressly identifies fruit of Anona squamosa as custard apple. Anona muricata denotes soursop, so the genus needs qualification.	high
+lettuce	new_concept		Lettuce	htc:0085	Leaf vegetable grown successfully at Tangalla and Hambantota and supplied for eating raw in salads.	high
+cyanamide	new_concept		Calcium Cyanamide	htc:0854	Manufactured nitrogenous manure listed in trade accounts and applied in agricultural fertilizer trials.	high
+batatas	new_concept		Sweet Potatoes	htc:0085	Edible tubers of Ipomoea batatas, cultivated as a food crop. Ceylon accounts list sweet potatoes among chena vegetables.	high
+arsenate	new_concept		Lead Arsenate	htc:0506	Insecticide sold in paste and powder form and recommended against pests of rubber planting stock. The medical passage specifies sodium arsenate.	high
+gourds	merge_with	gourd			Plural market name for the gourds grown and sold in towns and villages, distinguished from pumpkins in the returns.	high
+celluloid	new_concept		Celluloid	htc:0506	Manufactured plastic incorporating camphor, offered to merchants in sheets.	high
+permanganate	new_concept		Potassium Permanganate	htc:0506	Chemical imported by the hundredweight and used as a disinfectant on rubber estates. The Blue Book specifies the potassium salt.	high
+lablab	new_concept		Lablab Beans	htc:0925	Beans of Dolichos lablab, also called hyacinth beans, documented in consignments or samples from Hong Kong and the Sudan.	high
+spinach	new_concept		Spinach	htc:0085	Leaf vegetable listed for carriage in Ferguson’s 1909–10 directory. New Zealand spinach is separately identified in the cultivation account.	high
+nelli	new_concept		Nelli Sticks	htc:1036	Sticks sold by linear measure at Ceylon timber depots. The Blue Book prices a thousand feet of nelli sticks.	high
+goraka	new_concept		Goraka	htc:0666	Sour fruit rind of Garcinia cambogia used as a condiment in Ceylon. The forest return also uses goraka as a tree name.	high
+mangosteen	new_concept		Mangosteens	htc:0402	Fruit of Garcinia mangostana grown in orchards. Ceylon reports distinguish crop failure at Henaratgoda from normal yields elsewhere.	high
+chloroxylon	merge_with	satinwood			The forest schedule explicitly equates Chloroxylon swietenia, buruta and satinwood and assigns the timber a rate per cubic foot.	high
+rutile	new_concept		Rutile	htc:0382	Titanium dioxide mineral occurring with ilmenite in Ceylon beach sands. Ferguson’s 1944 directory names exporters in Travancore.	high
+bonduc	not_a_commodity				The passages identify a plant, drifting seed and an uncertain specimen. None shows collection for medicine, beadmaking or sale.	high
+seaweed	new_concept		Seaweed	htc:0448	Marine algae collected locally for paddy manure. A tariff also distinguishes cut, long, prepared and red seaweed.	high
+patchouli	new_concept		Patchouli Leaves	htc:0823	Aromatic crop whose leaves were entered as perfumery material by weight. The cultivation account describes a Chinese-managed industry.	high
+sesbania	not_a_commodity				The passages describe several plants, including daincha in a demonstration plot. They do not identify seed, fibre or other produce supplied under the genus name.	medium
+ipomoea	not_a_commodity				The genus spans sweet potato, a medicinal root and a moonflower used in rubber processing. Only the qualified names identify particular goods.	high
+avocado	variant_of_existing	htc:doc_anchovy_pear			The repository’s Anchovy Pear definition explicitly identifies the fruit as Persea gratissima and cross-refers to “Avocado.” [Simmonds, 1892, scan p. 23](https://archive.org/details/b21780535/page/n23)	high
+adhatoda	new_concept		Agal-adara Leaves	htc:0122	Leaves of Adhatoda vasica, called adhatodai in Tamil and separately rated by the boatload in Ceylon forest schedules.	high
+plywood	new_concept		Plywood	htc:0102	Board manufactured from bonded layers of wood and used for packing chests. Ferguson’s 1946 directory identifies a government plywood factory at Gintota.	high
+poplar	unsure				Poplar wood is documented in overseas pulp manufacture, but the Ceylon directory hits name a London district. A local timber invoice or planting return would settle inclusion.	medium
+chiretta	unsure				Baled chiretta could be Swertia. Ceylon collection rights name binkohomba or nilla vembu. A botanical identification would distinguish local substitutes, including Kiriatha. [Ceylon Gazette, 1901](https://diglib.natlib.lk/bitstream/handle/123456789/6260/1901-JANA-JUNE_E_5772_359.pdf?isAllowed=y&sequence=1)	medium
+molybdenite	new_concept		Molybdenite	htc:0382	Molybdenum sulphide ore listed in mineral production and tonnage returns. The mining examples concern overseas fields, including Australia.	high
+citrullus	variant_of_existing	htc:doc_colocynthis			The bitter-apple passage identifies Citrullus colocynthis, already covered as Colocynthis. The watermelon and unspecified-species occurrences require separate readings.	high
+sapindus	new_concept		Penela Wood	htc:0216	Timber of Sapindus emarginatus, entered under penela with a forest rate in Ceylon Gazette 5617. The schedule concerns the tree’s wood.	medium
+feronia	new_concept		Wood Apples	htc:0402	Fruit of Feronia elephantum, called diwul or vilampalam and rated by the hundred in Ceylon forest returns.	high
+papain	new_concept		Papain	htc:0707	Dried enzyme-bearing extract from the milky juice of papaya fruit, exported from Ceylon and valued by the pound.	high
+lactose	new_concept		Lactose	htc:0827	Milk sugar entered by name in tariff schedules and also purchased or prepared as a laboratory reagent.	high
+aristolochia	new_concept		Sacsander Root	htc:0122	Root of Aristolochia indica used locally by Colombo physicians as a bitter drug. [Cordiner, Description of Ceylon, vol. I, 1807]	medium
+molybdenum	new_concept		Molybdenum	htc:0539	Metal worked into wire for electric lamps and radio valves. The manufacturer cited was Dutch. Molybdenite is its ore.	high
+fungicide	new_concept		Fungicides	htc:0506	Preparations supplied to growers to control fungal disease, including seed treatments and dressings for damaged estate trees.	high
+palmira	merge_with	palmyra			The fibre sense is explicit in Ferguson’s 1909–10 freight table under “Palmira Fibre.” The jaggery passage names the source palm.	high
+thespesia	new_concept		Suriya Wood	htc:0216	Timber of Thespesia populnea, called suriya or puvarasu, separately priced in Ceylon’s forest schedule.	high
+rukattana	new_concept		Rukattana Wood	htc:0216	Timber of Alstonia scholaris, listed in forest schedules and advertised as inch-thick planks in the 1892 Ceylon Gazette.	high
+sissoo	variant_of_existing	htc:1205			The timber dealers’ sissoo is Dalbergia sissoo, an Indian rosewood. The hardwood Rosewood heading includes Dalbergia.	high
+dripping	new_concept		Dripping	htc:1371	Edible fat collected from cooked meat, issued in Ceylon rations and separately named alongside lard in a tariff.	high
+sambhur	variant_of_existing	htc:0280			The export index names sambur horns, covered by Horns Unenumerated. The permit also covers hides, which belong under deer skins.	medium
+cycas	new_concept		Cycad Planting Stock	htc:0574	Cycads offered by nurserymen for shipment in Wardian cases. Ferguson’s 1883–84 handbook advertises stems by size.	high
+calcite	new_concept		Calcite	htc:1905	Crystalline calcium carbonate sold by Indian mineral wholesalers and recorded at Matale. The period passages establish occurrence in Ceylon.	high
+dadaps	merge_with	dadap			Plural estate usage for the shade trees. The 1907 Ceylon railway tariff explicitly names the transported article as dadap cuttings.	high
+agallocha	not_a_commodity				The epithet occurs under Excoecaria and Amyris in different contexts. Neither a tannin assay nor the medicinal list establishes a shipment of eaglewood.	high
+meneri	new_concept		Meneri Millet	htc:1068	Small millet grown alongside kurakkan on Ceylon chenas and sold by the bushel. Period sources apply the name to several Panicum forms.	high
+bagging	variant_of_existing	htc:0825			Jute bagging falls with gunnies and hessians. Bagging made from other fibres and filter cloth of unspecified material need separate identification.	medium
+abrus	new_concept		Crab’s-Eye Seeds	htc:0012	Scarlet-and-black seeds of Abrus precatorius used for rosaries and goldsmiths’ weights. The 1844 Ceylon Almanac lists the seeds separately.	high
+vellum	new_concept		Vellum	htc:0571	Fine calfskin parchment traded as writing material and used for testimonials awarded in Ceylon. [Simmonds, 1892, scan p. 410](https://archive.org/details/b21780535/page/n410)	high
+gmelina	new_concept		Et-demata Wood	htc:0216	Light, durable timber of Gmelina arborea, called et-demata in Ceylon and described as suitable for turnery.	high
+trijuga	new_concept		Kon Seed	htc:0304	Seed of Schleichera trijuga, called kon or kula, rated by the bushel among Ceylon forest seeds. The tree also supplied timber.	medium
+nephelium	new_concept		Longans	htc:0402	Fruit of Nephelium longana, called mora or rasamora and rated by the bushel in the 1933 Ceylon Blue Book.	high
+alstonia	merge_with	rukattana			Ferguson’s All About Rubber identifies Alstonia scholaris as rukattana. The Philippine bark study concerns a different product from the same tree.	high
+quince	new_concept		Quinces	htc:0402	Fruit of Cydonia vulgaris grown for household use and local trade in West Usambara. The Ceylon name Bengal quince refers to beli.	medium
+placuna	new_concept		Window-Pane Oysters	htc:1053	Pearl-bearing Placuna placenta harvested under fishery leases in Tampalakamam Bay, near Trincomalee.	high
+hopea	new_concept		Rat-Beraliya Wood	htc:0216	Ceylon timber listed as rat-beraliya and identified as Hopea jucunda. Other Hopea entries concern different woods or Burmese resin.	mediumradish	new_concept		Radish	htc:0085	Garden root vegetable grown in Ceylon. The seed list prices Chinese Rose, Sparkler and other varieties.	high
+populnea	new_concept		Suriya Timber	htc:0216	Timber of Thespesia populnea, called suriya or puvarasu and valued separately in the Ceylon forest schedule.	high
+momordica	new_concept		Bitter Gourd	htc:0085	Vegetable fruit of Momordica charantia, called karivila. The Stock Garden compared an introduced variety with local crops.	high
+cameras	new_concept		Photographic Cameras	htc:1165	Instruments for taking photographs, listed by dealers and expressly included in the rules for passengers’ baggage.	high
+trichosanthes	new_concept		Dummella Seed	htc:0012	Seed of Trichosanthes cucumerina, also called paipudal, assessed by weight in Ceylon. The patola passage concerns a cultivated vegetable.	high
+purses	new_concept		Leather Purses	htc:0146	Small personal receptacles for money, entered among leather manufactures and grouped with pocketbooks in trade returns.	high
+larch	new_concept		Larch Bark	htc:0041	Bark from larch trees purchased for tanning in Britain. The timber passage concerns European softwood imports.	high
+dill	new_concept		Dill Seed	htc:0408	Aromatic fruits traded as dill or soowa seed, listed in freight tables and examined for their essential oil.	high
+pewter	new_concept		Pewter Ware	htc:0397	Articles of tin-based alloy recorded by weight in Ceylon returns, including consignments from the United Kingdom.	high
+odoratissima	new_concept		Suriyamara Timber	htc:0216	Ceylon timber of Albizia odoratissima, entered as suriyamaru in the rate list. The epithet also occurs in unrelated plant names.	high
+cholum	variant_of_existing	htc:1495			Regional name for grain sorghum, entered as dari seed. A named Jaffna crop was harvested for local cattle feed.	high
+careya	new_concept		Kahata Timber	htc:0216	Wood of Careya arborea, also called kachaddai, assessed by volume in Ferguson’s Ceylon Directory (1920), p. 56.	high
+nadun	new_concept		Nedun Timber	htc:0169	Cabinet wood of Pericopsis mooniana, subject to special forest sale terms and recorded in Ceylon chairs, cabinets and writing tables.	high
+adenanthera	new_concept		Mas-mora Timber	htc:0216	Wood of Adenanthera bicolor, called mas-mora or marungi in the forest schedule. Ferguson’s Ceylon Directory (1920), p. 57.	high
+bidi	variant_of_existing	htc:1128			A bidi is a leaf-wrapped cigarette. The directory names a bidi-leaf dealer, so that occurrence refers specifically to the wrapper.	medium
+mucronata	new_concept		Mangrove Tanning Bark	htc:0041	Tannin-rich mangrove bark. Ceylon assessed kadol bark of Rhizophora mucronata by weight, and Seychelles exporters supplied Bruguiera bark.	high
+pongamia	new_concept		Punku Seed	htc:0304	Oilseed of Pongamia glabra, called magul-karanda or punku, assessed by the bushel in Ceylon. Ferguson’s Ceylon Directory (1920), p. 58.	high
+ananas	new_concept		Pineapple	htc:0402	Fruit counted as ananas in French-language returns and identified in a Singapore directory of pineapple canners and exporters.	high
+marsupium	new_concept		Gammalu Timber	htc:0216	Hard timber of Pterocarpus marsupium, entered under the names gammalu and venkai in the Ceylon forest schedule.	high
+epsom	new_concept		Epsom Salts	htc:0518	Magnesium sulphate stocked by the pound as a medicinal salt, including for veterinary use.	high
+squamosa	new_concept		Sugar Apple	htc:0402	Edible fruit of Annona squamosa, the sweet-sop. Only the full plant name identifies the crop. [Macmillan, p. 248](https://noolaham.net/project/73/7215/7215.html)	medium
+champaca	new_concept		Sapu Timber	htc:0216	Ceylon timber entered as sapu or hapu, including Michelia champaca. The forest returns distinguish green and dry wood.	high
+gliricidia	new_concept		Gliricidia Green Manure	htc:0448	Leafy material of Gliricidia maculata grown for manure on Ceylon tea estates. The passages document local estate use.	medium
+canavalia	new_concept		Jack Bean	htc:0032	Edible pods and seeds of Canavalia ensiformis. The Institute lists Gold Coast beans. [Macmillan, “Beans and Peas”](https://noolaham.net/project/73/7215/7215.html)	high
+kirilla	new_concept		Kirilla Fruit	htc:0402	Fruit of Sonneratia acida, also called kinnai, assessed by the hundred in Ceylon’s forest produce schedule.	high
+thorium	new_concept		Thorium Ores	htc:0382	Thorium-bearing minerals including monazite sand, recorded among Ceylon’s mineral exports. [Imperial Mineral Resources Bureau, 1923–25](https://nora.nerc.ac.uk/id/eprint/535304/1/SS_1923_1925.pdf)	high
+cadmium	new_concept		Cadmium Sulphide	htc:0506	Cadmium compound named in a supplier directory and expressly assessed as a chemical in the tariff.	high
+acorus	new_concept		Sweet Flag Rhizome	htc:0122	Rhizome of Acorus calamus, called wadakaha or wasambu, assessed by the hundredweight in Ceylon.	high
+raspberry	new_concept		Raspberries	htc:0606	Soft fruit cultivated in named varieties and traded as jam and pulp. The pulp imports cited came from Tasmania.	high
+jambolana	new_concept		Madan Timber	htc:0216	Wood of Eugenia jambolana, called madan or naval in Ceylon’s forest schedule and timber comparisons.	high
+catappa	new_concept		Country Almond	htc:0330	Edible kernel of Terminalia catappa, widely grown in Ceylon. The supplied passage describes silkworm fodder. [Macmillan, “Country Almond”](https://noolaham.net/project/73/7215/7215.html)	medium
+vanillin	new_concept		Vanillin	htc:0506	Aromatic chemical manufactured for the flavouring trade and separately named in the tariff. Its sale competed with natural vanilla.	high
+canthium	variant_of_existing	htc:1104			The forest schedules explicitly call the timber Ceylon boxwood and give Canthium dicoccum or C. didymum as its source.	high
+schleichera	new_concept		Kon Seed	htc:0304	Oilseed of Schleichera trijuga, also called kula, assessed in Ceylon. Processing yielded oil and residual cake.	high
+mucuna	new_concept		Velvet Bean Green Manure	htc:0448	Mucuna utilis raised as a green-manure crop for incorporation into the soil. The reference concerns agricultural use.	medium
+lagenaria	new_concept		Bottle Gourd	htc:0085	Fruit of Lagenaria vulgaris, called diya-labu in Sinhala and cultivated as a vegetable.	high
+portulaca	new_concept		Purslane	htc:0085	Local greens of Portulaca oleracea, called genda-kola or pulikkirai. [Macmillan, list of edible plants](https://noolaham.net/project/73/7215/7215.html)	high
+elephantum	new_concept		Wood Apple	htc:0402	Fruit of Feronia elephantum, called diwul or vilampalam, assessed by the hundred in Ceylon.	high
+curd	new_concept		Curd	htc:1560	Cultured milk eaten fresh with local meals. The dietary account distinguishes it from buttermilk. Pressed cheese curd is a separate use.	high
+selenium	new_concept		Selenium	htc:0506	Element expressly assessed among duty-bearing chemicals and listed for use in rubber curing.	high
+passiflora	new_concept		Passion Fruit	htc:0402	Fruit of Passiflora edulis cultivated for juice. The production account concerns Kenya.	high
+goor	new_concept		Jaggery	htc:0284	Unrefined sugar made from cane juice or palm sap, called goor in a manufacturer’s listing and jaggary in the dictionary.	high
+tantalum	new_concept		Tantalum	htc:0539	Metal used in traded steelmaking alloys. The protectorate’s export reference leaves the physical form unspecified.	medium
+tantalite	new_concept		Tantalite	htc:0382	Tantalum ore separately recorded in Ugandan exports alongside columbite. [Imperial Institute, mineral statistics for 1938–44](https://nora.nerc.ac.uk/id/eprint/535289/1/SS_1938_1944.pdf)	high
+maldivie	new_concept		Maldive Fish	htc:0202	Dried cured fish imported into Ceylon, counted separately from other cured fish and issued in small portions for curry.	high
+shaddock	new_concept		Shaddock	htc:0402	Large, thick-rinded citrus fruit also called pumelo, eaten fresh. The name also occurs in a merchant’s address.	high
+salvadora	new_concept		Salvadora Seed	htc:0304	Seed of Salvadora persica sent to the Imperial Institute for oilseed examination. The Ceylon gingelly passage gives a conflicting identification.	medium
+physalis	new_concept		Cape Gooseberry	htc:0402	Fruit of Physalis peruviana grown in an experimental plot and reported to bear well.	high
+celtis	new_concept		Gurenda Wood	htc:0122	Pungent wood of Celtis cinnamomea, exhibited among Ceylon drugs and used locally for fumigation. [Official Handbook of the Ceylon Court](https://noolaham.net/project/974/97376/97376.pdf)	high
+talipots	new_concept		Talipot Leaves	htc:0140	Large palm leaves stocked locally for making temporary shelters and rain covers on journeys.	high
+halgas	new_concept		Hal Timber	htc:0216	Ceylon timber supplied as planks and scantlings for Government works. Dealers quoted halgas planks by superficial measurement.	high
+litsea	new_concept		Kosbada Timber	htc:0216	Wood of Litsea tomentosa, entered as kosbada or landittan in Ceylon timber schedules. The cinnamon adulterant came from another species.	high
+precatorius	new_concept		Crab’s-eye Seeds	htc:0012	Red and black seeds of Abrus precatorius, used for necklaces and as goldsmiths’ weights. [Macmillan, “Bead Tree”](https://noolaham.net/project/73/7215/7215.html)	high
+mahua	variant_of_existing	htc:doc_illipe_oil			In the oil dealer’s list, mahua denotes the Indian Bassia seed fat traded as illipe. Mowra flowers were sold separately. [1911 oil trade table](https://en.wikisource.org/wiki/Page%3AEB1911_-_Volume_20.djvu/69)	high
+warichchies	new_concept		Warichchies	htc:0418	Slender wooden sticks for roof framing or wattle, assessed by length or by the hundred for local building.	high
+curds	merge_with	curd			Plural of the locally consumed milk food. The apparent Blue Book entry beside Christmas cards reads like an OCR error for cards.	high
+illuk	new_concept		Illuk Grass	htc:0140	Cut Imperata grass, also called lalang, assessed in Ceylon by the thousand bundles. Other occurrences describe the living weed.	high
+ekel	new_concept		Ekel	htc:0869	Palm leaflet ribs used locally for brooms and cordage. The palmyra account identifies the rib, and a Gazette inventory records finished brooms.	high
+pinchbeck	variant_of_existing	htc:0531			Gold-coloured brass alloy, entered as imitation gold in an unwrought-metal tariff and recorded in a ring.	high
+silage	new_concept		Silage	htc:1168	Green fodder preserved by fermentation for livestock. The farm report records production in stone towers for local feeding.	high
+aconite	new_concept		Aconite Root	htc:0122	Medicinal root of Aconitum, including the Himalayan drug supplied to India under the name bish.	high
+artichoke	new_concept		Jerusalem Artichoke	htc:0085	Tuber crop received through the post for planting and listed among successful garden vegetables. Chinese artichoke is a separate crop.	high
+setaria	new_concept		Buffalo Grass Fodder	htc:1168	Setaria sulcata grown for livestock grazing or cutting. The pasture report identifies the species and its use.	medium
+spondias	new_concept		Otaheite Apple	htc:0402	Fruit of Spondias dulcis listed among plantation fruits. The Ceylon tree list also names S. mangifera.	medium
+plastics	not_a_commodity				A collective term for industrial materials. The passages identify several uses and no particular resin or plastic article.	high
+averrhoa	merge_with	carambola			The cultivation passage specifies Averrhoa carambola. Index entries also name bilimbi, a distinct fruit of the same genus.	high
+vasica	new_concept		Adhatoda Leaves	htc:0448	Leaves of Adhatoda vasica, called agaladara or pavatta, assessed by the load in Ceylon and evaluated for estate green manure.	medium
+sapodilla	new_concept		Sapodilla	htc:0402	Fruit harvested in Ceylon and selected for propagation. The separately exported sapodilla gum is chicle.	high
+crataeva	new_concept		Lunu-warana Timber	htc:0216	Wood of Crataeva roxburghii, listed as lunu-warana and navala in the Ceylon timber royalty schedule.	high
+coracana	new_concept		Finger Millet	htc:1068	Grain of Eleusine coracana, called kurakkan or ragi, widely grown for food in Ceylon.	high
+adansonia	new_concept		Baobab Fibre	htc:0414	Fibre from Adansonia digitata listed alongside hemp fibres. The Mannar account establishes local trees only.	medium
+henna	new_concept		Henna	htc:0054	Vegetable dye from Lawsonia alba, produced by Indian dealers and used to colour wool for carpets.	high
+stramonium	new_concept		Stramonium	htc:0122	Medicinal material from Datura stramonium, a plant reported growing wild and used locally in Ceylon.	high
+podocarpus	new_concept		Podo Timber	htc:0216	East African yellowwood supplied for building and domestic work under the name podo from Podocarpus gracilior and P. milanjianus.	high
+ranawara	new_concept		Ranawara Bark	htc:0041	Tanning bark of Cassia auriculata, called ranawara or avarai, assessed by weight in Ceylon forest revenue accounts.	high
+naphthol	new_concept		Naphthol	htc:0506	Chemical used in the colour trade. Beta-naphthol was also supplied for medical use and administered in Ceylon jails.	high
+elengi	merge_with	munamal			The timber returns pair Mimusops elengi with munamal and distinguish it from palu, M. hexandra.	high
+hexandra	new_concept		Palu Timber	htc:0216	Hardwood of Mimusops hexandra, called palu or palai, listed by name and value in Ceylon forest returns.	high
+thoria	new_concept		Thorium Oxide	htc:0506	Oxide recovered during processing of monazite, measured in mineral assays and used as a catalyst.	high
+parsley	new_concept		Parsley	htc:0085	Garden herb reported among successfully grown vegetables. The export list concerns Bermuda.	high
+palmarosa	variant_of_existing	htc:doc_rusa_oil			Palmarosa oil and the dictionary’s rusa oil are both identified as the distilled oil of Andropogon schoenanthus.	high
+thyme	new_concept		Thyme Oil	htc:0186	Essential oil distilled from thyme and sold in rectified grades. Thymol is a constituent separately represented in the vocabulary.	high
+tabularis	new_concept		Hulan-hik Timber	htc:0216	Timber of Chickrassia tabularis, also called Chittagong wood, assessed by the cubic foot in Ceylon’s Class III.	high
+erabadu	new_concept		Dadap Green Manure	htc:0448	Leafy prunings of Erythrina used as local estate mulch. Rata-erabadu designates the thornless dadap in the tea-estate account.	medium
+pavonina	new_concept		Madatiya Seed	htc:0012	Scarlet Adenanthera pavonina seeds used for necklaces and as jewellers’ weights. [Macmillan, “Bead Tree”](https://noolaham.net/project/73/7215/7215.html)	high
+carnelian	variant_of_existing	htc:doc_agate			The vocabulary’s McCulloch entry expressly includes cornelian in the period agate trade sense. A Ceylon find was carved as a signet.	high
+furcraea	new_concept		Mauritius Hemp	htc:0414	Leaf fibre of Furcraea gigantea commercially produced in Natal, distinguished in contemporary accounts from true sisal.	high
+cornelian	variant_of_existing	htc:doc_agate			Spelling expressly used in the existing Agate definition. The directory advertises exports of agate beads under this name.	high
+brinjals	new_concept		Brinjal	htc:0085	Edible fruit of Solanum melongena, raised as a vegetable and enumerated among Ceylon garden crops.	high
+mililla	new_concept		Milla Timber	htc:0216	Wood of Vitex altissima, assessed by the cubic foot and supplied as posts and planks. Yellow mililla denotes a separate dye plant.	high
+durries	new_concept		Durries	htc:0159	Woven Indian floor rugs, commonly of cotton, listed by manufacturers in Gaya and Cawnpore.	high
+cohune	new_concept		Cohune Nuts	htc:0223	British Honduras forest nuts collected from the cohune palm, yielding oil and residual meal. The report discusses a prospective British market.	high
+berrya	new_concept		Halmilla Timber	htc:0216	Wood of Berrya ammonilla, sold as halmilla or Trincomalee wood and assessed by the cubic foot in Ceylon.	high
+decumana	merge_with	shaddock			Citrus decumana is explicitly identified as pummelow and shaddock in the fruit passages.	high
+embryopteris	merge_with	timbiri			The priced timber entry gives Diospyros embryopteris, timbiri and panichcha on the same line.	high
+lazuli	unsure				The stone is lapis lazuli. Reconcile htc:doc_lazulite’s modern phosphate identification with its source’s description of the stone yielding native ultramarine. [Ure, “Lazulite”](https://upload.wikimedia.org/wikipedia/commons/a/ad/A_dictionary_of_arts%2C_manufactures%2C_and_mines_-_containing_a_clear_exposition_of_their_principles_and_practice_%28IA_adictionaryarts06uregoog%29.pdf)	medium
+knol	new_concept		Knol-khol	htc:0085	Kohlrabi, a swollen-stem brassica sown as a main garden crop. The complete name appears as knol-khol or knol-kol.	high
+lonchocarpus	variant_of_existing	htc:0062			The dye passages identify Yoruba indigo and leaves furnishing indigo. The cabbage-bark timber entry concerns a different species and product.	medium
+camboys	new_concept		Cambaya Cloths	htc:0177	Cotton or silk cloths worn wrapped around the body in Ceylon, priced individually and separately enumerated from sarongs.	high
+melongena	merge_with	brinjals			The crop disease report identifies brinjals as Solanum melongena.	high
+tirucalli	new_concept		Milk-hedge Latex	htc:0220	Milky exudate of Euphorbia tirucalli collected in Natal. The planting passage describes its use as a hedge.	medium
+urea	new_concept		Urea	htc:0854	Nitrogenous fertilizer named in Indian import-duty exemptions. The palm-list reading Caryota urea is a transcription error for C. urens.	high
+rambutan	new_concept		Rambutan	htc:0402	Fruit of Nephelium lappaceum, with an edible translucent aril. Ceylon growers selected seed from the crop for propagation.	high
+salep	new_concept		Salep	htc:0122	Starchy preparation of orchid tubers used as food and listed by the hundredweight in a drug tariff.	high
+bish	merge_with	aconite			Bish or bikh denotes the Indian aconite root drug, particularly that attributed to Aconitum ferox.	high
+kava	new_concept		Kava Root	htc:0122	Root of Piper methysticum, grown as yaqona near Suva and used for a beverage in the Pacific.	high
+ergot	new_concept		Ergot of Rye	htc:0122	Fungal material from rye, valued as a drug and listed separately in a medicinal tariff.	high
+amoora	new_concept		Hingul Timber	htc:0216	Wood of Amoora rohituka in Ceylon’s royalty schedule. Ferguson’s Ceylon Directory (1920), p. 56. The Philippine oilseed identification was tentative.	high
+alocasia	unsure				The Pacific passage calls babai Alocasia. An identified food specimen or harvest record would resolve the conflicting aroid names. [Petch on the Ceylon identification](https://noolaham.net/project/992/99158/99158.pdf)	medium
+benincasa	new_concept		Ash Gourd	htc:0085	White, wax-coated fruit of Benincasa cerifera, grown as a household vegetable and sometimes candied. [Macmillan, p. 284](https://noolaham.net/project/73/7215/7215.html)	high
+sherbet	new_concept		Sherbet	htc:0175	Sweet drink served by the cup and sold locally at a sherbet shop in Kotuwegoda.	high
+bilimbi	new_concept		Bilimbi	htc:0402	Sour fruit of Averrhoa bilimbi, cultivated for curries, pickles and preserves. [Macmillan, “Cucumber-tree”](https://noolaham.net/project/73/7215/7215.html)	high
+rayon	new_concept		Rayon Yarn	htc:1885	Manufactured cellulose textile yarn recorded among imports, with a separate passage describing competition from Japanese rayon goods.	high
+lovi	new_concept		Lovi-lovi	htc:0402	Red, cherry-like fruit introduced from Amboyna and recorded growing alongside other fruit trees near Beruwala. Local cultivation is attested.	high
+wurzel	new_concept		Mangel-wurzel	htc:1168	Fodder beet cultivated for its roots. Cultivation is reported for Cyprus and proposed for stall-feeding cattle in Ceylon.	high
+fluorspar	new_concept		Fluorspar	htc:1905	Fluorite supplied ground to industrial users. A Matale specimen establishes Ceylon occurrence, while the supplier listing establishes trade.	high
+gomuti	variant_of_existing	htc:doc_ejoo_fibre			Gomuti and the gazetteer’s gomuto designate the Arenga palm supplying ejoo fibre. The passage proposes cultivation in Ceylon.	high
+loquat	new_concept		Loquat	htc:0402	Orchard fruit of the tree listed as Photinia japonica. Ceylon garden accounts record loquats among fruit-bearing trees.	high
+soman	new_concept		Soman Cloth	htc:0177	Men’s waist cloth, listed separately from a sarong in a Ceylon inventory. [Account of Tamil dress, pp. 71–73](https://noolaham.net/project/37/3698/3698.html)	high
+comboys	merge_with	camboys			Spelling of camboys. One account describes long cotton wraps, and an importer lists comboys alongside sarongs.	high
+abrasives	not_a_commodity				Trade-group heading spanning several materials and manufactured goods, including corundum and grinding wheels.	high
+timbiri	new_concept		Timbiri Timber	htc:0216	Wood of Diospyros embryopteris, called panichcha or timbiri and priced separately in Ceylon forest schedules.	high
+rosemary	new_concept		Rosemary Oil	htc:0186	Aromatic essence of rosemary used to dissolve copal for varnish. The street name and rosemary pine are separate readings.	high
+bhanga	new_concept		Bhang	htc:0122	Cannabis drug whose retail sale in Nuwara Eliya required a licence auctioned with the opium licence in 1894.	high
+mowra	new_concept		Mowra Flowers	htc:0194	Flowers of the mahua tree shipped in bags, eaten in central India and used to distil country spirit.	high
+marsdenia	new_concept		Marsdenia Fibre	htc:0414	Fibre of Marsdenia tenacissima exhibited among fibre samples in Ceylon. A separate Australian species furnished kapok-like material.	medium
+sinews	new_concept		Animal Sinews	htc:0236	Tendons from deer and buffalo entered separately from hides and assessed by the picul or hundred catties.	high
+chalcedony	new_concept		Chalcedony	htc:1034	Ornamental silica stone dug for personal adornment in West Africa and listed separately there from agate and jasper.	high
+pyrrhotite	new_concept		Nickel-bearing Pyrrhotite	htc:1111	Iron sulphide worked as an ore where it carries nickel. The Ceylon account distinguishes local specimens from commercial exploitation elsewhere.	medium
+munamal	new_concept		Munamal Timber	htc:0216	Timber of Mimusops elengi, priced in Ceylon forest schedules and distinguished from palu in the returns.	high
+kohila	new_concept		Kohila	htc:0085	Leaves and stems of Lasia spinosa eaten locally in Ceylon. The food tables identify the crop as kohila or koila.	high
+grislea	new_concept		Grislea Flowers	htc:0054	Flowers and calyces of Woodfordia floribunda collected for dyeing and tanning in India. [Pharmacographia Indica, II, pp. 40–41](https://file.iflora.cn/fastdfs/group4/M00/00/75/wKhnsF2_zX6AOGq3Akcr8xrlKeQ173.pdf)	high
+mihiriya	new_concept		Mihiriya Timber	htc:0216	Ceylon timber name applied to Palaquium grande, with a separately qualified hill-country entry. The name alone does not settle the species.	high
+columbite	new_concept		Columbite	htc:0382	Niobium-bearing ore recorded as mine output and recovered in Nigerian tin-mining districts.	high
+aquilaria	new_concept		Eaglewood	htc:0815	Aromatic aloeswood of Aquilaria agallocha produced in Sylhet and Siam, distinguished in trade from woods supplied as substitutes.	high
+rumex	new_concept		Canaigre Root	htc:0054	Tannin-bearing root of Rumex hymenosepalus. Hakgala received a thirty-pound consignment for cultivation trials.	high
+carambola	new_concept		Carambola	htc:0402	Edible fruit of Averrhoa carambola, called kamaranga and explicitly recorded as cultivated for food in Ceylon.	high
+ammonilla	merge_with	berrya			The Class II rate list identifies Berrya ammonilla as hal-milla, chavandalai or Trincomalee wood.	high
+citriodora	new_concept		Lemon-scented Gum Oil	htc:0186	Essential oil distilled from lemon-scented eucalyptus, recorded as Eucalyptus maculata var. citriodora. [Tropical Agriculturist, January 1891](https://www.tamildigitallibrary.in/admin/assets/periodicals/TVA_PRL_0036051/TVA_PRL_0036051_The_Tropical_Agriculturist_Vol_10_no_7_1891.pdf)	high
+durio	new_concept		Durian	htc:0402	Strong-smelling edible fruit of Durio zibethinus, introduced to Ceylon and recorded as a harvested crop.	high
+levulose	new_concept		Levulose	htc:0360	Fruit sugar produced commercially from Jerusalem artichoke juice and enumerated separately from invert sugars in trade classifications.	high
+mooniana	merge_with	nadun			Pericopsis mooniana is the botanical identification of nedun in the timber schedule. The epithet occurs in other genera as well.	high
+roselle	new_concept		Roselle Hemp	htc:0414	Bast fibre from Hibiscus sabdariffa, including the tall fibre variety altissima. Production is reported for Malaya. Roselle also names a Ceylon estate.	high
+helianthus	new_concept		Sunflower Seed	htc:0304	Seed of Helianthus annuus grown in Ceylon and valued locally as cattle feed.	high
+kebella	new_concept		Kebella Timber	htc:0216	Wood entered as kebella with its own forest rates in Ceylon. The folktale concerns berries, and the land notice a parcel.	medium
+sillimanite	new_concept		Sillimanite	htc:1905	Mineral used in refractory materials, identified in an Australian mineral-resources report and in an Indian mining company’s name.	high
+dahi	merge_with	curd			Indian name for cultured milk in the dairy passage. [Pasricha and colleagues, “A Bacteriological Study of Curdled Milk (Dahi),” 1938](https://pmc.ncbi.nlm.nih.gov/articles/PMC5219055/)	high
+brunolinum	not_a_commodity				Proprietary name advertised as Brunolinum Plantarium for treating plantation trees.	high
+sonneratia	merge_with	kirilla			The forest fruit schedule prices Sonneratia acida by the hundred as kirilla. The separate root sample is a different product.	high
+talipat	merge_with	talipots			Spelling of talipot in the palm and leaf sense. Talipat A’ru is a watercourse.	high
+fourcroya	merge_with	furcraea			Fourcroya gigantea is the older name used for the Mauritius hemp plant. The separate F. cubensis exhibit concerns another fibre.	high
+jadoo	not_a_commodity				Jadoo Fibre was a proprietary horticultural product. The Blue Book records packages imported under the brand. [New Zealand Gazette, 1898](https://library.victoria.ac.nz/databases/nzgazettearchive/pubs/gazettes/1898/1898%20ISSUE%20002.pdf)	high
+cajan	new_concept		Cadjans	htc:0743	Woven palm-leaf panels used locally for roofing temporary sheds. Cytisus cajan in the feeding passage denotes pigeon pea. [Ceylon and the Cingalese](https://www.tamildigitallibrary.in/admin/assets/book/TVA_BOK_0045537/TVA_BOK_0045537_Ceylon_and_the_Cingalese_Vol_1_1850.pdf)	high
+sabdariffa	merge_with	roselle			The industrial crop passage names the fibre variety of Hibiscus sabdariffa. The plant is also recorded under the spelling rozelle.	high
+fastuosa	new_concept		Datura fastuosa Leaves	htc:0122	Leaves examined as a source of medicinal alkaloids. Manufacturers judged the sampled quality uneconomic to ship to Britain.	medium
+nyctanthes	new_concept		Dondu	htc:0054	Orange corolla tubes of Nyctanthes arbor-tristis used as a dyestuff. The garlands come from another species. [Asiatic Society of Bengal, 1905](https://upload.wikimedia.org/wikipedia/commons/c/cf/Journal_and_Proceedings_of_the_Asiatic_Society_of_Bengal_%28New_Series%29_Vol_1.pdf)	high
+basella	new_concept		Nivithi	htc:0085	Leafy vegetable of Basella rubra, listed as nivithi or niviti among Ceylon food greens.	high
+cambayas	merge_with	camboys			Ceylon property inventories record coloured and silk cambayas, the same wrap cloths priced as camboys.	high
+undu	new_concept		Black Gram	htc:0032	Pulse grown on Ceylon chenas, called undu in Sinhala and uluntu in Tamil, with local market prices quoted by the bushel.	high
+hispidus	new_concept		Bu-hora Timber	htc:0216	Wood of Dipterocarpus hispidus, named bu-hora and assessed at fifty cents per cubic foot in the Ceylon schedule.	high
+godapara	new_concept		Godapara Timber	htc:0216	Wood of Dillenia retusa assessed by volume in Ceylon. A separate passage describes using its fruit.	high
+buruta	new_concept		Ceylon Satinwood	htc:0169	Cabinet timber of Chloroxylon swietenia, entered as buruta in Class I and recorded by weight among Ceylon exports.	high
+cochlospermum	new_concept		Cochlospermum Gum	htc:0220	Gum of Cochlospermum gossypium, selected pieces of which were sold as a substitute for gum arabic.	high
+strophanthus	new_concept		Strophanthus Seed	htc:0122	Medicinal seed traded under the name strophanthus and listed among exports. [American Pharmaceutical Association, 1887](https://upload.wikimedia.org/wikipedia/commons/6/66/Proceedings_of_the_annual_meeting%2C_1887_%28IA_proceedingsofann35ameruoft%29.pdf)	high
+hemidesmus	new_concept		Indian Sarsaparilla	htc:0122	Fragrant medicinal root of Hemidesmus indicus, called irémusú in the Ceylon drug list. The existing Sarsaparilla entry specifies Smilax.	high
+potatorum	new_concept		Clearing Nuts	htc:0012	Dried seeds of Strychnos potatorum, called ingini in Ceylon and sold in Indian markets for clarifying muddy water.	high
+isora	new_concept		Liniya Fibre	htc:0414	Tough inner-bark fibre of Helicteres isora, considered as a possible jute substitute. Island sales are unconfirmed. [Macmillan, “Liniya”](https://noolaham.net/project/73/7215/7215.html)	medium
+riti	new_concept		Riti	htc:0418	Small unwrought timber assessed by the hundred across tree species, with warichchies. Removal permits also charged by cartload. [Ceylon Gazette, 1909](https://diglib.natlib.lk/bitstream/handle/123456789/13587/6306-I.pdf?sequence=1)	medium
+bruguiera	merge_with	mucronata			The Seychelles passage identifies Bruguiera as the source of exported mangrove tanning bark, with a price per ton.	high
+pihimbiya	new_concept		Pihimbiya Timber	htc:0216	Wood of Filicium decipiens, also transcribed pehimbiya, individually rated in Ceylon timber schedules.	high
+kokun	new_concept		Kokun Bark	htc:1768	Bark of Kokoona zeylanica, called kokun or wana-potu and assessed by the hundredweight in Ceylon.	high
+tellurium	unsure				The Gazette lists elements excluded from an examination. A price, production figure or shipment would establish the commodity sense. [Ceylon Gazette, 1896](https://diglib.natlib.lk/bitstream/handle/123456789/3312/5389-i.pdf?sequence=1)	high
+keeray	not_a_commodity				A common element in Tamil names for edible greens. The passages describe several different plants gathered for local food.	high
+longana	new_concept		Longan	htc:0402	Fruit of Nephelium longana, called mora or rasamora, assessed by the bushel in Ceylon.	high
+eucalypts	variant_of_existing	htc:0044			The fuel-supply passage explicitly describes eucalyptus firewood. The Australian timber passage distinguishes named woods, including jarrah and karri.	medium
+gedumba	new_concept		Gedumba Fuelwood	htc:0044	Wood of Trema orientalis, called gedumba or charcoal tree in Ceylon and described as a local source of fuel.	medium
+cambogia	new_concept		Goraka	htc:0666	Sour Garcinia fruit rind used in Ceylon food preparations, called goraka or ghorkah. The dictionary records dried gorka skin among curry ingredients.	high
+mulberries	new_concept		Mulberries	htc:0606	Fruit harvested from mulberry trees grown in Ceylon gardens. The station report records a successful crop.	high
+adina	new_concept		Kolon Timber	htc:0216	Wood of Adina cordifolia, entered as kolon or manchalkadamba in a Ceylon timber rate list.	high
+sowa	merge_with	dill			Indian dill, named Anethum sowa or Peucedanum sowa. The freight list spells its seed soowa.	high
+carandas	new_concept		Bengal Currant	htc:0402	Dark fruit of Carissa carandas, native to dry Ceylon and used for pickles and jelly. [Macmillan, pp. 252–53](https://noolaham.net/project/73/7215/7215.html)	high
+naphthalene	new_concept		Naphthalene	htc:0506	Coal-tar chemical listed among industrial products and tested as a fumigant for coffee seed.	high
+millilla	merge_with	mililla			Spelling used for the same Ceylon timber in royalty schedules, log-price calculations and shipments.	high
+avarai	merge_with	ranawara			The bilingual bark schedule explicitly equates avarai with ranawara. The leaf schedule values foliage of the same species separately.	high
+bentonite	new_concept		Bentonite	htc:1451	Clay supplied as a mineral product and used to suspend enamel particles and emulsify asphalt.	high
+uluntu	merge_with	undu			Tamil name for black gram, separately priced by the bushel alongside other pulses. [University of Jaffna, plant dictionary](https://www.siddha.jfn.ac.lk/wp-content/uploads/2021/08/Dictionary-of-Medicinal-Plants-64-Book-Manuscript-593-1-10-20190829.pdf)	high
+buriya	unsure				A Class IV timber is clear. A scan or parallel bilingual schedule would settle whether buriya is the printed trade name or a transcription of beriya.	medium
+rhodium	new_concept		Rhodium	htc:0539	Precious metal recovered with platinum and palladium and worked by specialist refiners in Bombay.	high
+pepo	new_concept		Pumpkin	htc:0085	Cultivated fruit of Cucurbita pepo, listed as pumpkin or vegetable marrow. The passages also distinguish the ash gourd.	high
+flavours	unsure				One freight table charges by the package. The original scan and a description of its contents would distinguish flavouring preparations from a transcription error.	medium
+rembia	new_concept		Rembia Ataps	htc:0743	Malayan thatch made from sago-palm leaves, assessed separately from nipah thatch. [Catalogue of Malayan Produce](https://upload.wikimedia.org/wikipedia/commons/e/ed/Catalogue_of_exhibits_of_Malayan_produce_sent_to_the_Imperial_Institute_%28IA_catalogueexhibi00%29.pdf)	highpyrethrins	unsure				The assays measure insecticidal constituents in flowers. A Ceylon invoice or formulation specifying pyrethrin extract would establish a separately supplied product.	medium
+flabellifer	new_concept		Palmyrah Timber	htc:0216	Wood of Borassus flabellifer, listed as tal or panai in the timber schedule and counted by the piece in trade returns.	high
+walsura	new_concept		Kiri-kon Timber	htc:0216	Scheduled Ceylon wood called kiri-kon or chadavakku, identified as Walsura piscidia and also coppiced for fuel.	high
+sambar	variant_of_existing	htc:0214			The deer-hide heading covers sambar hides. The ordinance separately taxes horns. The animal name alone cannot distinguish the two products.	medium
+leucophloea	new_concept		Maha-andara Timber	htc:0216	Wood of Acacia leucophloea, entered as maha-andara or velam in the Crown timber schedule. Ferguson’s Ceylon Directory, 1920, p. 55.	high
+colchicum	new_concept		Colchicum	htc:0122	Meadow-saffron drug from Colchicum autumnale, prescribed as colchicum wine in Thwaites’s 1865 medical guide for Ceylon coffee estates.	high
+papaws	new_concept		Papaw	htc:0402	Fruit of Carica papaya, recorded among estate crops at Kadugannawa and among fruits produced for local consumption.	high
+provender	variant_of_existing	htc:1168			The Blue Book records packages of animal feed sent to British India. The term specifies no particular grain, recipe or grade.	medium
+parsnip	new_concept		Parsnip	htc:0085	Edible garden root listed as freight and reported among vegetables introduced at Hakgala.	high
+champac	new_concept		Champac Flowers	htc:1507	Fragrant blossoms of Michelia champaca used locally in temple offerings and as a source of perfume essence.	high
+sandpaper	new_concept		Sandpaper	htc:1288	Abrasive-coated paper manufactured for smoothing surfaces, priced by the sheet and assessed by the ream.	high
+perilla	unsure				The seed is from Assam and the oil from Manchuria. A Ceylon seed sale, oil import or crop return would establish which product circulated locally.	medium
+poudrette	new_concept		Poudrette	htc:0448	Portable manure prepared by drying town latrine waste, sometimes mixed with ash or dust, for sale or local agricultural use.	high
+trapa	new_concept		Water Caltrop	htc:0085	Edible nuts of Trapa, cultivated as singhara in India and gathered from Ceylon tanks for local consumption. [Macmillan](https://noolaham.net/project/73/7215/7215.html)	high
+mochara	new_concept		Mochara	htc:1737	Dried figs roasted and ground for use as a coffee substitute or adulterant, reported in the Ceylon Observer. Island manufacture is unconfirmed.	medium
+girardinia	new_concept		Nilgiri Nettle Fibre	htc:0414	Fibre of the Nilgiri nettle, listed by Ceylon planters and prepared experimentally in the Nilgiris. Island fibre production is unconfirmed. [Botanic Garden report](https://bsi.gov.in/uploads/userfiles/file/Rare%20Books/Report%20Of%20The%20Royal%20Botanic%20Garden%20For%20The%20Year%201864-1910.pdf)	medium
+comfrey	new_concept		Prickly Comfrey	htc:1168	Green cattle fodder grown on Ceylon estates. The Planting Directory of India and Ceylon, 1878, records acreage near Kandy.	high
+radishes	new_concept		Radish	htc:0085	Edible root vegetable raised successfully in an experimental garden and supplied as fresh food.	high
+hyssop	unsure				The oil industry described is French, and hedge-hyssop is a different herb. A Ceylon planting or purchase of true hyssop would settle it.	medium
+atebrin	not_a_commodity				Proprietary name for mepacrine, distributed in Ceylon’s malaria programme.	high
+raffia	new_concept		Raffia Fibre	htc:0414	Palm-leaf fibre obtained from Raphia ruffia and used in plaited craftwork.	high
+cerium	unsure				The ditto mark repeats “nitrate of” in a China tariff. A Ceylon entry specifying cerium nitrate, ferrocerium or elemental metal would settle the product.	high
+medeloa	new_concept		Boga Medeloa Seed	htc:0012	Seed of Tephrosia candida, offered to planters for raising green manure between tea bushes.	high
+bromelia	new_concept		Wild Pineapple Fibre	htc:0414	Leaf fibre called bromelia-pita from Bromelia pinguin and related plants. The plant grew in Negombo hedges. Island fibre sales are unconfirmed. [Macmillan](https://noolaham.net/project/73/7215/7215.html)	medium
+iridium	unsure				Canadian metal recovery and Birmingham pen nibs establish industrial use. A Ceylon purchase or import of iridium itself would establish island trade.	medium
+divikaduru	new_concept		Divikaduru Wood	htc:0216	Pale, easily carved wood of Tabernaemontana dichotoma used locally for dancers’ masks. [Journal of the Ceylon Branch, p. 204](https://www.tamildigitallibrary.in/admin/assets/periodicals/TVA_PRL_0034478/TVA_PRL_0034478_Journal_of_the_Ceylon_branch_of_the_Royal_Asiatic_Society_1902_Vol_17_no_53.pdf)	high
+cumbly	variant_of_existing	htc:1189			Woollen blanket purchased for inmates at Hulfsdorp. The gazetteer already includes the plural “cumblies.”	high
+calaba	new_concept		Calaba Oil	htc:0124	Oil attributed to Calophyllum calaba under gurukina or hinkina in the Blue Book. The gazetteer’s Domba Oil comes from C. inophyllum.	medium
+cadamba	new_concept		Embul-bakmi Timber	htc:0216	Wood of Anthocephalus cadamba, scheduled as embul-bakmi or vellai kadampa. Ferguson’s Ceylon Directory, 1920, p. 56.	high
+artichokes	new_concept		Globe Artichoke	htc:0085	Unopened flower heads of Cynara scolymus grown at Nuwara Eliya. The passage specifying Jerusalem artichokes concerns a different tuber. [Macmillan](https://noolaham.net/project/73/7215/7215.html)	high
+chutney	new_concept		Chutney	htc:0666	Fruit or vegetable relish served with rice and dholl and manufactured for export by Indian condiment makers.	high
+umbrosa	not_a_commodity				The cacao passage describes a living shade tree. No harvested product or sale of planting stock appears.	high
+chlorophora	unsure				Chlorophora excelsa supplies West African iroko. The index also includes C. tinctoria, a different timber. A Ceylon timber invoice would resolve the relevant sense.	medium
+cydonia	merge_with	quinces			Cydonia vulgaris denotes quince in the fruit passages. Apply the mapping to the identified fruit.	high
+dhak	variant_of_existing	htc:doc_butea_kino			Dhak is the source tree named in the Butea Kino definition. Restrict this mapping to its gum. The flowers and insect lac are separate products.	medium
+xanthochymus	new_concept		Cochin Goraka	htc:0402	Yellow, sour edible fruit of Garcinia xanthochymus, recorded in Ceylon’s fruiting calendar. [Macmillan](https://noolaham.net/project/73/7215/7215.html)	high
+mangosteens	new_concept		Mangosteen	htc:0402	Fruit of Garcinia mangostana, grown at Kalutara and separately recorded by the case in the Blue Book.	high
+pomfret	new_concept		Pomfret	htc:0324	Marine table fish supplied to hotels in Ceylon and listed among fish canned on the Malabar coast.	high
+meleagrina	new_concept		Pearl Oyster	htc:0351	Oysters harvested on the Aripo banks for their pearls, historically recorded there as Meleagrina margaritifera.	high
+vaseline	new_concept		Petroleum Jelly	htc:1010	Semisolid petroleum preparation imported by weight under the Blue Book heading “Vaseline” and used as an ointment base.	high
+cyamopsis	new_concept		Cluster Bean	htc:0925	Guar bean, grown in Ceylon for edible pods and mature seed and included in the dry-bean tariff. [Macmillan](https://noolaham.net/project/73/7215/7215.html)	high
+mischodon	new_concept		Tammanna Timber	htc:0216	Wood of Mischodon zeylanicus, separately rated in Ceylon even for small poles. Ferguson’s Ceylon Directory, 1920, pp. 56–57.	high
+sarcocephalus	new_concept		Bakmi Timber	htc:0216	Ceylon wood of Sarcocephalus cordatus, entered as bakmi or vammi at a royalty per cubic foot.	high
+kekiri	new_concept		Kekiri	htc:0085	Ceylon cooking melon listed as a vegetable in several named varieties. [Sri Lanka Department of Agriculture](https://doa.gov.lk/hordi-crop-kekiri/)	high
+coscinium	new_concept		Weniwel	htc:0088	Yellow wood of Coscinium fenestratum boiled to dye fibre and also used locally in medicinal decoctions.	high
+lanceolaria	merge_with	nadunwood			Historical sources call the cabinet wood nedun or nendoon and assign it to Dalbergia lanceolaria. The merger applies to the timber name only.	high
+ajwain	new_concept		Ajowan Seed	htc:0408	Aromatic seed used to prepare ajwain water and distilled for its oil. Thymol is a separate product obtained from that oil.	high
+spikenard	new_concept		Spikenard	htc:0122	Fragrant nard root traded by weight for perfumery. The gazetteer’s Valerian definition identifies Celtic valerian as a substitute for it.	high
+epidote	unsure				The passages show mineral occurrences and an overseas gemstone list. A Ceylon lapidary’s stock list or documented sale would establish a local gem product.	medium
+turpethum	new_concept		Turpeth Root	htc:0122	Purgative root of Ipomoea turpethum, listed as trastevalu among Ceylon medicinal ingredients. [Watt, Economic Products of India](https://bsi.gov.in/uploads/userfiles/file/Rare%20Books/Dictionary%20Of%20The%20Economic%20Products%20Of%20India%20Vol.%204.pdf)	high
+wewarana	new_concept		Wewarana Timber	htc:0216	Ceylon timber of Alseodaphne semecarpifolia, priced by the cubic foot and also recorded as ranai or yavaranai.	high
+pomelo	new_concept		Pomelo	htc:0402	Large citrus fruit called shaddock or jambola, listed alongside oranges and grapefruit in Ceylon.	high
+samsu	unsure				The passages document Chinese rice spirit in Malaya and Penang. An island excise return or shipment would establish Ceylon trade.	high
+jagery	new_concept		Jaggery	htc:0284	Unrefined sugar made by boiling palm sap, sold in Ceylon bazaars and formerly exported to India.	high
+pericopsis	merge_with	nadunwood			The Blue Book identifies scheduled nedun as Pericopsis mooniana. The identification applies to the wood in this entry.	high
+charantia	new_concept		Bitter Gourd	htc:0085	Fruit of Momordica charantia, grown as karavila in Ceylon and compared with an introduced variety in the stock garden.	high
+jambo	unsure				One hit names a firm, another splits jambolana, and the garden list names a tree. A fruit record distinguishing rose, wax or Malay apple would settle it.	high
+diwul	new_concept		Wood Apple	htc:0402	Fruit of Feronia elephantum, called diwul or vilampalam and assessed by the hundred in Ceylon forest returns.	high
+rukkattana	new_concept		Rukkattana Timber	htc:0216	Wood of Alstonia scholaris, priced by the cubic foot in the Blue Book. The same spelling also names a village.	high
+fenestratum	merge_with	coscinium			The full names Coscinium fenestratum and Menispermum fenestratum identify weniwel in medicinal preparations.	high
+seir	new_concept		Seer Fish	htc:0324	Marine table fish caught on lines off Ceylon and supplied to hotels. The catch account names Cybium guttatum.	high
+corocana	merge_with	kurahan			Spelling of coracana in Eleusine coracana. The crop passages explicitly identify it as ragi or kurakkan.	high
+ubberiya	new_concept		Ubberiya Timber	htc:0216	Ceylon timber of Carallia calycina listed by name in the Blue Book and in forest royalty classes.	high
+jambosa	not_a_commodity				Botanical name spanning multiple species, including the Malay apple. The extracts do not identify a single harvested fruit as “jambosa.”	high
+jambos	new_concept		Rose Apple	htc:0402	Fruit of Eugenia jambos, also called clove apple. Ceylon horticultural accounts distinguish it from wax jambu and Malay apple. [Macmillan](https://noolaham.net/project/73/7215/7215.html)	high
+conjee	new_concept		Rice Conjee	htc:0334	Hot rice gruel seasoned with salt, locally prepared and issued by the pint in Ceylon prisons. No cross-border trade shown.	high
+amaranth	new_concept		Amaranth Grain	htc:0421	Small seeds of cultivated amaranths, milled for flour or eaten locally in Ceylon. [Macmillan](https://noolaham.net/project/73/7215/7215.html)	high
+hardwickia	unsure				The Indian passages distinguish kolaon timber and Hardwickia balsam. A Ceylon stock or import entry specifying wood or oleoresin would settle the mapping.	medium
+eriophorum	unsure				The rope and paper material is Indian bhabur grass under historical botanical names. A Ceylon purchase or fibre-production record would establish island use.	medium
+pogostemon	new_concept		Patchouli Oil	htc:0186	Aromatic oil distilled from Pogostemon foliage. A Ceylon low-country plantation reported an acre under patchouli. [Ferguson’s Ceylon Directory, 1893](https://www.historyofceylontea.com/ceylon-publications/fergusons-directory/1893-fergusons-ceylon-directory/pdf/resources/1893-fergusons-ceylon-directory.pdf)	high
+pyroligneous	new_concept		Pyroligneous Acid	htc:1692	Crude acidic distillate of wood or coconut shells, used as a rubber coagulant and distinguished from purified acetic acid in excise schedules.	high
+afzelia	unsure				The priced wood is Malayan merbau, identified as Afzelia palembanica. A Ceylon timber order or import under either name would establish island trade.	medium
+salicylic	new_concept		Salicylic Acid	htc:0506	Chemical imported from Britain by weight and tested as a disinfectant for rubber latex.	high
+pecan	unsure				The nut trade described is North American. An island grocer’s list, customs entry or fruiting record would establish period supply in Ceylon.	high
+surkhi	new_concept		Surkhi	htc:0540	Ground burnt clay or brick sold by Indian mills as a mortar ingredient and specified in tea-factory construction literature. Island manufacture is unverified.	medium
+terrazzo	new_concept		Terrazzo	htc:0806	Flooring of stone chips set in cement, supplied locally as tiles by a Colombo manufacturer. Ferguson’s Ceylon Directory, 1946, Terrazzo Tile Works.	high
+arsenopyrite	unsure				The mineral occurs among other sulphides, sometimes in deposits of unproved value. A mine return showing recovery or sale as ore would settle it.	high
+cryptocarya	new_concept		Tawenna Timber	htc:0216	Ceylon timber entered as tawenna and identified in the cited Blue Book as Cryptocarya membranacea. Other schedules assign tawenna to different trees.	medium
+nipah	unsure				Nipah leaves supplied Malayan thatch and alkali. The palm also grew in Ceylon. A local thatcher’s account or leaf sale would establish island use.	medium
+beryllium	unsure				Euclase and beryl occur in mineral reports. Evidence of Ceylon ore sold specifically for beryllium recovery, or of metal imports, would settle it.	high
+butadiene	unsure				The rubber reports describe butadiene as an industrial feedstock overseas. A Ceylon factory purchase or import of the monomer would establish island trade.	high
+paulins	new_concept		Tarpaulins	htc:0087	Waterproof canvas covers supplied ready-made or to order, advertised as paulins alongside canvas in Ceylon directories.	high
+echinocarpa	new_concept		Madol Oil	htc:0124	Seed fat of Garcinia echinocarpa examined as madol oil by Child and Nathanael, Tropical Agriculturist (Ceylon), 1941, pp. 78–81.	high
+dyera	new_concept		Jelutong	htc:0220	Rubber-like latex of Dyera costulata, shipped from Southeast Asia for chewing gum and reported as a sample in Ceylon planting literature.	medium
+absinthe	unsure				French manufacturers and an overseas drinks tariff establish the liquor. A Ceylon wine merchant’s list would distinguish local trade from references to wormwood.	medium
+scrobiculatum	new_concept		Kodo Millet	htc:1068	Grain of Paspalum scrobiculatum, cultivated as varaku among Ceylon’s dry grains and priced by the bushel.	high
+ventilago	merge_with	vempadam			The rated bark from Ventilago maderaspatana appears as yaccadawel or vempadampattai in the forest schedule.	high
+catjang	merge_with	cowpea			Vigna catjang is explicitly called cowpea in the green-manuring passage.	high
+endive	new_concept		Endive	htc:0085	Leafy salad vegetable grown in beds and named among perishables carried at the owner’s risk on Ceylon railways.	high
+cowpeas	merge_with	cowpea			Plural in a seed merchant’s advertisement for green-manuring crops.	high
+carnauba	unsure				Brazilian wax was sold internationally. Ceylon plantings reportedly yielded no recoverable wax. A period island wax invoice would settle imports. [Pan American Union, 1939](https://upload.wikimedia.org/wikipedia/commons/2/28/Bulletin_Of_The_Pan_American_Union_1939-01-_Vol_73_Iss_1_%28IA_sim_bulletin-of-the-pan-american-union_1939-01_73_1%29.pdf)	high
+cybium	merge_with	seir			The catch account calls Cybium guttatum seir fish. Apply only in that context because the same list identifies other Cybium species.	high
+agallochum	new_concept		Eaglewood	htc:0070	Fragrant resinous wood traded as agar or aloeswood for incense and medicinal use, historically attributed to several Asian trees.	medium
+osmium	unsure				The freight listing and Ontario recovery account identify a metal. An island metal shipment or dealer’s entry would establish Ceylon trade.	medium
+velam	new_concept		Velam Bark	htc:0041	Bark of Acacia leucophloea used locally for tanning and dyeing and exported to Indian arrack distillers.	high
+iroko	unsure				The sleeper contracts concern Nigerian forests. A Ceylon timber import or works contract naming iroko would establish an island market.	high
+moong	new_concept		Green Gram	htc:0925	Pulse sold as moong dal and identified in the dry-pea classification as green gram, Phaseolus aureus.	high
+pumelo	merge_with	pomelo			Alternative spelling of pomelo, expressly equated with shaddock and Citrus decumana.	high
+saccharin	new_concept		Saccharin	htc:0506	Manufactured sweetener used in place of sugar and separately listed with mixtures containing it in trade schedules.	high
+papaine	new_concept		Papain	htc:0122	Digestive enzyme obtained from papaw latex and exported from Ceylon by produce merchants under the spelling papaine.	high
+quinces	new_concept		Quince	htc:0402	Fresh fruit of Cydonia vulgaris, named among fruits subject to fumigation in the Ceylon Government Gazette, 1903.	high
+carota	new_concept		Carrot	htc:0085	Edible root of Daucus carota, cultivated in gardens and priced by the dozen. The existing Carrot Seed entry covers sowing material.	high
+ruthenium	unsure				A freight rate identifies the metal as cargo. A Ceylon consignment or dealer’s return would establish that it entered the island’s trade.	medium
+podophyllum	unsure				Indian Podophyllum emodi rhizomes fetched a price per hundredweight. A Ceylon dispensary purchase would establish local supply of this drug.	medium
+ulundu	new_concept		Black Gram	htc:0925	Dry pulse called ulundu or ulunthu, grown in Ceylon, retailed by the seer and issued when dholl was unavailable.	high
+imphee	unsure				Imphee is sweet sorghum grown for syrup, fodder or grain. An identifiable Ceylon trial or estate harvest would distinguish island cultivation from Indian reports.	medium
+catiang	merge_with	cowpea			Vigna catiang is explicitly identified as cowpea in the crop and pest lists.	high
+rexine	not_a_commodity				Trade name for imitation leathercloth used by binders.	high
+glam	unsure				Bornean Melaleuca bark was used for roofing and caulking, and the wood for piles. An island supply record should identify which product reached Ceylon.	medium
+talan	new_concept		Talan Timber	htc:0216	Wood of Litsea gardneri, entered in the Crown timber royalty schedule under the Sinhala name talan.	high
+phenyle	new_concept		Phenyle Disinfectant	htc:0506	Prepared disinfectant sold as phenyle, distributed during cattle disease outbreaks and diluted as a wash for nursery plants.	high
+durians	new_concept		Durian	htc:0402	Orchard fruit recorded with coconuts, rubber and mangosteens on a Veyangoda estate.	high
+xylia	unsure				The wood is Burmese pyinkado, and a separate passage tests its bark. A Ceylon timber shipment or bark purchase would distinguish the island product.	medium
+alunite	new_concept		Alunite	htc:1905	Alum-bearing mineral produced by the ton in New South Wales and separately named in a Ceylon Gazette chemical schedule.	medium
+silicofluoride	new_concept		Sodium Silicofluoride	htc:0506	Chemical tested as a coagulant for rubber latex and applied in solution to cement surfaces.	high
+talapat	new_concept		Talipot Leaf Parasol	htc:0087	Section of talipot leaf carried as a sunshade for a Kandyan official. Local service use is attested. [D’Oyly’s Diary, glossary](https://www.defence.lk/upload/ebooks/Diary%20of%20Mr.%20John%20D%27Oyly.pdf)	high
+phonographs	new_concept		Phonographs and Gramophones	htc:0366	Machines for reproducing recorded sound, reported in trade returns alongside separately counted records.	high
+pehimbiya	new_concept		Pehimbiya Timber	htc:0216	Wood of Filicium decipiens, named and priced in the Ceylon timber schedule.	high
+sissu	variant_of_existing	htc:doc_blackwood			The worked wood is explicitly Dalbergia latifolia, the Malabar rosewood in the Blackwood entry. Forest references alone could denote D. sissoo.	high
+andalusite	new_concept		Andalusite	htc:1034	Mineral recorded near Hatton and included among Ceylon gemstones. The passages do not establish commercial output. [Willis, Ceylon handbook](https://upload.wikimedia.org/wikipedia/commons/5/55/Ceylon%2C_a_handbook_for_the_resident_and_the_traveller_%28IA_ceylonhandbookfo00will%29.pdf)	medium
+jujube	new_concept		Jujube	htc:0402	Small fruit of Ziziphus, recorded as masan or ilantai and eaten locally in Ceylon. Macmillan, Handbook of Tropical Gardening, “Jujube.”	high
+absus	unsure				Cassia absus grew in Ceylon, and its seeds were Indian bazaar drugs. An island prescription or purchase naming the seeds would establish local use. [Pharmacopoeia of India](https://upload.wikimedia.org/wikipedia/commons/2/28/Pharmacopoeia_of_India_%28IA_pharmacopoeiaofi00wariuoft%29.pdf)	medium
+solignum	not_a_commodity				Proprietary wood preservative. The directory identifies the manufacturer, and the estate text lists it alongside a competing preparation.	high
+makal	new_concept		Makulu Timber	htc:0216	Wood of Hydnocarpus venenata, entered as makulu or makal in the timber royalty schedule. Ferguson’s Ceylon Directory, 1920, p. 57.	high
+gourami	new_concept		Gourami	htc:0324	Freshwater food fish sent alive from Madras to Colombo for pond stocking. [Tropical Agriculturist, December 1890](https://www.tamildigitallibrary.in/admin/assets/periodicals/TVA_PRL_0036049/TVA_PRL_0036049_The_Tropical_Agriculturist_Vol_10_no_6_1890.pdf)	high
+abroma	unsure				Abroma augusta yielded cordage fibre abroad. The extracts identify a plant and a business name. A Ceylon retting trial or fibre sale would establish production. [Macmillan](https://noolaham.net/project/73/7215/7215.html)	medium
+aegle	new_concept		Bael Fruit	htc:0402	Fruit of Aegle marmelos, called beli in Sinhala and used locally as food and in medicinal preparations. [Macmillan](https://noolaham.net/project/73/7215/7215.html)	high
+rennet	unsure				The passages establish manufacture and use of rennet for cheese-making abroad. A Ceylon dairy’s purchase or local customs entry would establish island supply.	medium
+pepsin	new_concept		Pepsin	htc:0122	Animal digestive enzyme distinguished from papain. Ferguson’s Ceylon Directory, 1944, lists pepsin among a merchant’s exports.	high
+pairu	variant_of_existing	htc:0006			Explicit Tamil equivalent of Pisum sativum in the gardening passage. The Gazette bushel price alone cannot identify the pulse to species.	medium
+egle	merge_with	aegle			Transcription or spelling of Ægle in Ægle marmelos. The passage identifies beli fruit, distinct from Feronia wood apple.	high
+eriobotrya	new_concept		Loquat	htc:0402	Small, apricot-coloured fruit of Eriobotrya japonica. The market account calls it bibo, a name recorded outside Ceylon.	high
+mangostana	merge_with	mangosteens			Garcinia mangostana is explicitly identified as mangosteen in the Ceylon fruit-pest account.	high
+ulunthu	merge_with	ulundu			Spelling used for the black-gram crop in harvest and price returns, where payaru appears separately.	high
+amaranthus	new_concept		Amaranth Greens	htc:0085	Tender leaves and shoots of tampala amaranths cooked locally in curries. Several species supplied greens, while other varieties were grown for grain. [Macmillan](https://noolaham.net/project/73/7215/7215.html)	high
+teff	new_concept		Teff	htc:0421	Abyssinian bread grain raised experimentally at Hakgala from Kew seed and harvested in July. Trimen’s report in Ferguson’s Ceylon Directory, 1887–88.	high
+leeks	new_concept		Leek	htc:0085	Fresh garden vegetable priced alongside carrots, turnips and cabbages in the Planting Directory of India and Ceylon, 1878.	high
+psoraloides	merge_with	cyamopsis			The pulse list explicitly equates Cyamopsis psoraloides with cluster bean or guar.	high
+binkohomba	new_concept		Binkohomba	htc:0122	Medicinal forest herb Munronia pumila, whose leaves were assessed by the pingo load and whose collection rights were tendered.	high
+raggi	merge_with	kurahan			The district account explicitly equates the grain with kurukkan. The diplomatic signatory is a surname.	high
+vempadam	new_concept		Vempadam Bark	htc:0041	Bark of Ventilago maderaspatana assessed by the hundredweight and collected under purchased rights in Ceylon’s Eastern Circle.	high
+jaggory	merge_with	jagery			Spelling of jaggery in the sugar-making account and in Ceylon produce returns.	high
+keppitiya	variant_of_existing	htc:0983			In the lacquer passage, keppitiya resin is lac collected on Croton aromaticus. The Blue Book separately rates the leaves. [Flowering Plants of Travancore](https://tamildigitallibrary.in/assets/docs/uploads/primary_files/book/TVA_BOK_0046442/TVA_BOK_0046442_Flowering_plants_of_Travancore.pdf)	high
+fluor	merge_with	fluorite			Short form in “fluor and mica” and first element of fluor-spar. The medical phrase fluor albus has a different meaning.	high
+ganjah	new_concept		Ganja	htc:0122	Dried flowering hemp sold by the seer with its natural resin retained, distinguished from separated hashish in Ceylon’s drug controls.	high
+soursop	new_concept		Soursop	htc:0402	Fruit of Annona muricata, called katu-anoda in Sinhala and listed separately from custard apple among edible fruits.	high
+soorkey	merge_with	surkhi			Spelling used by brick and tile manufacturers for the same ground burnt-brick mortar ingredient.	high
+osmiridium	unsure				The natural alloy was recovered in Tasmania. A Ceylon mine return, import or sale identifying osmiridium would establish island trade.	high
+avaram	new_concept		Avaram Bark	htc:0041	Tannin-bearing bark of Cassia auriculata collected under forest rights in Mullaitivu and used to make tanning extract.	high
+sabadilla	unsure				The seeds were sold as a drug in India and tested as an insecticide abroad. A Ceylon druggist’s or planter’s order would establish local supply.	medium
+kurrakan	merge_with	kurahan			Spelling of the dry grain listed with Ratnapura produce.	high
+ponnavaram	merge_with	avaram			Tamil name for the same Cassia auriculata bark, paired with ranawara in the Blue Book.	high
+quinetum	new_concept		Quinetum	htc:0122	Mixed cinchona alkaloid preparation manufactured and distributed as a febrifuge, distinguished in period reports from purified quinine.	high
+jackwood	new_concept		Jak Wood	htc:0169	Timber of the jak tree used in Ceylon for furniture, doors, windows and floor joists, and measured for freight by volume.	high
+fluorite	new_concept		Fluorspar	htc:1905	Calcium fluoride mineral mined as fluorspar and named in Ceylon’s wartime export-control schedule. [Ceylon Government Gazette, 20 March 1942](https://diglib.natlib.lk/bitstream/handle/123456789/28297/049_1942-JANUARY-JUNE_8889_I_E.pdf?isAllowed=y&sequence=1)	high
+yavaranai	merge_with	wewarana			Tamil name paired with wewarana in the timber schedule and independently recorded in a depot account for six logs.	high
+babassu	unsure				The kernels are Brazilian oil nuts. An island oil-mill purchase, planting return or import entry would establish a Ceylon commodity sense.	high
+berseem	new_concept		Berseem Seed	htc:0241	Seed of Egyptian fodder clover, Trifolium alexandrinum, introduced for unsuccessful trials at several Ceylon elevations. Macmillan, Tropical Planting and Gardening, “Berseem.”	medium
+cowpea	new_concept		Cowpea	htc:0925	Pulse recorded as Vigna sinensis or Vigna catiang, grown in Ceylon trials and sold as seed for fodder and green manure.	high
+kududawula	new_concept		Kududawula Timber	htc:0216	Scheduled wood of Litsea zeylanica, called kududawula or dawul-kurundu and priced alongside other island timbers.	high
+kunkur	new_concept		Kankar	htc:0857	Nodular limestone ground for use on soil, discussed as kunkur in the Ceylon Common Place Book for 1859.	medium
+kimkhab	variant_of_existing	htc:1435			Indian figured silk brocade woven with gold or silver thread, a specific fabric within the brocaded-silk heading.	high
+raggy	merge_with	kurahan			Ragi in the crop-acreage and sowing accounts. The descriptive use for precipitated rubber is unrelated.	high
+coracan	merge_with	kurahan			Knox’s spelling for the Ceylon food grain. Simmonds, Commercial Dictionary, 1892, identifies corakan with Eleusine coracana.	high
+stizolobium	unsure				The exported crop is the Mauritius bean. The Bentota flora names a different species. A Ceylon seed sale or planting of S. aterrimum would settle it.	medium
+kurahan	new_concept		Finger Millet	htc:1068	Grain of Eleusine coracana, called kurahan, kurakkan or ragi, grown in Ceylon chena clearings and priced by the bushel.	high
+appas	new_concept		Hoppers	htc:0251	Locally made flour cakes called appas, sold at Matale and issued by number in hospital diets. No overseas trade shown.	high
+attaps	new_concept		Attaps	htc:1368	Palm-leaf roofing panels made in Borneo and Malaya and assessed for export. An earlier Ceylon account records the form atap. [Hobson-Jobson, “Atap”](https://www.gutenberg.org/files/58529/58529-h/58529-h.htm)	medium
+cherimoyer	new_concept		Cherimoya	htc:0402	Fruit of Annona cherimola grown experimentally at Dimbula from stock distributed by Hakgala. Trimen records locally produced fruit in 1888.	high
+jadeite	unsure				The mine output and exports to China concern Burma. A Ceylon jeweller’s stock list or recorded shipment would establish an island market.	high
+kabook	new_concept		Cabook	htc:0857	Laterite used locally for buildings and roads and assessed by the cartload in Ceylon’s Crown forest schedule.	high
+conessi	new_concept		Conessi Bark	htc:0122	Bark traded as an Indian dysentery drug. The gazetteer’s Indrajow entry identifies the seeds as a separate product from the same historical source tree.	high
+adlay	new_concept		Adlay	htc:0421	Grain of Coix lacryma-jobi, grown at Hikkaduwa and harvested by the bushel in Ceylon trials at Nalanda.	high
+lithopone	new_concept		Lithopone	htc:1589	Zinc sulphide pigment used in paints and rubber, named in Ceylon’s wartime export controls. [Ceylon Government Gazette, 20 March 1942](https://diglib.natlib.lk/bitstream/handle/123456789/28297/049_1942-JANUARY-JUNE_8889_I_E.pdf?isAllowed=y&sequence=1)	high
+dhaincha	new_concept		Dhaincha Seed	htc:0012	Seed of Sesbania aculeata offered to planters for raising a green-manure crop.	high
+cherimolia	merge_with	cherimoyer			Historical spelling in Anona cherimolia, explicitly identified as the cherimoyer fruit grown from Hakgala stock.	high
+canaigre	new_concept		Canaigre Root	htc:0054	Tannin-rich roots of Rumex hymenosepalus imported into Hakgala for trials in 1895. Commercial island production is unconfirmed. [Tropical Agriculturist, 1896](https://www.tamildigitallibrary.in/admin/assets/periodicals/TVA_PRL_0034567/TVA_PRL_0034567_The_Tropical_Agriculturist_Vol_15_no_12_1896.pdf)	high
+hashish	new_concept		Hashish	htc:0122	Separated cannabis resin named with ganja and bhang in Ceylon’s controls on hemp drugs.	high
+kamaranga	new_concept		Carambola	htc:0402	Fruit of Averrhoa carambola, called kamaranga in Sinhala and explicitly cultivated for food in Ceylon.	high
+pachwai	unsure				The excise testimony concerns Indian rice beer on Indian tea gardens. A Ceylon brewing, consumption or excise record would establish island use.	high
+tannias	new_concept		Tannia	htc:0085	Edible aroid corms grown as ground provisions, listed separately from eddoes and yams in Caribbean returns. The gazetteer’s Taro entry specifically describes Colocasia.	medium
+shisham	variant_of_existing	htc:1205			Dalbergia sissoo, the north Indian rosewood carved in the passage. The Malabar blackwood identification under sissu is D. latifolia.	medium
+collu	new_concept		Horse Gram	htc:0925	Pulse grown in dry districts as kollu and bought by the bushel in Ceylon fodder tenders. [Macmillan](https://noolaham.net/project/73/7215/7215.html)	high
+keruing	unsure				The Malayan name covers commercial Dipterocarpus timber and an oleoresin related to Gurjun. A Ceylon invoice specifying wood or oil would resolve the target.	medium
+millila	new_concept		Milla Timber	htc:0216	Ceylon timber sold in specified beam dimensions as millila and scheduled as milla. Ferguson’s Ceylon Directory, 1920, p. 55.	high
+cajans	new_concept		Cadjans	htc:1368	Plaited coconut-leaf panels for Ceylon walls, doors and roofs, recorded in packages in Blue Book trade with British India.	high
+voandzeia	unsure				The Bambara groundnut is a distinct pulse. A Ceylon trial or crop return would establish island production beyond overseas reports and an index entry.	medium
+omum	merge_with	ajwain			Name of ajowan used in medicinal preparations and in the manufactured product omum water. Qualified “Khorasani ajwain” names a different drug.	high
+nadunwood	new_concept		Nedun Wood	htc:0169	Ceylon cabinet timber identified in the Blue Book as Pericopsis mooniana and recorded as nadunwood in auction inventories of cupboards, couches and tables.	high
+vacoa	unsure				The bag industry described used screw-pine fibre in Mauritius. A Ceylon invoice for vacoa fibre or sacks would establish island trade.	high
+samai	new_concept		Little Millet	htc:1068	Dry grain reaped alongside kurakkan and thenai. Macmillan identifies samai as Panicum miliare, the little millet cultivated in Ceylon. [Macmillan](https://noolaham.net/project/73/7215/7215.html)	high

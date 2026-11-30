@@ -1,0 +1,27 @@
+{
+ "entries_read": 388265,
+ "skipped": {
+  "surname only or unreadable name": 36419,
+  "lists of people outside Ceylon (Parliament, peerage, India)": 18224
+ },
+ "mentions_used": 333622,
+ "individuals": 137919,
+ "bands": {
+  "probable": 16027,
+  "check: long span or doubled": 951,
+  "firm": 21653,
+  "one volume": 99288
+ },
+ "in_two_or_more_volumes": 38631,
+ "in_five_or_more_volumes": 8655,
+ "entries_in_multi_volume_lines": 217553,
+ "middle_pairs": 99209,
+ "short_forms_left_apart": 52,
+ "check": {
+  "known_people_pairs": 35,
+  "both_found_in_entries": 35,
+  "joined_by_method": 31
+ },
+ "doubled_in_alphabetical_list": 951,
+ "threshold": 3.0
+}
