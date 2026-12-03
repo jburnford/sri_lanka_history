@@ -126,3 +126,10 @@ Articles are ranked by their largest absolute measure discrepancy. Quantities an
 ```
 
 Verification checks the requested header, literal source-number provenance for every normalized figure, country labels, resolved units, block continuity and selected 1925 regressions. Arithmetic verification remains limited to the supplied OCR.
+## 1901-1906 ledgers (added 3 December 2026)
+
+`trade_1880_1906.tsv.gz` (despite its name, 1901-1906 only) is read by `read_trade_old.py`, repaired in three rounds
+by Codex from scan-check verdicts (`jobs/trade_1901_1906_work/`). The fourth independent scan check found 256 of
+270 sampled rows right; four had a wrong figure or country. It is linked into `observations.tsv.gz`. Rows the
+reader could not place safely are in `trade_1880_1906_skipped.tsv`, and they leave some articles incomplete: use
+the `article_check` column of `observations.tsv.gz` before adding an article up. The 1880-1900 file is not linked.

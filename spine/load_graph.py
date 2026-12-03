@@ -116,7 +116,7 @@ def main():
                   CREATE (o:Observation {id:r.id, kind:r.kind, year_volume:r.year_volume, year_data:r.year_data, period_as_printed:r.period_as_printed,
                           area_as_printed:r.area_as_printed, parent_as_printed:r.parent_as_printed, measure_as_printed:r.measure_as_printed,
                           unit_as_printed:r.unit_as_printed, article_unit_as_printed:r.article_unit_as_printed,
-                          value_as_printed:r.value_as_printed, value:r.value, note:r.note})-[:PRINTED_IN]->(t)
+                          value_as_printed:r.value_as_printed, value:r.value, note:r.note, article_check:r.article_check})-[:PRINTED_IN]->(t)
                   WITH o, r
                   CALL (o, r) { WITH o, r WHERE r.area_key IS NOT NULL MATCH (n:Name {id:'PLACE:' + r.area_key}) CREATE (o)-[:ABOUT_PLACE {relation:r.area_relation}]->(n) }
                   CALL (o, r) { WITH o, r WHERE r.measure_key IS NOT NULL MATCH (n:Name {id:r.measure_type + ':' + r.measure_key}) CREATE (o)-[:MEASURES {relation:r.measure_relation}]->(n) }""", batch=5000, conv=conv)

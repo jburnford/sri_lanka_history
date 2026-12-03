@@ -58,7 +58,14 @@ page images by readers who had not seen the extraction.
     A fourth scan check of that repair (`scan_check4_*`, finished 3 Dec) found 256 of 270 rows right: 130 of 135
     for 1904–1906 and 126 of 135 for 1901–1903. Four rows had a wrong figure or country (two OCR digit slips, one
     heading read as a country, one figure beside a country name blanked in the scan); the other ten were label or
-    group faults. All 61 tea and cinnamon export rows were right. Still not loaded.
+    group faults. All 61 tea and cinnamon export rows were right. 
+    **Loaded on 3 Dec 2026** (69,024 country figures, 1901–1906; the graph now has 503,997 observations).
+    Loading showed what a scan check of emitted rows cannot: rows the reader withheld leave some articles short.
+    Tea exports are the worst case: the United Kingdom row is withheld in 1901, 1902 and 1905, so those years add
+    to 22–47 million lb against printed totals near 145–150 million. Every trade figure (1901–1928) therefore now
+    carries `article_check`: "adds up" (71% of 1901–1906 figures, 73% of 1907–1928), "countries add to X, printed
+    total Y" (14% and 12%), or "no printed total read: completeness unknown" (15% each). Add up only the first
+    kind. Tea exports 1904–1907 are all of the third kind; the 1907 tea figures add to more than the true total.
     1880–1900 (Codex): `extracted/trade_1880_1900.tsv.gz`, 95,312 figures, but only 1,288 of 2,760 articles agree
     with their printed totals. Neither file is in the linker's `ACCEPTED` list.
 - **Organisation names (proposal, not loaded).** `grounding/org_job/`: Codex Sol grouped the 2,265 most frequent

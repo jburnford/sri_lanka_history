@@ -7,7 +7,8 @@ unit_as_printed is the unit of the figure itself (Rs. for a value); article_unit
 a trade article, which applies to its quantities. period_as_printed is the period the figure covers as the source
 gives it ("1910-11", "6 months ended 1910-06"); year_data is only its end year. area_relation and measure_relation
 say how the printed label stands to the name it is linked to: only "exact" links should be added into a total for
-that place or commodity.
+that place or commodity. article_check says, for a trade article, whether its country rows add to its printed total: "adds up",
+"countries add to X, printed total Y", or "no printed total read: completeness unknown". Add up only the first kind.
 """
 import collections, csv, gzip, re, sys
 from pathlib import Path
@@ -74,11 +75,27 @@ def main():
     period = {r["table_id"]: r for r in csv.DictReader(open(BB / "extracted/trade_periods.tsv"), delimiter="\t")} \
         if (BB / "extracted/trade_periods.tsv").exists() else {}
     # the article-by-country ledgers: 1907-1928 (jobs/trade_work), 1901-1906 (read_trade_old.py), 1880-1900 (Codex job)
-    # Only ledgers that have passed a check against the page images are linked. The 1901-1906 file
-    # (read_trade_old.py) and the 1880-1900 file (Codex job) are not yet in that state: add them here when they are.
-    ACCEPTED = ["trade.tsv.gz"]
+    # Only ledgers that have passed a check against the page images are linked. The 1901-1906 file (named
+    # trade_1880_1906 but holding 1901-1906 only) was accepted on 3 Dec 2026 after its fourth scan check (256 of 270
+    # sampled rows right; rows whose note says "heading uncertain" are the weak ones). The 1880-1900 file is not accepted.
+    ACCEPTED = ["trade.tsv.gz", "trade_1880_1906.tsv.gz"]
+    # Articles whose country rows do not add to the printed article total (the readers' own checks files, which list
+    # only the disagreements). Such an article is incomplete or has a misread figure: its rows stay, flagged, so a
+    # query that adds up an article can leave it out or use the printed total instead.
+    def check_of(k, has_total):
+        return short.get(k) or ("adds up" if k in has_total else "no printed total read: completeness unknown")
+    def norm_art(a): return key(re.sub(r"[—\-:]+$", "", a))
+    short = {}
+    for f in ("trade_checks.tsv", "trade_1880_1906_checks.tsv"):
+        if not (BB / "extracted" / f).exists(): continue
+        for c in csv.DictReader(open(BB / "extracted" / f, newline=""), delimiter="\t"):
+            tot = c.get("printed_total") or c.get("total_as_printed") or ""
+            short[(c["year_volume"], c["flow"], norm_art(c["article_as_printed"]), c["measure"])] = \
+                f"countries add to {c['country_sum']}, printed total {tot}" + (f"; {c['skipped_rows_in_article']} rows withheld" if c.get("skipped_rows_in_article") not in ("", "0", None) else "")
     for p in [BB / "extracted" / f for f in ACCEPTED]:
         if not p.exists(): continue
+        has_total = {(r["year_volume"], r["flow"], norm_art(r["article_as_printed"]), r["measure"])
+                     for r in csv.DictReader(gzip.open(p, "rt", newline=""), delimiter="\t") if r.get("row_kind") == "article_total" and re.search(r"\d", r["value_as_printed"])}
         for r in csv.DictReader(gzip.open(p, "rt", newline=""), delimiter="\t"):
             if r.get("row_kind") != "country": continue
             at, ak, ar = find_country(r["country_as_printed"])
@@ -103,7 +120,8 @@ def main():
                     note += "; period caption not read: the calendar year of the volume is assumed"
             money = r["measure"].startswith("value")          # the value columns are headed Rs.; the unit printed beside the article is for its quantities
             out.append((oid(r["table_id"], "t"), r["table_id"], "trade:" + r["flow"] + ":" + r["measure"], r["year_volume"], yd, per, r["country_as_printed"], r["country_group_as_printed"],
-                        art, "Rs." if money else r["unit_as_printed"], r["unit_as_printed"], r["value_as_printed"], r["value"], note, ak, ar, mt, mk, mr))
+                        art, "Rs." if money else r["unit_as_printed"], r["unit_as_printed"], r["value_as_printed"], r["value"], note, ak, ar, mt, mk, mr,
+                        check_of((r["year_volume"], r["flow"], norm_art(r["article_as_printed"]), r["measure"]), has_total)))
     # value of trade with each country by class, 1922-1938 (extract_trade_summary.py): country rows only
     p = BB / "extracted/trade_by_country_class.tsv"
     if p.exists():
@@ -132,7 +150,7 @@ def main():
             out.append((f"sv:{r['series']}:{r['data_year']}", w[0], "series:" + r["series"], w[1][:4], r["data_year"][:4], r["data_year"], "Ceylon", "", w[2], "", "", w[3], r["value"], note, ak, ar, "", "", ""))
     with gzip.open(BB / "observations.tsv.gz", "wt", newline="") as fh:
         w = csv.writer(fh, delimiter="\t"); w.writerow(["id", "table", "kind", "year_volume", "year_data", "period_as_printed", "area_as_printed", "parent_as_printed", "measure_as_printed", "unit_as_printed",
-                    "article_unit_as_printed", "value_as_printed", "value", "note", "area_key", "area_relation", "measure_type", "measure_key", "measure_relation"]); w.writerows(out)
+                    "article_unit_as_printed", "value_as_printed", "value", "note", "area_key", "area_relation", "measure_type", "measure_key", "measure_relation", "article_check"]); w.writerows(out)
     with open(BB / "observation_labels_unlinked.tsv", "w", newline="") as fh:
         w = csv.writer(fh, delimiter="\t"); w.writerow(["role", "label_as_printed", "rows"])
         for (role, lab), c in miss.most_common(): w.writerow([role, lab, c])
