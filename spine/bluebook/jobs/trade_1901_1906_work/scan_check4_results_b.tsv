@@ -89,3 +89,48 @@ sample_number	table_id	pdf_page	article_as_printed	country_as_printed	measure	va
 223	bb1905:p728:t1	728	Timber, worked— Other	British India	value_ceylon_produce_rs	13627	yes	yes	yes	yes	yes	yes	ok	
 224	bb1905:p728:t1	728	Stones, worked		quantity_ceylon_produce	122	yes	yes	yes	yes	yes	yes	ok	
 225	bb1905:p731:t1	731	Yarn and Twist— Dyed	United Kingdom	quantity_home_consumption	56	yes	yes	yes	yes	yes	yes	ok	
+226	bb1906:p657:t1	657	Fruit, fresh— Apples	France	quantity_home_consumption	3	yes	yes	yes	yes	yes	yes	ok	
+227	bb1906:p657:t1	657	Fruit, preserved— Dates	France	quantity_total	—	yes	yes	yes	yes	yes	yes	ok	
+228	bb1906:p658:t1	658	Fruit, preserved— Other	Straits Settlements	value_total_rs	3234	yes	yes	yes	yes	yes	yes	ok	
+229	bb1906:p661:t1	661	Sago in bulk	Russia in Europe	value_total_rs	40	yes	yes	yes	yes	yes	yes	ok	
+230	bb1906:p661:t1	661	Potatoes	United Kingdom	quantity_home_consumption	1075	yes	yes	yes	yes	yes	yes	ok	
+231	bb1906:p664:t1	664	Wines, still— Claret— In wood	United Kingdom	value_total_rs	75	yes	yes	yes	yes	yes	yes	ok	
+232	bb1906:p667:t1	667	Tobacco, manufactured— Other	China	quantity_total	70	yes	yes	yes	yes	yes	yes	ok	
+233	bb1906:p670:t1	670	Laë	British India	quantity_home_consumption	—	yes	yes	yes	yes	yes	yes	ok	ok: printed 'Lac'
+234	bb1906:p672:t1	672	Plants and Roots	Straits Settlements	quantity_home_consumption	1	yes	yes	yes	yes	yes	yes	ok	
+235	bb1906:p675:t1	675	Piece Goods— Printed	Japan	quantity_total	2480	yes	yes	yes	yes	yes	yes	ok	
+236	bb1906:p676:t1	676	Thread	British India	quantity_total	24	yes	yes	yes	yes	yes	yes	ok	
+237	bb1906:p681:t1	681	& Steel— Nails and Rivets	Belgium	quantity_total	3825	yes	yes	no	yes	yes	yes	wrong	figure 3825 (Belgium, total quantities, cwt.) is right; printed heading is 'Iron & Steel—' with sub-line 'Nails and Rivets' - the label has lost 'Iron'
+238	bb1906:p682:t1	682	Steel Ware	U. S. of America	value_total_rs	2945	no	yes	yes	no	yes	yes	wrong	Steel Ware block, country names partly blanked in the scan: rows are [United Kin]gdom 1343/1343/44202; [British I]ndia 7/7/107; a row whose country name is missing 366/366/2945; '[U. S. of] America' —/—/22. So 2945 belongs to the unnamed country above; U. S. of America value is 22
+239	bb1906:p684:t1	684	Boats	British India	quantity_home_consumption	40	yes	yes	yes	yes	yes	yes	ok	
+240	bb1906:p686:t1	686	Casks and Shooks	India (exc. British)	value_total_rs	300	yes	yes	yes	yes	yes	yes	ok	
+241	bb1906:p690:t1	690	Haberdashery	Russia in Europe	value_total_rs	172	yes	yes	yes	yes	yes	yes	ok	
+242	bb1906:p697:t1	697	Oil— Other	India (exc. British)	value_total_rs	3164	yes	yes	yes	yes	yes	yes	ok	
+243	bb1906:p707:t1	707	Coconut— Desiccated	New Zealand	quantity_total	2377	yes	yes	yes	yes	yes	yes	ok	
+244	bb1906:p709:t1	709	Fish, Cured and Salted	British India	quantity_ceylon_produce	1417	yes	yes	yes	yes	yes	yes	ok	
+245	bb1906:p710:t1	710	Spices— Cinnamon, Plantation	Belgium	quantity_other_produce	—	yes	yes	yes	yes	yes	yes	ok	
+246	bb1906:p710:t1	710	Spices— Cinnamon, Plantation	Other For. Coun. in America	quantity_ceylon_produce	2949	yes	yes	yes	yes	yes	yes	ok	
+247	bb1906:p710:t1	710	Spices— Cinnamon, Plantation	Austria	quantity_total	1408	yes	yes	yes	yes	yes	yes	ok	
+248	bb1906:p710:t1	710	Spices— Cardamoms	Norway	quantity_other_produce	—	yes	yes	yes	yes	yes	yes	ok	
+249	bb1906:p710:t1	710	Grain— Other	Other British Possessions in Asia	value_ceylon_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
+250	bb1906:p711:t1	711	Spirits— Whisky	Straits Settlements	value_other_produce_rs	18	yes	yes	yes	yes	yes	yes	ok	ok: heading printed 'Sprits—' (sic) Whisky
+251	bb1906:p712:t1	712	Tea	Maldiv Islands	value_ceylon_produce_rs	1057	yes	yes	yes	yes	yes	yes	ok	
+252	bb1906:p712:t1	712	Tea	British West Indies	value_ceylon_produce_rs	4320	yes	yes	yes	yes	yes	yes	ok	
+253	bb1906:p712:t1	712	Tea	Tasmania	quantity_other_produce	—	yes	yes	yes	yes	yes	yes	ok	ok: Tasmania other-produce quantity is —; note the other-produce column carries a 'Black' sub-label on this page
+254	bb1906:p712:t1	712	gery	India (exc. British)	quantity_total	508	yes	yes	no	yes	yes	yes	wrong	figure 508 (India exc. British, total, cwt.) is right; printed heading is 'Sugar—' with sub-line 'Palm and Jag-/gery' (wrapped) i.e. Sugar— Palm and Jaggery; label 'gery' is only the wrapped tail
+255	bb1906:p713:t1	713	Tea	Other For. Coun. in Australasia	quantity_ceylon_produce	—	yes	yes	yes	yes	yes	yes	ok	
+256	bb1906:p713:t1	713	Tea	Other For. Coun. in Africa	quantity_total	2547	yes	yes	yes	yes	yes	yes	ok	
+257	bb1906:p713:t1	713	Tea	Italy	value_other_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
+258	bb1906:p714:t1	714	Arecanuts	India (exc. British)	quantity_other_produce	—	yes	yes	yes	yes	yes	yes	ok	
+259	bb1906:p717:t1	717	Plants and Roots	Other For. Coun. in Australasia	value_other_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
+260	bb1906:p719:t1	719	Unenumerated	Belgium	value_other_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	ok: class heading on this page prints 'I.—Raw Materials—contd.' (broken II) and only '(3) Other—contd.'
+261	bb1906:p720:t1	720	Apparel, made up	Straits Settlements	value_ceylon_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
+262	bb1906:p720:t1	720	Piece Goods— Bleached	British India	value_ceylon_produce_rs	15850	yes	yes	yes	yes	yes	yes	ok	
+263	bb1906:p722:t1	722	Tea	Br. India	quantity_other_produce	1240	yes	yes	no	yes	yes	yes	wrong	figure 1240 (Br. India, other-produce quantity, cwt) is right; printed heading is 'Lead—' with sub-line 'Tea Lead', not 'Tea'
+264	bb1906:p725:t1	725	Copra		quantity_other_produce	—	yes	yes	yes	yes	yes	yes	ok	
+265	bb1906:p726:t1	726	Furniture	West Australia	value_total_rs	300	yes	yes	yes	yes	yes	yes	ok	
+266	bb1906:p730:t1	730	Oil— Other	Denmark	value_ceylon_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
+267	bb1906:p732:t1	732	Unenumerated	Germany	quantity_ceylon_produce	2	yes	yes	yes	yes	yes	yes	ok	
+268	bb1906:p734:t1	734	Piece Goods— Gray	United Kingdom	quantity_total	21980	yes	yes	yes	yes	yes	yes	ok	
+269	bb1906:p735:t1	735	Acids— Other	United Kingdom	value_total_rs	1172	yes	yes	yes	yes	yes	yes	ok	
+270	bb1906:p736:t1	736	Explosives— Cartridges		quantity_total	199954	yes	yes	yes	yes	yes	yes	ok	
