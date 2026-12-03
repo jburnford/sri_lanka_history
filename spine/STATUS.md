@@ -55,6 +55,10 @@ page images by readers who had not seen the extraction.
     right, but 109 of 132 for 1901–1903, including two figures on the wrong country and three in the wrong column.
     Tea exports for 1902 are missing. A third repair (`jobs/trade_1901_1906_round3.md`, Codex Sol 6.2) was started
     on the evening of 17 Nov; its output is unreviewed.
+    A fourth scan check of that repair (`scan_check4_*`, finished 3 Dec) found 256 of 270 rows right: 130 of 135
+    for 1904–1906 and 126 of 135 for 1901–1903. Four rows had a wrong figure or country (two OCR digit slips, one
+    heading read as a country, one figure beside a country name blanked in the scan); the other ten were label or
+    group faults. All 61 tea and cinnamon export rows were right. Still not loaded.
     1880–1900 (Codex): `extracted/trade_1880_1900.tsv.gz`, 95,312 figures, but only 1,288 of 2,760 articles agree
     with their printed totals. Neither file is in the linker's `ACCEPTED` list.
 - **Organisation names (proposal, not loaded).** `grounding/org_job/`: Codex Sol grouped the 2,265 most frequent

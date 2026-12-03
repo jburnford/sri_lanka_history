@@ -49,7 +49,7 @@ sample_number	table_id	pdf_page	article_as_printed	country_as_printed	measure	va
 48	bb1902:p605:t1	605	Tobacco, manufactured— Other	New South Wales	value_total_rs	7	yes	yes	yes	yes	yes	yes	ok	
 49	bb1902:p609:t1	609	Coal	Japan	quantity_home_consumption	—	yes	yes	yes	yes	yes	yes	ok	
 50	bb1902:p612:t1	612	Apparel, made up	Holland	quantity_home_consumption	6	yes	yes	yes	yes	yes	yes	ok	
-51	bb1902:p617:t1	617	Unenumerated	British India	value_total_rs	4746	yes	yes	yes	yes	yes	yes	ok	
+51	bb1902:p617:t1	617	Unenumerated	British India	value_total_rs	4746	yes	yes	yes	yes	yes	no	wrong	"Figure 4746 is right, but the page headings are ""III.—Manufactured Articles—contd. / (f) Of Mixed Materials—contd. / (1) Textile—contd."" (printed in that order). The group should be (1) Textile (f) Of Mixed Materials; ""(i) Textile"" is not printed (it is the ""(1) Textile—contd."" line read a second time). Unenumerated is set slightly further left than Carpets/Piece Goods/Other, so it may be a group-level Textile line rather than part of (f)."
 52	bb1902:p618:t1	618	Brass— Brass Ware	U. S. of America	value_total_rs	162	yes	yes	yes	yes	yes	yes	ok	
 53	bb1902:p618:t1	618	Hardware	Italy	value_total_rs	34	yes	yes	yes	yes	yes	yes	ok	
 54	bb1902:p619:t1	619	Lead— Tea Lead	United Kingdom	value_total_rs	1130877	yes	yes	yes	yes	yes	yes	ok	
@@ -63,23 +63,23 @@ sample_number	table_id	pdf_page	article_as_printed	country_as_printed	measure	va
 62	bb1902:p636:t1	636	Paper— Other— Free	United Kingdom	quantity_home_consumption	1289	yes	yes	yes	yes	yes	yes	ok	
 63	bb1902:p638:t1	638	Soap— Bar	U. S. of America	quantity_total	44	yes	yes	yes	yes	yes	yes	ok	
 64	bb1902:p641:t1	641	Unenumerated— Dutiable	China	value_total_rs	2800	no	yes	yes	yes	yes	yes	wrong	Unenumerated— Dutiable (contd.), China, Value of Total Imports is printed 2300 (last digit faint), not 2800.
-65	bb1902:p645:t1	645	Cacao	Victoria	quantity_other_produce	—	yes	yes	yes	yes	yes	yes	ok	
-66	bb1902:p645:t1	645	Bêche-de-mer	China	quantity_other_produce	—	yes	yes	yes	yes	yes	yes	ok	
-67	bb1902:p646:t1	646	Cocoanut— Fresh	British India	value_total_rs	5725	yes	yes	yes	yes	yes	yes	ok	
-68	bb1902:p647:t1	647	Grain— Rice	United Kingdom	quantity_other_produce	24	yes	yes	yes	yes	yes	yes	ok	
-69	bb1902:p648:t1	648	Spices— Cinnamon, Plantation	Other For. Coun. in Africa	quantity_ceylon_produce	—	yes	yes	yes	yes	yes	yes	ok	
-70	bb1902:p648:t1	648	Spices— Cinnamon, Plantation	Germany	value_total_rs	817599	yes	yes	yes	yes	yes	yes	ok	
+65	bb1902:p645:t1	645	Cacao	Victoria	quantity_other_produce	—	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+66	bb1902:p645:t1	645	Bêche-de-mer	China	quantity_other_produce	—	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+67	bb1902:p646:t1	646	Cocoanut— Fresh	British India	value_total_rs	5725	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+68	bb1902:p647:t1	647	Grain— Rice	United Kingdom	quantity_other_produce	24	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+69	bb1902:p648:t1	648	Spices— Cinnamon, Plantation	Other For. Coun. in Africa	quantity_ceylon_produce	—	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+70	bb1902:p648:t1	648	Spices— Cinnamon, Plantation	Germany	value_total_rs	817599	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
 71	bb1902:p648:t1	648	Grain— Ot		quantity_total	477	yes	yes	no	yes	yes	yes	wrong	"Figure 477 is the total of ""Grain— Other"" (heading Grain—contd.; the word Other is printed broken, ""her"" above ""Ot""). The label ""Grain— Ot"" is a truncated reading of Other."
-72	bb1902:p649:t1	649	Spices— Cinnamon, Wild	Germany	value_other_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
-73	bb1902:p649:t1	649	Spirits— Whisky	U. S. of America	value_ceylon_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
-74	bb1902:p650:t1	650	Tea	France	value_other_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
-75	bb1902:p650:t1	650	Tea	Cape Colony	value_ceylon_produce_rs	90426	yes	yes	yes	yes	yes	yes	ok	
-76	bb1902:p650:t1	650	Tea	British Guiana	quantity_total	250	yes	yes	yes	yes	yes	yes	ok	
-77	bb1902:p651:t1	651	Tea	Greece	quantity_ceylon_produce	2582	yes	yes	yes	yes	yes	yes	ok	
-78	bb1902:p651:t1	651	Tea	Java	quantity_total	40	yes	yes	yes	yes	yes	yes	ok	
-79	bb1902:p651:t1	651	Tea	Spain	value_total_rs	385	yes	yes	yes	yes	yes	yes	ok	
-80	bb1902:p651:t1	651	Unenumerated	Russia in Europe	value_ceylon_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
-81	bb1902:p651:t1	651	Unenumerated	Maldiv Islands	quantity_ceylon_produce	29	yes	yes	yes	yes	yes	yes	ok	
+72	bb1902:p649:t1	649	Spices— Cinnamon, Wild	Germany	value_other_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+73	bb1902:p649:t1	649	Spirits— Whisky	U. S. of America	value_ceylon_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+74	bb1902:p650:t1	650	Tea	France	value_other_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+75	bb1902:p650:t1	650	Tea	Cape Colony	value_ceylon_produce_rs	90426	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+76	bb1902:p650:t1	650	Tea	British Guiana	quantity_total	250	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+77	bb1902:p651:t1	651	Tea	Greece	quantity_ceylon_produce	2582	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+78	bb1902:p651:t1	651	Tea	Java	quantity_total	40	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+79	bb1902:p651:t1	651	Tea	Spain	value_total_rs	385	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+80	bb1902:p651:t1	651	Unenumerated	Russia in Europe	value_ceylon_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
+81	bb1902:p651:t1	651	Unenumerated	Maldiv Islands	quantity_ceylon_produce	29	yes	yes	yes	yes	yes	yes	ok	"Note only: class is blank in the row; the page (first exports page, pdf 645) prints the class as a bare ""I.—"" before ""(1) Animals, Living"". Group is right."
 82	bb1902:p652:t1	652	Cotton	China	value_ceylon_produce_rs	1	yes	yes	yes	yes	yes	yes	ok	
 83	bb1902:p653:t1	653	Fibre— Coir	United Kingdom	value_total_rs	362824	yes	yes	yes	yes	yes	yes	ok	
 84	bb1902:p653:t1	653	Cocoanut	United Kingdom	quantity_ceylon_produce	2	yes	yes	no	yes	yes	yes	wrong	"Figure 2 is right (United Kingdom, cwt., produce of the Colony), but the article is printed ""Cocoanut Shells"", not ""Cocoanut""."
@@ -89,3 +89,48 @@ sample_number	table_id	pdf_page	article_as_printed	country_as_printed	measure	va
 88	bb1902:p668:t1	668	Oil— Other		value_total_rs	31800	yes	yes	yes	yes	yes	yes	ok	
 89	bb1902:p669:t1	669	Unenumerated	Manritius	value_other_produce_rs	1150	yes	yes	yes	yes	yes	yes	ok	
 90	bb1902:p670:t1	670	Pearls and Precious Stones	Br. India	value_other_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
+91	bb1903:p623:t1	623	Beer and Ale— In wood		quantity_total	154732	yes	yes	yes	yes	yes	yes	ok	
+92	bb1903:p625:t1	625	Confectionery	Egypt	value_total_rs	13	yes	yes	yes	yes	yes	yes	ok	
+93	bb1903:p630:t1	630	Meat, frozen— Mutton	United Kingdom	value_total_rs	26	yes	yes	yes	yes	yes	yes	ok	
+94	bb1903:p642:t1	642	Plants and Roots	South Australia	value_total_rs	1203	yes	yes	yes	yes	yes	yes	ok	
+95	bb1903:p644:t1	644	Apparel, made up	France	quantity_home_consumption	7	yes	yes	yes	yes	yes	yes	ok	
+96	bb1903:p646:t1	646	Yarn and Twist— Gray	United Kingdom	value_total_rs	—	yes	yes	yes	yes	yes	yes	ok	
+97	bb1903:p648:t1	648	Blankets	British India	quantity_total	106790	yes	yes	yes	yes	yes	yes	ok	
+98	bb1903:p657:t1	657	Chinaware	Hongkong	quantity_total	3	yes	yes	yes	yes	yes	yes	ok	
+99	bb1903:p658:t1	658	Explosives— Caps, Percussion	U. S. of America	quantity_total	3750	yes	yes	yes	yes	yes	yes	ok	
+100	bb1903:p660:t1	660	Haberdashery	India (exc. British)	quantity_total	1	yes	yes	yes	yes	yes	yes	ok	
+101	bb1903:p662:t1	662	Leather Articles— Harness and Saddlery	New South Wales	quantity_total	1	yes	yes	yes	yes	yes	yes	ok	
+102	bb1903:p662:t1	662	Lamps	Japan	quantity_total	5540	yes	yes	yes	yes	yes	yes	ok	
+103	bb1903:p663:t1	663	Machinery— Other— Dutiable	Germany	quantity_home_consumption	11	yes	yes	yes	yes	yes	yes	ok	
+104	bb1903:p664:t1	664	Machinery— Other— Free	U. S. of America	quantity_total	932	yes	yes	yes	yes	yes	yes	ok	
+105	bb1903:p670:t1	670	Soap— Bar	Egypt	quantity_home_consumption	—	yes	yes	yes	yes	yes	yes	ok	
+106	bb1903:p673:t1	673	Unenumerated— Dutiable	Philippine Islands	quantity_total	2	yes	yes	yes	yes	yes	yes	ok	
+107	bb1903:p678:t1	678	Coffee— Arabian— Plantation	Tasmania	quantity_ceylon_produce	20	yes	yes	yes	yes	yes	yes	ok	
+108	bb1903:p680:t1	680	Spices— Cinnamon, Plantation	France	value_total_rs	66175	yes	yes	yes	yes	yes	yes	ok	
+109	bb1903:p680:t1	680	Spices— Cinnamon, Plantation	South Australia	value_ceylon_produce_rs	3729	yes	yes	yes	yes	yes	yes	ok	
+110	bb1903:p680:t1	680	Spices— Cinnamon, Plantation	Br. India	value_other_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
+111	bb1903:p680:t1	680	Spices— Cinnamon, Plantation	Gibraltar	value_other_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
+112	bb1903:p682:t1	682	Tea	Maldiv Islands	quantity_ceylon_produce	1058	yes	yes	yes	yes	yes	yes	ok	
+113	bb1903:p682:t1	682	Tea	British West Indies	quantity_other_produce	—	yes	yes	yes	yes	yes	yes	ok	
+114	bb1903:p682:t1	682	Tea	British East Africa	quantity_other_produce	—	yes	yes	yes	yes	yes	yes	ok	
+115	bb1903:p682:t1	682	Sugar— Palm and Jaggery	British India	value_other_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
+116	bb1903:p683:t1	683	Tea	Mozambique	quantity_total	101360	yes	yes	yes	yes	yes	yes	ok	
+117	bb1903:p683:t1	683	Tea	Holland	quantity_total	14674	yes	yes	yes	yes	yes	yes	ok	
+118	bb1903:p683:t1	683	Unenumerated	Belgium	value_other_produce_rs	100	yes	yes	yes	yes	yes	yes	ok	
+119	bb1903:p684:t1	684	Cotton Kapok	Germany	value_total_rs	2650	yes	yes	yes	yes	yes	yes	ok	
+120	bb1903:p684:t1	684	Croton Seed		quantity_total	508	yes	yes	yes	yes	yes	yes	ok	
+121	bb1903:p686:t1	686	Fibre— Coir	France	value_total_rs	5400	yes	yes	yes	yes	yes	yes	ok	
+122	bb1903:p687:t1	687	Tea	United Kingdom	quantity_total	9	yes	yes	yes	yes	yes	yes	ok	"Note only: the page prints ""Tea"" (cwt.) after ""Rubber"", both slightly indented, with no ""Seeds—"" heading on this or the previous page; the next page opens ""Seeds— Other"". The row matches the print, but these are almost certainly Seeds— Rubber / Seeds— Tea with the heading omitted by the printer (as in 1901)."
+123	bb1903:p688:t1	688	Skins, undressed	Br. India	quantity_ceylon_produce	652	yes	yes	yes	yes	yes	yes	ok	
+124	bb1903:p689:t1	689	Palu		quantity_other_produce	—	yes	yes	yes	yes	yes	yes	ok	
+125	bb1903:p691:t1	691	Woollen— Carpets	Germany	value_total_rs	90	yes	yes	yes	yes	yes	yes	ok	
+126	bb1903:p691:t1	691	Woollen— Flannel	British India	value_other_produce_rs	800	yes	yes	yes	yes	yes	yes	ok	
+127	bb1903:p693:t1	693	Steel Ware	British India	value_other_produce_rs	5314	yes	yes	yes	yes	yes	yes	ok	
+128	bb1903:p694:t1	694	Coir— Matting	Egypt	quantity_other_produce	—	yes	yes	yes	yes	yes	yes	ok	
+129	bb1903:p695:t1	695	Coir— Other	U.S. of America	value_ceylon_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
+130	bb1903:p696:t1	696	Drugs, manu- factured	Belgium	quantity_total	8	yes	yes	yes	yes	yes	yes	ok	
+131	bb1903:p697:t1	697	Haberdashery and Millinery	United Kingdom	value_ceylon_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
+132	bb1903:p697:t1	697	Haberdashery and Millinery	United Kingdom	quantity_other_produce	16	yes	yes	yes	yes	yes	yes	ok	
+133	bb1903:p699:t1	699	Oil— Cinnamon Leaf	United Kingdom	quantity_ceylon_produce	40640	yes	yes	yes	yes	yes	yes	ok	
+134	bb1903:p699:t1	699	Oil— Cocoanut	China	value_ceylon_produce_rs	1555	yes	yes	yes	yes	yes	yes	ok	
+135	bb1903:p702:t1	702	Unenumerated	Java	value_ceylon_produce_rs	—	yes	yes	yes	yes	yes	yes	ok	
