@@ -65,7 +65,15 @@ page images by readers who had not seen the extraction.
     to 22–47 million lb against printed totals near 145–150 million. Every trade figure (1901–1928) therefore now
     carries `article_check`: "adds up" (71% of 1901–1906 figures, 73% of 1907–1928), "countries add to X, printed
     total Y" (14% and 12%), or "no printed total read: completeness unknown" (15% each). Add up only the first
-    kind. Tea exports 1904–1907 are all of the third kind; the 1907 tea figures add to more than the true total.
+    kind.
+    **Tea exports 1901–1906 recovered from the page images, 3 Dec 2026**
+    (`bluebook/page_readings/trade/tea_exports_1901_1906.tsv`, applied by `read_trade_old.py` in place of the OCR
+    for that block): all 346 country rows and the six total rows. The OCR was mostly sound; 19 rows needed a
+    digit, a column or a line alignment fixed from the page. Every row and every column now adds to the printed
+    total (144.3, 150.8, 149.2, 157.9, 170.2 and 170.5 million lb), except one value in 1903 that the page itself
+    misprints by Rs. 10. The graph has 504,312 observations. Not yet done the same way: cinnamon exports
+    1901–1903 (short by Rs. 0.1–0.7 million), one coconut article in 1902, coir in 1905, and every export article
+    whose printed total was not read. Tea 1907 (other reader) still adds to about 240 million lb, too high.
     1880–1900 (Codex): `extracted/trade_1880_1900.tsv.gz`, 95,312 figures, but only 1,288 of 2,760 articles agree
     with their printed totals. Neither file is in the linker's `ACCEPTED` list.
 - **Organisation names (proposal, not loaded).** `grounding/org_job/`: Codex Sol grouped the 2,265 most frequent

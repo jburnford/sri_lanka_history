@@ -1,0 +1,353 @@
+year	table_id	source_row	country_group	country_as_printed	black	green	other_produce	quantity_total	value_ceylon_produce_rs	value_other_produce_rs	value_total_rs	note
+1901	bb1901:p634:t1	40		United Kingdom	102637473	260949	—	102898422	33956479	—	33956479	OCR read the total as 102698422
+1901	bb1901:p634:t1	42	British Colonies	Aden	7419	—	—	7419	2448	—	2448	
+1901	bb1901:p634:t1	43	British Colonies	British India	1132790	785	—	1133575	374080	—	374080	
+1901	bb1901:p634:t1	44	British Colonies	British East Africa	28700	—	—	28700	9471	—	9471	
+1901	bb1901:p634:t1	45	British Colonies	British West Indies	30147	7150	—	37297	12308	—	12308	
+1901	bb1901:p634:t1	46	British Colonies	Burma	10648	17443	—	28091	9270	—	9270	
+1901	bb1901:p634:t1	47	British Colonies	Canada	2828457	549013	—	3377470	1114565	—	1114565	
+1901	bb1901:p634:t1	48	British Colonies	Cape Colony	85985	—	—	85985	28375	—	28375	
+1901	bb1901:p634:t1	49	British Colonies	Gibraltar	2500	—	—	2500	825	—	825	
+1901	bb1901:p634:t1	50	British Colonies	Hongkong	434766	403	—	435169	143606	—	143606	
+1901	bb1901:p634:t1	51	British Colonies	Malta	365288	6825	—	372113	122797	—	122797	
+1901	bb1901:p634:t1	52	British Colonies	Maldives Islands	780	—	—	780	257	—	257	
+1901	bb1901:p634:t1	53	British Colonies	Mauritius	58866	—	—	58866	19426	—	19426	
+1901	bb1901:p634:t1	54	British Colonies	Natal	55627	—	—	55627	18357	—	18357	
+1901	bb1901:p634:t1	55	British Colonies	Newfoundland	170877	—	—	170877	56389	—	56389	
+1901	bb1901:p634:t1	56	British Colonies	New South Wales	7160537	1714	—	7162251	2363543	—	2363543	
+1901	bb1901:p634:t1	57	British Colonies	New Zealand	3300723	—	—	3300723	1089239	—	1089239	
+1901	bb1901:p634:t1	58	British Colonies	Other British Possessions in Asia	5745	—	—	5745	1896	—	1896	
+1901	bb1901:p634:t1	59	British Colonies	Queensland	779325	—	—	779325	257177	—	257177	last digit of the total is broken (5 or 6); 5 agrees with the black figure and the column total
+1901	bb1901:p634:t1	60	British Colonies	South Australia	1913880	1262	—	1915142	631997	—	631997	
+1901	bb1901:p634:t1	61	British Colonies	Straits Settlements	128851	—	—	128851	42521	—	42521	
+1901	bb1901:p635:t1	3	Foreign Countries	Tasmania	124414	—	—	124414	41057	—	41057	
+1901	bb1901:p635:t1	4	Foreign Countries	Victoria	6770943	—	—	6770943	2234411	—	2234411	
+1901	bb1901:p635:t1	5	Foreign Countries	West Australia	584943	—	—	584943	193031	—	193031	
+1901	bb1901:p635:t1	6	Foreign Countries	Zanzibar	26304	—	—	26304	8680	—	8680	
+1901	bb1901:p635:t1	8	Foreign Countries	Austria	49271	—	—	49271	16259	—	16259	
+1901	bb1901:p635:t1	9	Foreign Countries	Belgium	86782	—	—	86782	28638	—	28638	
+1901	bb1901:p635:t1	10	Foreign Countries	China (excluding Hongkong)	2187043	4450	—	2191493	723193	—	723193	
+1901	bb1901:p635:t1	11	Foreign Countries	Denmark	9657	—	—	9657	3187	—	3187	
+1901	bb1901:p635:t1	12	Foreign Countries	Egypt	112180	—	—	112180	37019	—	37019	
+1901	bb1901:p635:t1	13	Foreign Countries	France	349205	—	—	349205	115238	—	115238	
+1901	bb1901:p635:t1	14	Foreign Countries	Germany	658535	—	—	658535	217317	—	217317	
+1901	bb1901:p635:t1	15	Foreign Countries	Greece	2842	—	—	2842	938	—	938	
+1901	bb1901:p635:t1	16	Foreign Countries	Holland	11176	—	—	11176	3688	—	3688	
+1901	bb1901:p635:t1	17	Foreign Countries	Italy	10907	—	—	10907	3599	—	3599	
+1901	bb1901:p635:t1	18	Foreign Countries	Japan	14243	—	—	14243	4700	—	4700	
+1901	bb1901:p635:t1	19	Foreign Countries	Madagascar	12074	—	—	12074	3984	—	3984	
+1901	bb1901:p635:t1	20	Foreign Countries	Mozambique	1550	—	—	1550	512	—	512	
+1901	bb1901:p635:t1	21	Foreign Countries	Norway	10411	—	—	10411	3436	—	3436	
+1901	bb1901:p635:t1	22	Foreign Countries	Other Foreign Countries in Australasia	6960	—	—	6960	2297	—	2297	
+1901	bb1901:p635:t1	23	Foreign Countries	Persia	17434	—	—	17434	5753	—	5753	
+1901	bb1901:p635:t1	24	Foreign Countries	Philippines	6434	—	—	6434	2123	—	2123	
+1901	bb1901:p635:t1	25	Foreign Countries	Russia in Asia	39504	38255	—	77759	25660	—	25660	
+1901	bb1901:p635:t1	26	Foreign Countries	Russia in Europe	9517833	1867	—	9519700	3141501	—	3141501	
+1901	bb1901:p635:t1	27	Foreign Countries	South America	29282	—	—	29282	9663	—	9663	
+1901	bb1901:p635:t1	28	Foreign Countries	Sumatra	20	—	—	20	7	—	7	
+1901	bb1901:p635:t1	29	Foreign Countries	Sweden	33930	—	—	33930	11197	—	11197	
+1901	bb1901:p635:t1	30	Foreign Countries	Switzerland	1154	—	—	1154	381	—	381	
+1901	bb1901:p635:t1	31	Foreign Countries	Turkey in Asia	21037	—	—	21037	6942	—	6942	
+1901	bb1901:p635:t1	32	Foreign Countries	Turkey in Europe	21747	—	—	21747	7176	—	7176	
+1901	bb1901:p635:t1	33	Foreign Countries	U. S. of America	1167919	360374	—	1528293	504337	—	504337	
+1901	bb1901:p635:t1	34		TOTAL	143025118	1250490	—	144275608	47610950	—	47610950	
+1902	bb1902:p650:t1	29		United Kingdom	103182344	411514	—	103593858	37293789	—	37293789	OCR read black as 103182944
+1902	bb1902:p650:t1	31	British Colonies	Aden	6620	—	—	6620	2383	—	2383	OCR read 6820 twice
+1902	bb1902:p650:t1	32	British Colonies	British Guiana	250	—	—	250	90	—	90	
+1902	bb1902:p650:t1	33	British Colonies	British East Africa	11740	—	—	11740	4227	—	4227	
+1902	bb1902:p650:t1	34	British Colonies	British India	811581	27760	—	839341	302162	—	302162	
+1902	bb1902:p650:t1	35	British Colonies	British West Indies	39250	—	—	39250	14130	—	14130	
+1902	bb1902:p650:t1	36	British Colonies	Burma	6298	1486	—	7784	2802	—	2802	
+1902	bb1902:p650:t1	37	British Colonies	Canada	4251367	736534	—	4987901	1795644	—	1795644	
+1902	bb1902:p650:t1	38	British Colonies	Cape Colony	251183	—	—	251183	90426	—	90426	
+1902	bb1902:p650:t1	39	British Colonies	Gibraltar	3500	—	—	3500	1260	—	1260	
+1902	bb1902:p650:t1	40	British Colonies	Hongkong	280572	24080	—	304652	109675	—	109675	
+1902	bb1902:p650:t1	41	British Colonies	Maldiv Islands	802	—	—	802	289	—	289	
+1902	bb1902:p650:t1	42	British Colonies	Malta	351565	—	—	351565	126563	—	126563	OCR read black as 351665
+1902	bb1902:p650:t1	43	British Colonies	Mauritius	76389	—	—	76389	27500	—	27500	
+1902	bb1902:p650:t1	44	British Colonies	Natal	130535	—	—	130535	46993	—	46993	
+1902	bb1902:p650:t1	45	British Colonies	Newfoundland	147063	250	—	147313	53032	—	53032	
+1902	bb1902:p650:t1	46	British Colonies	New South Wales	6276506	—	—	6276506	2259542	—	2259542	
+1902	bb1902:p650:t1	47	British Colonies	New Zealand	3114574	75	—	3114649	1121274	—	1121274	
+1902	bb1902:p650:t1	48	British Colonies	Other British Possessions in Africa	41518	—	—	41518	14947	—	14947	
+1902	bb1902:p650:t1	49	British Colonies	Other British Possessions in Asia	4557	—	—	4557	1640	—	1640	
+1902	bb1902:p650:t1	50	British Colonies	Queensland	875025	—	—	875025	315009	—	315009	
+1902	bb1902:p650:t1	51	British Colonies	South Australia	1423006	—	—	1423006	512282	—	512282	
+1902	bb1902:p650:t1	52	British Colonies	Straits Settlements	212353	—	—	212353	76447	—	76447	
+1902	bb1902:p650:t1	53	British Colonies	Tasmania	90219	—	—	90219	32479	—	32479	
+1902	bb1902:p650:t1	54	British Colonies	Victoria	6362478	—	—	6362478	2290492	—	2290492	
+1902	bb1902:p650:t1	55	British Colonies	West Australia	693467	—	—	693467	249648	—	249648	
+1902	bb1902:p650:t1	56	British Colonies	Zanzibar	28456	—	—	28456	10245	—	10245	
+1902	bb1902:p650:t1	58	Foreign Countries	Arabia	3530	—	—	3530	1271	—	1271	
+1902	bb1902:p650:t1	59	Foreign Countries	Algiers	100	—	—	100	36	—	36	
+1902	bb1902:p650:t1	60	Foreign Countries	Austria	67434	—	—	67434	24276	—	24276	
+1902	bb1902:p650:t1	61	Foreign Countries	Belgium	116300	—	—	116300	41868	—	41868	
+1902	bb1902:p650:t1	62	Foreign Countries	China (excluding Hongkong)	4244856	2500	—	4247356	1529048	—	1529048	
+1902	bb1902:p650:t1	63	Foreign Countries	Cochin China	130	—	—	130	47	—	47	
+1902	bb1902:p650:t1	64	Foreign Countries	Denmark	36563	—	—	36563	13162	—	13162	
+1902	bb1902:p650:t1	65	Foreign Countries	Egypt	132803	1200	—	134003	48241	—	48241	
+1902	bb1902:p650:t1	66	Foreign Countries	France	198416	—	—	198416	71430	—	71430	
+1902	bb1902:p650:t1	67	Foreign Countries	Germany	607063	—	—	607063	218543	—	218543	
+1902	bb1902:p651:t1	4	Foreign Countries	Greece	2582	—	—	2582	929	—	929	
+1902	bb1902:p651:t1	5	Foreign Countries	Holland	1180	—	—	1180	425	—	425	
+1902	bb1902:p651:t1	6	Foreign Countries	India (exc. British)	250	—	—	250	90	—	90	
+1902	bb1902:p651:t1	7	Foreign Countries	Italy	21583	—	—	21583	7770	—	7770	
+1902	bb1902:p651:t1	8	Foreign Countries	Japan	8624	—	—	8624	3105	—	3105	
+1902	bb1902:p651:t1	9	Foreign Countries	Java	40	—	—	40	14	—	14	
+1902	bb1902:p651:t1	10	Foreign Countries	Madagascar	24833	—	—	24833	8940	—	8940	
+1902	bb1902:p651:t1	11	Foreign Countries	Mozambique	16682	—	—	16682	6006	—	6006	
+1902	bb1902:p651:t1	12	Foreign Countries	Norway	7867	—	—	7867	2832	—	2832	
+1902	bb1902:p651:t1	13	Foreign Countries	Other For. Conn. in Australasia	6210	—	—	6210	2235	—	2235	
+1902	bb1902:p651:t1	14	Foreign Countries	Other For. Coun. in Asia	177624	—	—	177624	63945	—	63945	
+1902	bb1902:p651:t1	15	Foreign Countries	Persia	25064	—	—	25064	9023	—	9023	
+1902	bb1902:p651:t1	16	Foreign Countries	Philippines	17284	—	—	17284	6222	—	6222	
+1902	bb1902:p651:t1	17	Foreign Countries	Russia in Asia	1662647	133180	—	1795827	646498	—	646498	
+1902	bb1902:p651:t1	18	Foreign Countries	Russia in Europe	9608148	—	—	9608148	3458933	—	3458933	
+1902	bb1902:p651:t1	19	Foreign Countries	South America	9800	—	—	9800	3528	—	3528	
+1902	bb1902:p651:t1	20	Foreign Countries	Spain	1070	—	—	1070	385	—	385	
+1902	bb1902:p651:t1	21	Foreign Countries	Sweden	56011	—	—	56011	20164	—	20164	
+1902	bb1902:p651:t1	22	Foreign Countries	Switzerland	330	—	—	330	119	—	119	
+1902	bb1902:p651:t1	23	Foreign Countries	Turkey in Asia	11652	—	—	11652	4195	—	4195	
+1902	bb1902:p651:t1	24	Foreign Countries	Turkey in Europe	21428	—	—	21428	7714	—	7714	
+1902	bb1902:p651:t1	25	Foreign Countries	U. S. of America	2465503	1264303	—	3729806	1342730	—	1342730	
+1902	bb1902:p651:t1	26		TOTAL	148226825	2602882	—	150829707	54298694	—	54298694	
+1903	bb1903:p682:t1	27		United Kingdom	95472634	1794853	—	97267487	37934320	—	37934320	
+1903	bb1903:p682:t1	29	British Colonies	Aden	24758	—	—	24758	9655	—	9655	
+1903	bb1903:p682:t1	30	British Colonies	British East Africa	25548	—	—	25548	9964	—	9964	
+1903	bb1903:p682:t1	31	British Colonies	British Guiana	500	—	—	500	195	—	195	
+1903	bb1903:p682:t1	32	British Colonies	British India	452990	10461	—	463451	180746	—	180746	
+1903	bb1903:p682:t1	33	British Colonies	British West Indies	17125	—	—	17125	6679	—	6679	
+1903	bb1903:p682:t1	34	British Colonies	Burma	6661	—	—	6661	2597	—	2597	
+1903	bb1903:p682:t1	35	British Colonies	Canada	3367221	2695628	—	6062849	2364511	—	2364511	
+1903	bb1903:p682:t1	36	British Colonies	Cape Colony	159118	—	—	159118	62056	—	62056	
+1903	bb1903:p682:t1	37	British Colonies	Gibraltar	14900	—	—	14900	5811	—	5811	
+1903	bb1903:p682:t1	38	British Colonies	Hongkong	474034	30095	—	504129	196611	—	196611	
+1903	bb1903:p682:t1	39	British Colonies	Maldiv Islands	1058	—	—	1058	412	—	412	
+1903	bb1903:p682:t1	40	British Colonies	Malta	371530	—	—	371530	144897	—	144897	
+1903	bb1903:p682:t1	41	British Colonies	Mauritius	79339	—	—	79339	30942	—	30942	
+1903	bb1903:p682:t1	42	British Colonies	Natal	67726	—	—	67726	26413	—	26413	
+1903	bb1903:p682:t1	43	British Colonies	Newfoundland	177460	540	—	178000	69420	—	69420	
+1903	bb1903:p682:t1	44	British Colonies	New South Wales	7048992	319	—	7049311	2749232	—	2749232	
+1903	bb1903:p682:t1	45	British Colonies	New Zealand	3333196	100	—	3333296	1299985	—	1299985	
+1903	bb1903:p682:t1	46	British Colonies	Other British Possessions in Africa	84375	—	—	84375	32906	—	32906	
+1903	bb1903:p682:t1	47	British Colonies	Other British Possessions in Asia	5180	—	—	5180	2020	—	2020	
+1903	bb1903:p682:t1	48	British Colonies	Queensland	647101	—	—	647101	252370	—	252370	
+1903	bb1903:p682:t1	49	British Colonies	South Australia	1475557	—	—	1475557	575467	—	575467	
+1903	bb1903:p682:t1	50	British Colonies	Straits Settlements	241987	—	—	241987	94375	—	94375	
+1903	bb1903:p682:t1	51	British Colonies	Tasmania	88404	—	—	88404	34478	—	34478	
+1903	bb1903:p682:t1	52	British Colonies	Victoria	6310663	1368	—	6312031	2461692	—	2461692	
+1903	bb1903:p682:t1	53	British Colonies	West Australia	645086	—	—	645086	251583	—	251583	
+1903	bb1903:p682:t1	54	British Colonies	Zanzibar	49819	—	—	49819	19430	—	19430	
+1903	bb1903:p682:t1	56	Foreign Countries	Austria	79433	—	—	79433	30979	—	30979	
+1903	bb1903:p682:t1	57	Foreign Countries	Belgium	167549	—	—	167549	65344	—	65344	
+1903	bb1903:p682:t1	58	Foreign Countries	China (excluding Hongkong)	4772680	2590	—	4775270	1862355	—	1862355	
+1903	bb1903:p682:t1	59	Foreign Countries	Denmark	25956	600	—	26556	10357	—	10357	second digit of black is a 5 that prints like a 6; the row and column totals need 25956
+1903	bb1903:p682:t1	60	Foreign Countries	Egypt	125506	—	—	125506	48947	—	48947	
+1903	bb1903:p682:t1	61	Foreign Countries	France	428178	13349	—	441527	172196	—	172196	
+1903	bb1903:p682:t1	62	Foreign Countries	Germany	597088	1374	—	598462	233400	—	233400	OCR read black as 597038
+1903	bb1903:p683:t1	4	Foreign Countries	Greece	2652	—	—	2652	1034	—	1034	OCR read 1084 twice
+1903	bb1903:p683:t1	5	Foreign Countries	Holland	14674	—	—	14674	5723	—	5723	
+1903	bb1903:p683:t1	6	Foreign Countries	India (exc. British)	100	—	—	100	39	—	39	
+1903	bb1903:p683:t1	7	Foreign Countries	Italy	20224	—	—	20224	7877	—	7877	value printed 7877 in both columns; the price per lb. and the column total imply 7887: probable misprint, kept as printed
+1903	bb1903:p683:t1	8	Foreign Countries	Japan	20972	—	—	20972	8179	—	8179	
+1903	bb1903:p683:t1	9	Foreign Countries	Madagascar	42598	—	—	42598	16614	—	16614	
+1903	bb1903:p683:t1	10	Foreign Countries	Mozambique	101360	—	—	101360	39530	—	39530	
+1903	bb1903:p683:t1	11	Foreign Countries	Norway	11176	—	—	11176	4359	—	4359	
+1903	bb1903:p683:t1	12	Foreign Countries	Other For. Coun. in Africa	500	2700	—	3200	1248	—	1248	
+1903	bb1903:p683:t1	13	Foreign Countries	Other For. Coun. in Asia	355214	—	—	355214	138533	—	138533	
+1903	bb1903:p683:t1	14	Foreign Countries	Other For. Coun. in Australasia	11700	—	—	11700	4563	—	4563	
+1903	bb1903:p683:t1	15	Foreign Countries	Persia	10814	—	—	10814	4218	—	4218	
+1903	bb1903:p683:t1	16	Foreign Countries	Philippines	16021	4959	—	20980	8182	—	8182	
+1903	bb1903:p683:t1	17	Foreign Countries	Russia in Asia	3558306	109796	—	3668102	1430560	—	1430560	
+1903	bb1903:p683:t1	18	Foreign Countries	Russia in Europe	6441745	42592	—	6484337	2528891	—	2528891	
+1903	bb1903:p683:t1	19	Foreign Countries	South America	28759	—	—	28759	11216	—	11216	
+1903	bb1903:p683:t1	20	Foreign Countries	Siam	500	—	—	500	195	—	195	
+1903	bb1903:p683:t1	21	Foreign Countries	Spain	595	3000	—	3595	1402	—	1402	
+1903	bb1903:p683:t1	22	Foreign Countries	Sweden	60826	—	—	60826	23722	—	23722	
+1903	bb1903:p683:t1	23	Foreign Countries	Switzerland	1213	—	—	1213	473	—	473	
+1903	bb1903:p683:t1	24	Foreign Countries	Turkey in Asia	9292	—	—	9292	3624	—	3624	
+1903	bb1903:p683:t1	25	Foreign Countries	Turkey in Europe	38309	—	—	38309	14941	—	14941	
+1903	bb1903:p683:t1	26	Foreign Countries	U. S. of America	3403566	3522444	—	6926010	2701144	—	2701144	
+1903	bb1903:p683:t1	27		TOTAL	140990468	8236768	—	149227236	58198622	—	58198622	
+1904	bb1904:p690:t1	30		United Kingdom	102522125	1736795	—	104258920	37533211	—	37533211	OCR ran black and green together in one cell
+1904	bb1904:p690:t1	32	British Colonies	Aden	14405	—	—	14405	5186	—	5186	
+1904	bb1904:p690:t1	33	British Colonies	British East Africa	13449	—	—	13449	4841	—	4841	
+1904	bb1904:p690:t1	34	British Colonies	British India	949674	4910	—	954584	343650	—	343650	
+1904	bb1904:p690:t1	35	British Colonies	British West Indies	30750	—	—	30750	11070	—	11070	
+1904	bb1904:p690:t1	36	British Colonies	Burma	5104	—	—	5104	1838	—	1838	
+1904	bb1904:p690:t1	37	British Colonies	Canada	4381899	1584838	—	5966737	2148025	—	2148025	OCR read green as 1584836
+1904	bb1904:p690:t1	38	British Colonies	Cape Colony	142409	—	—	142409	51267	—	51267	
+1904	bb1904:p690:t1	39	British Colonies	Gibraltar	14310	—	—	14310	5152	—	5152	
+1904	bb1904:p690:t1	40	British Colonies	Hong Kong	446814	24080	—	470894	169522	—	169522	
+1904	bb1904:p690:t1	41	British Colonies	Maldiv Islands	1353	—	—	1353	487	—	487	
+1904	bb1904:p690:t1	42	British Colonies	Malta	455385	—	—	455385	163939	—	163939	
+1904	bb1904:p690:t1	43	British Colonies	Mauritius	101731	—	—	101731	36623	—	36623	
+1904	bb1904:p690:t1	44	British Colonies	Natal	138998	—	—	138998	50039	—	50039	
+1904	bb1904:p690:t1	45	British Colonies	Newfoundland	124586	—	—	124586	44851	—	44851	
+1904	bb1904:p690:t1	46	British Colonies	New South Wales	9373736	—	—	9373736	3374545	—	3374545	
+1904	bb1904:p690:t1	47	British Colonies	New Zealand	3680212	—	—	3680212	1324876	—	1324876	
+1904	bb1904:p690:t1	48	British Colonies	Other British Possessions in Africa	30795	—	—	30795	11086	—	11086	
+1904	bb1904:p690:t1	49	British Colonies	Other British Possessions in Asia	4736	—	9	4745	1709	—	1709	"the page prints ""For. 9"" beside the black figure: 9 lb. of foreign tea, recorded as other produce; no value is printed for it"
+1904	bb1904:p690:t1	50	British Colonies	Queensland	805255	—	—	805255	289891	—	289891	
+1904	bb1904:p690:t1	51	British Colonies	South Australia	1187650	—	—	1187650	427554	—	427554	
+1904	bb1904:p690:t1	52	British Colonies	Straits Settlements	305480	—	—	305480	109973	—	109973	
+1904	bb1904:p690:t1	53	British Colonies	Tasmania	85385	—	—	85385	30739	—	30739	
+1904	bb1904:p690:t1	54	British Colonies	Victoria	7727867	—	—	7727867	2782032	—	2782032	
+1904	bb1904:p690:t1	55	British Colonies	West Australia	862956	—	—	862956	310664	—	310664	
+1904	bb1904:p690:t1	56	British Colonies	Zanzibar	25852	—	—	25852	9307	—	9307	
+1904	bb1904:p690:t1	58	Foreign Countries	Austria	142956	—	—	142956	51464	—	51464	
+1904	bb1904:p690:t1	59	Foreign Countries	Belgium	172668	—	—	172668	62160	—	62160	
+1904	bb1904:p690:t1	60	Foreign Countries	Borneo (exc. British)	500	—	—	500	180	—	180	
+1904	bb1904:p690:t1	61	Foreign Countries	China (excluding Hong Kong)	1870570	586	—	1871156	673617	—	673617	
+1904	bb1904:p690:t1	62	Foreign Countries	Denmark	84931	—	—	84931	30575	—	30575	
+1904	bb1904:p690:t1	63	Foreign Countries	Egypt	242759	—	—	242759	87393	—	87393	
+1904	bb1904:p690:t1	64	Foreign Countries	France	596704	7820	—	604524	217629	—	217629	
+1904	bb1904:p690:t1	65	Foreign Countries	Germany	1142128	11297	—	1153425	415233	—	415233	
+1904	bb1904:p691:t1	4	Foreign Countries	Greece	3777	—	—	3777	1359	—	1359	
+1904	bb1904:p691:t1	5	Foreign Countries	Holland	99686	—	—	99686	35887	—	35887	
+1904	bb1904:p691:t1	6	Foreign Countries	Italy	23779	—	—	23779	8561	—	8561	
+1904	bb1904:p691:t1	7	Foreign Countries	Japan	113786	—	—	113786	40963	—	40963	
+1904	bb1904:p691:t1	8	Foreign Countries	Java	25	—	—	25	9	—	9	
+1904	bb1904:p691:t1	9	Foreign Countries	Madagascar	18924	—	—	18924	6812	—	6812	
+1904	bb1904:p691:t1	10	Foreign Countries	Mozambique	27095	—	—	27095	9754	—	9754	
+1904	bb1904:p691:t1	11	Foreign Countries	Norway	8498	—	—	8498	3060	—	3060	
+1904	bb1904:p691:t1	12	Foreign Countries	Other For. Coun. in Asia	62575	1420	—	63995	23038	—	23038	
+1904	bb1904:p691:t1	13	Foreign Countries	Other For. Coun. in Australasia	2250	—	—	2250	810	—	810	
+1904	bb1904:p691:t1	14	Foreign Countries	Persia	13702	—	—	13702	4933	—	4933	
+1904	bb1904:p691:t1	15	Foreign Countries	Philippine Islands	9914	—	—	9914	3569	—	3569	
+1904	bb1904:p691:t1	16	Foreign Countries	Russia in Asia	1011781	225848	—	1237629	445546	—	445546	
+1904	bb1904:p691:t1	17	Foreign Countries	Russia in Europe	9214910	199809	—	9414719	3389299	—	3389299	
+1904	bb1904:p691:t1	18	Foreign Countries	South America	44117	1000	—	45117	16242	—	16242	
+1904	bb1904:p691:t1	19	Foreign Countries	Siam	700	—	—	700	252	—	252	
+1904	bb1904:p691:t1	20	Foreign Countries	Spain	1634	—	—	1634	588	—	588	
+1904	bb1904:p691:t1	21	Foreign Countries	Sweden	76075	—	—	76075	27387	—	27387	
+1904	bb1904:p691:t1	22	Foreign Countries	Switzerland	1258	—	—	1258	453	—	453	
+1904	bb1904:p691:t1	23	Foreign Countries	Turkey in Asia	67881	—	—	67881	24437	—	24437	
+1904	bb1904:p691:t1	24	Foreign Countries	Turkey in Europe	33062	—	—	33062	11903	—	11903	
+1904	bb1904:p691:t1	25	Foreign Countries	U. S. of America	4012923	1596446	—	5609369	2019373	—	2019373	OCR read 2049373 twice
+1904	bb1904:p691:t1	26		TOTAL	152534484	5394849	9	157929342	56854563	—	56854563	"the page prints ""For. 9"" between the black and green totals"
+1905	bb1905:p709:t1	34		United Kingdom	111719003	264807	—	111983810	39194333	—	39194333	OCR dropped a digit of black and shifted the row
+1905	bb1905:p709:t1	36	British Colonies	Aden	9508	—	—	9508	3328	—	3328	
+1905	bb1905:p709:t1	37	British Colonies	British East Africa	17603	—	14	17617	6161	5	6166	14 lb. of other produce, value Rs. 5
+1905	bb1905:p709:t1	38	British Colonies	British India	2016691	23601	—	2040292	714102	—	714102	
+1905	bb1905:p709:t1	39	British Colonies	British West Indies	29600	700	—	30300	10605	—	10605	
+1905	bb1905:p709:t1	40	British Colonies	Burma	9221	—	—	9221	3228	—	3228	
+1905	bb1905:p709:t1	41	British Colonies	Canada	5160884	1285300	—	6446184	2256164	—	2256164	
+1905	bb1905:p709:t1	42	British Colonies	Cape Colony	210566	—	—	210566	73698	—	73698	
+1905	bb1905:p709:t1	43	British Colonies	Fiji Islands	50	—	—	50	18	—	18	
+1905	bb1905:p709:t1	44	British Colonies	Gibraltar	30821	—	—	30821	10787	—	10787	
+1905	bb1905:p709:t1	45	British Colonies	Hong Kong	727774	24635	—	752409	263343	—	263343	
+1905	bb1905:p709:t1	46	British Colonies	Maldiv Islands	3236	—	—	3236	1133	—	1133	
+1905	bb1905:p709:t1	47	British Colonies	Malta	368363	3770	—	372133	130246	—	130246	
+1905	bb1905:p709:t1	48	British Colonies	Mauritius	109022	—	—	109022	38158	—	38158	
+1905	bb1905:p709:t1	49	British Colonies	Natal	334320	—	—	334320	117012	—	117012	
+1905	bb1905:p709:t1	50	British Colonies	Newfoundland	84598	—	—	84598	29609	—	29609	
+1905	bb1905:p709:t1	51	British Colonies	New South Wales	9246516	—	—	9246516	3236281	—	3236281	
+1905	bb1905:p709:t1	52	British Colonies	New Zealand	3974002	—	—	3974002	1390900	—	1390900	
+1905	bb1905:p709:t1	54	British Colonies	Other British Possessions in Africa	66388	—	—	66388	23236	—	23236	OCR set the figures one line off from the labels; aligned from the page
+1905	bb1905:p709:t1	56	British Colonies	Other British Possessions in Asia	5355	—	—	5355	1875	—	1875	OCR set the figures one line off from the labels; aligned from the page
+1905	bb1905:p709:t1	57	British Colonies	Queensland	952004	—	—	952004	333201	—	333201	OCR set the figures one line off from the labels; aligned from the page
+1905	bb1905:p709:t1	58	British Colonies	South Australia	1128890	—	—	1128890	395111	—	395111	OCR set the figures one line off from the labels; aligned from the page
+1905	bb1905:p709:t1	59	British Colonies	Straits Settlements	362510	—	—	362510	126879	—	126879	OCR set the figures one line off from the labels; aligned from the page
+1905	bb1905:p709:t1	60	British Colonies	Tasmania	75902	—	—	75902	26566	—	26566	OCR set the figures one line off from the labels; aligned from the page
+1905	bb1905:p709:t1	61	British Colonies	Victoria	7936216	—	—	7936216	2777675	—	2777675	OCR set the figures one line off from the labels; aligned from the page
+1905	bb1905:p709:t1	62	British Colonies	West Australia	942689	—	—	942689	329941	—	329941	OCR set the figures one line off from the labels; aligned from the page
+1905	bb1905:p709:t1	63	British Colonies	Zanzibar	29359	—	—	29359	10276	—	10276	OCR set the figures one line off from the labels; aligned from the page
+1905	bb1905:p709:t1	65	Foreign Countries	Zanzibar Austria	301779	—	—	301779	105623	—	105623	
+1905	bb1905:p709:t1	66	Foreign Countries	Belgium	77378	—	—	77378	27082	—	27082	
+1905	bb1905:p709:t1	67	Foreign Countries	Borneo (exc. British)	500	—	—	500	175	—	175	
+1905	bb1905:p709:t1	69	Foreign Countries	China (excluding Hong Kong)	4299725	—	—	4299725	1504904	—	1504904	
+1905	bb1905:p709:t1	70	Foreign Countries	Cochin China	200	—	—	200	70	—	70	
+1905	bb1905:p709:t1	71	Foreign Countries	Denmark	69372	—	—	69372	24280	—	24280	
+1905	bb1905:p709:t1	72	Foreign Countries	Egypt	164830	—	—	164830	57690	—	57690	
+1905	bb1905:p709:t1	73	Foreign Countries	France	391490	5525	—	397015	138956	—	138956	
+1905	bb1905:p709:t1	74	Foreign Countries	Germany	1020208	90	—	1020298	357104	—	357104	
+1905	bb1905:p710:t1	4	Foreign Countries	Greece	1620	—	—	1620	567	—	567	
+1905	bb1905:p710:t1	5	Foreign Countries	Holland	60065	—	—	60065	21023	—	21023	
+1905	bb1905:p710:t1	6	Foreign Countries	India (exc. British)	120	—	—	120	42	—	42	
+1905	bb1905:p710:t1	7	Foreign Countries	Italy	25443	—	—	25443	8905	—	8905	
+1905	bb1905:p710:t1	8	Foreign Countries	Japan	57094	449	—	57543	20140	—	20140	
+1905	bb1905:p710:t1	9	Foreign Countries	Madagascar	30836	—	—	30836	10792	—	10792	
+1905	bb1905:p710:t1	10	Foreign Countries	Mozambique	23830	—	—	23830	8341	—	8341	
+1905	bb1905:p710:t1	11	Foreign Countries	Norway	10226	—	—	10226	3579	—	3579	
+1905	bb1905:p710:t1	12	Foreign Countries	Other For. Coun. in Africa	2463	—	—	2463	862	—	862	
+1905	bb1905:p710:t1	13	Foreign Countries	Other For. Coun. in America	100	—	—	100	35	—	35	
+1905	bb1905:p710:t1	14	Foreign Countries	Other For. Coun. in Asia	408	—	—	408	143	—	143	
+1905	bb1905:p710:t1	15	Foreign Countries	Other For. Coun. in Australasia	11950	—	—	11950	4182	—	4182	
+1905	bb1905:p710:t1	16	Foreign Countries	Persia	45195	—	—	45195	15819	—	15819	
+1905	bb1905:p710:t1	17	Foreign Countries	Philippine Islands	16530	—	—	16530	5785	—	5785	
+1905	bb1905:p710:t1	18	Foreign Countries	Roumania	3960	—	—	3960	1386	—	1386	
+1905	bb1905:p710:t1	19	Foreign Countries	Russia in Asia	1105044	387301	—	1492345	522321	—	522321	
+1905	bb1905:p710:t1	20	Foreign Countries	Russia in Europe	9271169	467820	—	9738989	3408646	—	3408646	
+1905	bb1905:p710:t1	21	Foreign Countries	Siam	1300	—	—	1300	455	—	455	
+1905	bb1905:p710:t1	22	Foreign Countries	South America	49918	—	—	49918	17471	—	17471	
+1905	bb1905:p710:t1	23	Foreign Countries	Spain	490	—	—	490	172	—	172	
+1905	bb1905:p710:t1	24	Foreign Countries	Sweden	93855	—	—	93855	32849	—	32849	
+1905	bb1905:p710:t1	25	Foreign Countries	Switzerland	1563	—	—	1563	547	—	547	
+1905	bb1905:p710:t1	26	Foreign Countries	Turkey in Asia	33958	320	—	34278	11997	—	11997	
+1905	bb1905:p710:t1	27	Foreign Countries	Turkey in Europe	21380	—	—	21380	7483	—	7483	
+1905	bb1905:p710:t1	28	Foreign Countries	U. S. of America	4352291	621859	—	4974150	1740953	—	1740953	
+1905	bb1905:p710:t1	29		TOTAL	167097381	3086177	14	170183572	59564245	5	59564250	the page prints 14 and 5 hard against the totals to their right; OCR ran them together
+1906	bb1906:p712:t1	22		United Kingdom	107724161	430038	—	108154199	38935511	—	38935511	
+1906	bb1906:p712:t1	24	British Colonies	Aden	38008	—	—	38008	13683	—	13683	
+1906	bb1906:p712:t1	25	British Colonies	British East Africa	27764	—	—	27764	9995	—	9995	
+1906	bb1906:p712:t1	26	British Colonies	British India	1121125	45236	20	1166381	419890	7	419897	
+1906	bb1906:p712:t1	27	British Colonies	British West Indies	12000	—	—	12000	4320	—	4320	
+1906	bb1906:p712:t1	28	British Colonies	Burma	10315	—	—	10315	3714	—	3714	
+1906	bb1906:p712:t1	29	British Colonies	Canada	5470616	1763966	—	7234582	2604449	—	2604449	
+1906	bb1906:p712:t1	30	British Colonies	Cape Colony	383884	—	—	383884	138198	—	138198	
+1906	bb1906:p712:t1	31	British Colonies	Gibraltar	32823	—	—	32823	11817	—	11817	
+1906	bb1906:p712:t1	32	British Colonies	Hong Kong	741800	3727	—	745527	268389	—	268389	
+1906	bb1906:p712:t1	33	British Colonies	Maldiv Islands	2935	—	—	2935	1057	—	1057	
+1906	bb1906:p712:t1	34	British Colonies	Malta	282700	—	—	282700	101772	—	101772	
+1906	bb1906:p712:t1	35	British Colonies	Mauritius	116638	—	—	116638	41990	—	41990	OCR read 116688 twice; black is printed with a broken fourth digit, the total is clear
+1906	bb1906:p712:t1	36	British Colonies	Natal	443695	—	—	443695	159730	—	159730	
+1906	bb1906:p712:t1	37	British Colonies	Newfoundland	182611	—	—	182611	65740	—	65740	
+1906	bb1906:p712:t1	38	British Colonies	New South Wales	8824980	—	—	8824980	3176993	—	3176993	
+1906	bb1906:p712:t1	39	British Colonies	New Zealand	4071051	—	—	4071051	1465578	—	1465578	
+1906	bb1906:p712:t1	41	British Colonies	Other British Possessions in Africa	103613	—	—	103613	37301	—	37301	
+1906	bb1906:p712:t1	43	British Colonies	Other British Possessions in Asia	13743	—	—	13743	4947	—	4947	
+1906	bb1906:p712:t1	46	British Colonies	Other British Possessions in Australia	1800	—	—	1800	648	—	648	
+1906	bb1906:p712:t1	47	British Colonies	Queensland	746431	—	—	746431	268715	—	268715	
+1906	bb1906:p712:t1	48	British Colonies	South Australia	919897	—	—	919897	331163	—	331163	
+1906	bb1906:p712:t1	49	British Colonies	Straits Settlements	428624	1625	—	430249	154890	—	154890	
+1906	bb1906:p712:t1	50	British Colonies	Tasmania	47964	—	—	47964	17267	—	17267	
+1906	bb1906:p712:t1	51	British Colonies	Victoria	8055420	—	—	8055420	2899951	—	2899951	
+1906	bb1906:p712:t1	52	British Colonies	West Australia	843910	—	—	843910	303808	—	303808	
+1906	bb1906:p712:t1	53	British Colonies	Zanzibar	12360	—	—	12360	4449	—	4449	
+1906	bb1906:p712:t1	55	Foreign Countries	Algiers	86	—	—	86	31	—	31	
+1906	bb1906:p712:t1	56	Foreign Countries	Austria	316579	3000	—	319579	115048	—	115048	
+1906	bb1906:p712:t1	57	Foreign Countries	Belgium	36070	—	—	36070	12986	—	12986	
+1906	bb1906:p712:t1	58	Foreign Countries	Borneo (exc. British)	500	—	—	500	180	—	180	
+1906	bb1906:p712:t1	60	Foreign Countries	China (excluding Hong Kong)	5329671	—	—	5329671	1918681	—	1918681	
+1906	bb1906:p712:t1	61	Foreign Countries	Cochin China	550	—	—	550	198	—	198	
+1906	bb1906:p712:t1	62	Foreign Countries	Denmark	74850	—	—	74850	26946	—	26946	
+1906	bb1906:p712:t1	63	Foreign Countries	Egypt	228572	210	—	228782	82362	—	82362	
+1906	bb1906:p712:t1	64	Foreign Countries	France	553695	—	—	553695	199330	—	199330	
+1906	bb1906:p712:t1	65	Foreign Countries	Germany	1212094	11530	—	1223624	440504	—	440504	
+1906	bb1906:p713:t1	4	Foreign Countries	Greece	1095	—	—	1095	395	—	395	
+1906	bb1906:p713:t1	5	Foreign Countries	Holland	90117	—	—	90117	32442	—	32442	
+1906	bb1906:p713:t1	6	Foreign Countries	India (exc. British)	100	—	—	100	36	—	36	
+1906	bb1906:p713:t1	7	Foreign Countries	Italy	19462	—	—	19462	7006	—	7006	
+1906	bb1906:p713:t1	8	Foreign Countries	Japan	149200	3624	—	152824	55017	—	55017	
+1906	bb1906:p713:t1	9	Foreign Countries	Madagascar	27114	—	—	27114	9761	—	9761	
+1906	bb1906:p713:t1	10	Foreign Countries	Mozambique	45613	—	—	45613	16420	—	16420	
+1906	bb1906:p713:t1	11	Foreign Countries	Norway	10446	—	—	10446	3761	—	3761	
+1906	bb1906:p713:t1	12	Foreign Countries	Other For. Coun. in Africa	2547	—	—	2547	917	—	917	
+1906	bb1906:p713:t1	13	Foreign Countries	Other For. Coun. in Asia	3875	—	—	3875	1395	—	1395	
+1906	bb1906:p713:t1	14	Foreign Countries	Other For. Coun. in Australasia	13970	—	—	13970	5029	—	5029	
+1906	bb1906:p713:t1	15	Foreign Countries	Persia	200	—	—	200	72	—	72	
+1906	bb1906:p713:t1	16	Foreign Countries	Philippine Islands	18363	—	—	18363	6611	—	6611	
+1906	bb1906:p713:t1	17	Foreign Countries	Portugal	1980	—	—	1980	713	—	713	
+1906	bb1906:p713:t1	18	Foreign Countries	Russia in Asia	4337930	509169	—	4847099	1744955	—	1744955	
+1906	bb1906:p713:t1	19	Foreign Countries	Russia in Europe	8380626	410519	—	8791145	3164812	—	3164812	
+1906	bb1906:p713:t1	20	Foreign Countries	Siam	1060	—	—	1060	382	—	382	
+1906	bb1906:p713:t1	21	Foreign Countries	South America	53718	—	—	53718	19339	—	19339	
+1906	bb1906:p713:t1	22	Foreign Countries	Spain	1854	—	—	1854	667	—	667	
+1906	bb1906:p713:t1	23	Foreign Countries	Sumatra	100	—	—	100	36	—	36	
+1906	bb1906:p713:t1	24	Foreign Countries	Sweden	74713	—	—	74713	26897	—	26897	
+1906	bb1906:p713:t1	25	Foreign Countries	Switzerland	11477	—	—	11477	4131	—	4131	
+1906	bb1906:p713:t1	26	Foreign Countries	Turkey in Asia	32952	50	—	33002	11881	—	11881	
+1906	bb1906:p713:t1	27	Foreign Countries	Turkey in Europe	10624	830	—	11454	4124	—	4124	
+1906	bb1906:p713:t1	28	Foreign Countries	U. S. of America	5039461	601470	—	5640931	2030735	—	2030735	
+1906	bb1906:p713:t1	29		TOTAL	166742132	3784994	20	170527146	61389765	7	61389772	OCR read green as 8784994

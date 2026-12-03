@@ -133,3 +133,7 @@ by Codex from scan-check verdicts (`jobs/trade_1901_1906_work/`). The fourth ind
 270 sampled rows right; four had a wrong figure or country. It is linked into `observations.tsv.gz`. Rows the
 reader could not place safely are in `trade_1880_1906_skipped.tsv`, and they leave some articles incomplete: use
 the `article_check` column of `observations.tsv.gz` before adding an article up. The 1880-1900 file is not linked.
+
+The tea export block of each volume (the largest article by far, and the one the withheld rows damaged most) is
+not taken from the OCR: `read_trade_old.py` replaces it with `page_readings/trade/tea_exports_1901_1906.tsv`, a
+reading checked against the page images. Those rows carry the note "read from the page image".

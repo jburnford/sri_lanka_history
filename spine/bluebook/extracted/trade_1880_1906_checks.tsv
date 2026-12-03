@@ -91,10 +91,6 @@ year_volume	flow	article_as_printed	article_start_table	total_table_id	total_row
 1901	export	"France """	bb1901:p633:t1	bb1901:p633:t1	20	quantity_total	366	21	-345	0	
 1901	export	"France """	bb1901:p633:t1	bb1901:p633:t1	20	value_ceylon_produce_rs	1229	70	-1159	0	
 1901	export	"France """	bb1901:p633:t1	bb1901:p633:t1	20	value_total_rs	1229	70	-1159	0	
-1901	export	Tea	bb1901:p635:t1	bb1901:p635:t1	34	quantity_ceylon_produce	144275608	22290680	-121984928	0	continued from an earlier page; unit lb.
-1901	export	Tea	bb1901:p635:t1	bb1901:p635:t1	34	quantity_total	144275608	22290680	-121984928	0	continued from an earlier page; unit lb.
-1901	export	Tea	bb1901:p635:t1	bb1901:p635:t1	34	value_ceylon_produce_rs	47610950	7355924	-40255026	0	continued from an earlier page
-1901	export	Tea	bb1901:p635:t1	bb1901:p635:t1	34	value_total_rs	47610950	7355924	-40255026	0	continued from an earlier page
 1901	export	Mica	bb1901:p638:t1	bb1901:p638:t1	56	value_ceylon_produce_rs	1120	1020	-100	0	
 1901	export	Natural History Specimens	bb1901:p638:t1	bb1901:p638:t1	68	value_ceylon_produce_rs	2225	2150	-75	1	
 1901	export	Natural History Specimens	bb1901:p638:t1	bb1901:p638:t1	68	value_total_rs	2247	2172	-75	1	
@@ -306,10 +302,6 @@ year_volume	flow	article_as_printed	article_start_table	total_table_id	total_row
 1902	export	Spices— Cinnamon, Plantation	bb1902:p648:t1	bb1902:p648:t1	70	value_total_rs	2467854	1777935	-689919	2	
 1902	export	Spices— Nutmegs	bb1902:p649:t1	bb1902:p649:t1	35	value_ceylon_produce_rs	3194	3294	100	0	
 1902	export	Spices— Nutmegs	bb1902:p649:t1	bb1902:p649:t1	35	value_total_rs	3231	3331	100	0	
-1902	export	Tea	bb1902:p650:t1	bb1902:p651:t1	26	quantity_ceylon_produce	150829707	46884484	-103945223	2	unit lb.
-1902	export	Tea	bb1902:p650:t1	bb1902:p651:t1	26	quantity_total	150829707	46884484	-103945223	2	unit lb.
-1902	export	Tea	bb1902:p650:t1	bb1902:p651:t1	26	value_ceylon_produce_rs	54298694	16878342	-37420352	2	
-1902	export	Tea	bb1902:p650:t1	bb1902:p651:t1	26	value_total_rs	54298694	5595802	-48702892	2	
 1902	export	Unenumerated	bb1902:p651:t1	bb1902:p651:t1	47	value_ceylon_produce_rs	18260	18310	50	0	
 1902	export	Unenumerated	bb1902:p651:t1	bb1902:p651:t1	47	value_other_produce_rs	87767	37767	-50000	0	
 1902	export	Unenumerated	bb1902:p651:t1	bb1902:p651:t1	47	value_total_rs	56027	55877	-150	0	
@@ -440,10 +432,8 @@ year_volume	flow	article_as_printed	article_start_table	total_table_id	total_row
 1903	export	Spices— Cardamoms	bb1903:p680:t1	bb1903:p680:t1	43	value_ceylon_produce_rs	907419	907416	-3	0	
 1903	export	Spices— Cinnamon, Plantation	bb1903:p680:t1	bb1903:p680:t1	70	value_ceylon_produce_rs	2444524	2344524	-100000	0	
 1903	export	Spices— Cinnamon, Plantation	bb1903:p680:t1	bb1903:p680:t1	70	value_total_rs	2444524	2344524	-100000	0	
-1903	export	Tea	bb1903:p682:t1	bb1903:p683:t1	27	quantity_ceylon_produce	149227236	148602218	-625018	2	unit lb.
-1903	export	Tea	bb1903:p682:t1	bb1903:p683:t1	27	quantity_total	149227236	148602218	-625018	2	unit lb.
-1903	export	Tea	bb1903:p682:t1	bb1903:p683:t1	27	value_ceylon_produce_rs	58198622	57954905	-243717	2	
-1903	export	Tea	bb1903:p682:t1	bb1903:p683:t1	27	value_total_rs	58198622	57954905	-243717	2	
+1903	export	Tea	bb1903:p682:t1	bb1903:p683:t1	27	value_ceylon_produce_rs	58198622	58198612	-10	0	read from the page image
+1903	export	Tea	bb1903:p682:t1	bb1903:p683:t1	27	value_total_rs	58198622	58198612	-10	0	read from the page image
 1903	export	Unenumerated	bb1903:p683:t1	bb1903:p683:t1	44	value_ceylon_produce_rs	15909	11421	-4488	0	
 1903	export	Unenumerated	bb1903:p685:t1	bb1903:p685:t1	24	value_total_rs	4920	4691	-229	0	
 1903	export	Fibre— Coir	bb1903:p685:t1	bb1903:p686:t1	11	value_ceylon_produce_rs	793134	793234	100	0	
@@ -631,11 +621,6 @@ year_volume	flow	article_as_printed	article_start_table	total_table_id	total_row
 1905	export	Spirits— Whisky	bb1905:p709:t1	bb1905:p709:t1	8	quantity_total	748	12	-736	0	continued from an earlier page; unit gals.
 1905	export	Spirits— Whisky	bb1905:p709:t1	bb1905:p709:t1	8	value_other_produce_rs	6732	207	-6525	0	continued from an earlier page
 1905	export	Spirits— Whisky	bb1905:p709:t1	bb1905:p709:t1	8	value_total_rs	6732	207	-6525	0	continued from an earlier page
-1905	export	For. Coun— Tea	bb1905:p710:t1	bb1905:p710:t1	29	quantity_ceylon_produce	167097381	15220808	-151876573	0	continued from an earlier page; unit lb.
-1905	export	For. Coun— Tea	bb1905:p710:t1	bb1905:p710:t1	29	quantity_other_produce	3086177	1477749	-1608428	0	continued from an earlier page; unit lb.
-1905	export	For. Coun— Tea	bb1905:p710:t1	bb1905:p710:t1	29	quantity_total	14170185572	16698557	-14153487015	0	continued from an earlier page; unit lb.
-1905	export	For. Coun— Tea	bb1905:p710:t1	bb1905:p710:t1	29	value_ceylon_produce_rs	59564245	5844495	-53719750	0	continued from an earlier page
-1905	export	For. Coun— Tea	bb1905:p710:t1	bb1905:p710:t1	29	value_total_rs	59564250	5844495	-53719755	0	continued from an earlier page
 1905	export	Unenumerated	bb1905:p710:t1	bb1905:p710:t1	53	quantity_ceylon_produce	1000	1004	4	0	unit cwt.
 1905	export	Unenumerated	bb1905:p710:t1	bb1905:p710:t1	53	value_other_produce_rs	27610	27615	5	0	
 1905	export	Unenumerated	bb1905:p710:t1	bb1905:p710:t1	53	value_total_rs	58860	58865	5	0	

@@ -45,3 +45,30 @@ The readings and flags were checked against the page images by a second reader.
 - The readings of the second printing of 1880 (in the 1881 volume) and of 1882 (in the 1883 volume) were partly taken from the first printing's reading, so their agreement is weaker evidence than for the other years.
 - 74 more OCR misreadings outside 1879–1891 were added to `acreage_cells.tsv`: 49 found by comparing whole tables with the page images (fifteen volumes, including every table with no second printing), 25 by reading both pages of each pair of printings that disagreed. They are concentrated in fractions (eighths and quarters read as ½) and broken type. Ten rest on a broken or faint glyph that the other volume prints clearly; the note says so.
 - 1896 Sabaragamuwa cacao in the 1897 volume, first listed as a misprint (200 for 1200), is a faintly inked leading 1: it is now a reading (1200) and no longer in `acreage_suspect.tsv`.
+
+## trade/tea_exports_1901_1906.tsv
+
+The tea export block of the trade ledgers in the volumes for 1901–1906: one row per country and the printed total
+row of each year (352 rows). `read_trade_old.py` uses it in place of the OCR for those rows.
+
+Columns: the parsed table and its zero-based source row, the country group and country as printed, then the seven
+printed figure columns (black and green tea of Ceylon produce, other produce, total quantity in lb., value of Ceylon
+produce, of other produce, and total value in Rs.), and a note.
+
+How it was made, 3 December 2026. The OCR rows were laid out by column and tested three ways: black + green + other
+= total quantity in every row; the two values = total value in every row; and each column against the printed total
+row. Value was also tested against the year's uniform price per lb. Every row that failed a test, each United
+Kingdom row and each total row was then read on the page image (the volume PDFs, 220 dpi). 19 rows were changed;
+their notes say what the OCR had. After the changes every row and column agrees with the printed totals.
+
+- Rows that passed all the tests were not read individually on the page. Their agreement with the printed totals
+  in seven columns is the evidence for them.
+- On the first tea page of 1901 and of 1902 the OCR lost the total value column. The page prints it, equal to the
+  value of Ceylon produce in every row (no other produce on those pages); it is filled in on that basis. Both pages
+  were looked at in full.
+- Where the OCR lost the other-produce quantity column it is given as `—`. The page prints a figure there in only
+  two rows, both recorded: 1904 Other British Possessions in Asia ("For. 9") and 1905 British East Africa (14).
+- Three digits are broken on the page and take the value the totals require (1901 Queensland total, 1903 Denmark
+  black, 1906 Mauritius black); the notes say so.
+- One figure is kept as printed though probably a misprint: 1903 Italy, value 7877 where the price and the column
+  total imply 7887. The 1903 values therefore add to Rs. 10 less than the printed total.

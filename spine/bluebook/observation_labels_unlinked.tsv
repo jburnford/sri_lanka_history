@@ -1,9 +1,9 @@
 role	label_as_printed	rows
 article	Unenumerated	12174
 country	India, exc. British	8956
-country	Austria	7934
+country	Austria	7931
 article	Other	6392
-country	Other British Possessions in Asia	5642
+country	Other British Possessions in Asia	5652
 article	Apparel, made up	3738
 article	Furniture	3603
 article	Hardware	3489
@@ -11,8 +11,8 @@ article	Unenumerated, dutiable	3282
 article	Curios and fancy articles	2754
 article	Plants and roots	2616
 article	Oil, other	2484
+country	India (exc. British)	2370
 article	Piece goods	2367
-country	India (exc. British)	2367
 article	Pictures	2082
 country	Ships Stores	2037
 article	Carpets	1953
@@ -32,7 +32,7 @@ article	Jewellery	1383
 article	Seeds, other	1380
 article	Goods manufactured wholly or in part not elsewhere specified	1368
 country	Other British Possessions	1281
-country	Russia in Asia	1225
+country	Russia in Asia	1230
 article	Piece goods, dyed	1218
 article	Seeds, rubber	1212
 article	Chemists' sundries	1203
@@ -46,15 +46,15 @@ article	Stones, worked	1080
 article	Perfumery	1062
 article	Thread	1053
 article	Books	1050
+country	Turkey in Europe	1048
 article	Skins, dressed	1044
-country	Turkey in Europe	1043
 article	Curios and Fancy Articles	1032
 article	Made up	1026
 article	Natural history specimens	1005
 article	Cement	1002
 article	Satin	1002
 article	Piece goods, bleached	993
-country	Other British Possessions in Africa	986
+country	Other British Possessions in Africa	989
 article	Handkerchiefs, scarves, and shawls	984
 article	Confectionery and preserves	984
 article	Piece goods, other	981
@@ -82,8 +82,8 @@ article	Gunny bags	825
 article	Furniture—contd.	813
 article	Umbrellas	810
 country	Other Foreign Countries in Europe	797
+country	Newfoundland	792
 article	Aerated and mineral waters	792
-country	Newfoundland	788
 article	Piece goods, printed	786
 article	Arms, guns, double	777
 measure	Other Grain.	774
@@ -333,10 +333,10 @@ country	Latvia	233
 article	Mining and quarry products, manufactured, not elsewhere specified	231
 article	Clocks and watches: Clocks, complete	231
 article	Plate— Silver or Silver-gilt	231
+country	Other Foreign Countries in Australasia	229
 article	Dogs	228
 article	Tin slabs	228
 article	Cards, playing	228
-country	Other Foreign Countries in Australasia	228
 article	Fertilizers	228
 article	Electrical goods and apparatus of all descriptions	228
 article	Implement and tools and parts thereof (except machine tools), other	228
@@ -440,6 +440,7 @@ article	Iron and steel plates and sheets not galvanized, not tinned	177
 article	Glass beads and bangles	177
 article	Other foodstuffs for animals	177
 article	Clocks and watches: Watches, complete	177
+country	Other For. Coun. in Africa	175
 article	Prime movers, not electrical, internal combustion	175
 article	Printing and bookbinding machinery	175
 article	Curry stuffs, mathe seed	174
@@ -450,7 +451,6 @@ article	Bolts and nuts	174
 article	Beef— Tinned	174
 article	Confectionery and Preserves	174
 country	India (non-British)	174
-country	Other For. Coun. in Africa	172
 article	Quicksilver	171
 article	Yellow metal	171
 article	Aërated and Mineral Waters	171
@@ -504,7 +504,6 @@ article	Mats, mat bags, and baskets—contd.	150
 article	Plate, nickel plate	150
 article	Cotton yarn and twist, gray	150
 article	Cotton waste	150
-article	For. Coun— Tea	150
 country	Ships' Stores	150
 article	Alizarine	147
 article	Explosives, fuse	147
@@ -529,7 +528,7 @@ article	Brass and alloys of copper: Manufactures of brass or copper not elsewher
 article	Grain— Gram	144
 article	Iron— Nails and Rivets	144
 article	Leather Articles— Harness and Saddlery	144
-country	Other For. Coun. in America	142
+country	Other For. Coun. in America	143
 article	Gold leaf	141
 article	Pitch	141
 article	Abrasives manufactured, cement, per barrel not exceeding 5 cwt. gross	141
@@ -662,6 +661,7 @@ article	Hollow ware (household, kitchen, &c., utensils enamelled or tinned)	108
 article	Coffee— Arabian— Native	108
 article	Fluembago	108
 measure	Miscellaneous	106
+country	Other For. Coun. in Australasia	106
 country	Anglo-Egyptian Soudan	106
 article	Cider	105
 article	Explosives, dynamite	105
@@ -678,7 +678,6 @@ country	Other For. Countries in Africa	103
 article	Arms, rifles, magazines	102
 article	Nets, fishing	102
 country	In America	102
-country	Other For. Coun. in Australasia	102
 article	Cycles and parts	102
 article	Plate, silver or silver-gilt— No. of	102
 article	Salt, other	102
@@ -868,6 +867,7 @@ article	Zinc— Perforated	69
 article	Electric Materials	69
 article	Gunny Bags	69
 article	Painters' Colours	69
+country	Other For. Coun. in Asia	68
 article	Animal, refined : Dripping	66
 article	Fertilizers, kainit	66
 article	Tanks and drums of iron and steel, black painted or galvanized, except drums for oil	66
@@ -883,7 +883,6 @@ article	Nails and Rivets	66
 article	Sugar— Refined or Candied	66
 article	fibre— Palmirah	66
 article	Machinery— Other*	66
-country	Other For. Coun. in Asia	64
 country	British Colonies	63
 article	Stone, coral	63
 article	Steelware	63
@@ -1725,6 +1724,7 @@ measure	Pastur- age	8
 measure	Horned Cattle	8
 article	Ammunition, other accessories, including detonators	8
 country	Other For. Conn. in Australasia	7
+country	Zanzibar Austria	7
 country	Serb Croat Slovene State (Jugo-Slavia)	7
 country	Serb-Croat Slovene State (Iugo Slavia)	7
 country		7

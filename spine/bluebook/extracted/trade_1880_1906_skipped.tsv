@@ -216,27 +216,6 @@ bb1901:p624:t1	5	"[""Varnish"", ""United Kingdom ... cwt. Br. Col.-- British Ind
 bb1901:p624:t1	6	"[""Watches"", ""United Kingdom ... No. Br. Col.-- British India ... \"" South Australia ... \"" For. Coun.-- China ... \"" France ... \"" Germany ... \"" Switzerland ... \"""", ""3421 4646 2 1 1057 350 279 9756"", ""3483 4646 2 1 1057 350 279 9818"", ""40321 63814 16 32 3417 1758 1659 111017""]"	figures beyond layout or a figure cell is not a plain number
 bb1901:p624:t1	7	"[""Unenumerated-- Dutiable"", ""United Kingdom ... No. Br. Col.-- Aden ... \"" British India ... \"" Burma ... \"" Hongkong ... \"" Maldive Islands ... \"" Natal ... \"" New South Wales ... \"" Straits Settlements ... \"" Victoria ... \"""", ""173760 67 94994 125 1604 47 1 4 404 142"", ""174212 67 94990 125 1604 47 1 4 404 142"", ""383301 217 73694 21838 186 24 75 84 2727 3167""]"	figures beyond layout or a figure cell is not a plain number
 bb1901:p633:t1	12	"[""(2) Food and Drink—contd. Cinnamon, Plantation—contd."", ""Wild ..."", ""United Kingdom ... cwt."", ""176"", ""—"", ""176"", ""591"", ""—"", ""591""]"	figures with no article heading above them
-bb1901:p634:t1	40	"[""Tea ..."", ""United Kingdom ... lb."", ""102637473"", ""260949"", ""—"", ""102698422"", ""33956479"", ""—""]"	tea component columns or totals are unreadable
-bb1901:p634:t1	42	"["""", ""Aden ... \"""", ""7419"", ""—"", ""—"", ""7419"", ""2448"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	43	"["""", ""British India ... \"""", ""1132790"", ""785"", ""—"", ""1133575"", ""374080"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	44	"["""", ""British East Africa ... \"""", ""28700"", ""—"", ""—"", ""28700"", ""9471"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	45	"["""", ""British West Indies ... \"""", ""30147"", ""7150"", ""—"", ""37297"", ""12308"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	46	"["""", ""Burma ... \"""", ""10648"", ""17443"", ""—"", ""28091"", ""9270"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	47	"["""", ""Canada ... \"""", ""2828457"", ""549013"", ""—"", ""3377470"", ""1114565"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	48	"["""", ""Cape Colony ... \"""", ""85985"", ""—"", ""—"", ""85985"", ""28375"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	49	"["""", ""Gibraltar ... \"""", ""2500"", ""—"", ""—"", ""2500"", ""825"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	50	"["""", ""Hongkong ... \"""", ""434766"", ""403"", ""—"", ""435169"", ""143606"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	51	"["""", ""Malta ... \"""", ""365288"", ""6825"", ""—"", ""372113"", ""122797"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	52	"["""", ""Maldives Islands ... \"""", ""780"", ""—"", ""—"", ""780"", ""257"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	53	"["""", ""Mauritius ... \"""", ""58866"", ""—"", ""—"", ""58866"", ""19426"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	54	"["""", ""Natal ... \"""", ""55627"", ""—"", ""—"", ""55627"", ""18357"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	55	"["""", ""Newfoundland ... \"""", ""170877"", ""—"", ""—"", ""170877"", ""56389"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	56	"["""", ""New South Wales ... \"""", ""7160537"", ""1714"", ""—"", ""7162251"", ""2363543"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	57	"["""", ""New Zealand ... \"""", ""3300723"", ""—"", ""—"", ""3300723"", ""1089239"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	58	"["""", ""Other British Possessions in Asia ... \"""", ""5745"", ""—"", ""—"", ""5745"", ""1896"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	59	"["""", ""Queensland ... \"""", ""779325"", ""—"", ""—"", ""779326"", ""257177"", ""—""]"	tea component columns or totals are unreadable
-bb1901:p634:t1	60	"["""", ""South Australia ... \"""", ""1913880"", ""1262"", ""—"", ""1915142"", ""631997"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1901:p634:t1	61	"["""", ""Straits Settlements ... \"""", ""128851"", ""—"", ""—"", ""128851"", ""42521"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
 bb1901:p638:t1	66	"["""", ""Russia in Europe ... \"""", ""1 case butterflies"", ""—"", ""1 case butterflies"", ""75"", ""—"", ""75""]"	figures beyond layout or a figure cell is not a plain number
 bb1901:p638:t1	69	"["""", """", ""1 case butterflies"", ""—"", ""1 case butterflies"", ""—"", ""—"", ""—""]"	figures with no article heading above them
 bb1901:p639:t1	13	"["""", ""For. Coun.—"", ""3"", ""—"", ""3"", ""280"", ""—"", ""280""]"	country alignment uncertain: figures on a country-group marker
@@ -435,43 +414,6 @@ bb1902:p650:t1	5	"["""", ""Br. Col.—"", ""—"", ""—"", ""—"", ""—"", ""
 bb1902:p650:t1	6	"["""", ""British India ... \"""", ""—"", ""21"", ""21"", ""—"", ""171"", ""171""]"	country alignment uncertain: figures on a country-group marker
 bb1902:p650:t1	7	"["""", ""Straits Settlements \"""", ""—"", ""10"", ""10"", ""—"", ""100"", ""100""]"	country alignment uncertain: figures on a country-group marker
 bb1902:p650:t1	8	"["""", """", ""—"", ""73"", ""73"", ""—"", ""876"", ""876""]"	country alignment uncertain: figures on a country-group marker
-bb1902:p650:t1	29	"["""", ""United Kingdom ... lb."", ""103182944"", ""411514"", ""—"", ""103593858"", ""37293789"", ""—""]"	tea component columns or totals are unreadable
-bb1902:p650:t1	31	"["""", ""Aden ... \"""", ""6820"", ""—"", ""—"", ""6820"", ""2383"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	32	"["""", ""British Guiana ... \"""", ""250"", ""—"", ""—"", ""250"", ""90"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	33	"["""", ""British East Africa ... \"""", ""11740"", ""—"", ""—"", ""11740"", ""4227"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	34	"["""", ""British India ... \"""", ""811581"", ""27760"", ""—"", ""839341"", ""302162"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	35	"["""", ""British West Indies ... \"""", ""39250"", ""—"", ""—"", ""39250"", ""14130"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	36	"["""", ""Burma ... \"""", ""6298"", ""1486"", ""—"", ""7784"", ""2802"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	37	"["""", ""Canada ... \"""", ""4251367"", ""736534"", ""—"", ""4987901"", ""1795644"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	38	"["""", ""Cape Colony ... \"""", ""251183"", ""—"", ""—"", ""251183"", ""90426"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	39	"["""", ""Gibraltar ... \"""", ""3500"", ""—"", ""—"", ""3500"", ""1260"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	40	"["""", ""Hongkong ... \"""", ""280572"", ""24080"", ""—"", ""304652"", ""109675"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	41	"["""", ""Maldiv Islands ... \"""", ""802"", ""—"", ""—"", ""802"", ""289"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	42	"["""", ""Malta ... \"""", ""351665"", ""—"", ""—"", ""351565"", ""126563"", ""—""]"	tea component columns or totals are unreadable
-bb1902:p650:t1	43	"["""", ""Mauritius ... \"""", ""76389"", ""—"", ""—"", ""76389"", ""27500"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	44	"["""", ""Natal ... \"""", ""130535"", ""—"", ""—"", ""130535"", ""46993"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	45	"["""", ""Newfoundland ... \"""", ""147063"", ""250"", ""—"", ""147313"", ""53032"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	46	"["""", ""New South Wales ... \"""", ""6276506"", ""—"", ""—"", ""6276506"", ""2259542"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	47	"["""", ""New Zealand ... \"""", ""3114574"", ""75"", ""—"", ""3114649"", ""1121274"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	48	"["""", ""Other British Possessions in Africa ... \"""", ""41518"", ""—"", ""—"", ""41518"", ""14947"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	49	"["""", ""Other British Possessions in Asia ... \"""", ""4557"", ""—"", ""—"", ""4557"", ""1640"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	50	"["""", ""Queensland ... \"""", ""875025"", ""—"", ""—"", ""875025"", ""315009"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	51	"["""", ""South Australia ... \"""", ""1423006"", ""—"", ""—"", ""1423006"", ""512282"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	52	"["""", ""Straits Settlements ... \"""", ""212353"", ""—"", ""—"", ""212353"", ""76447"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	53	"["""", ""Tasmania ... \"""", ""90219"", ""—"", ""—"", ""90219"", ""32479"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	54	"["""", ""Victoria ... \"""", ""6362478"", ""—"", ""—"", ""6362478"", ""2290492"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	55	"["""", ""West Australia ... \"""", ""693467"", ""—"", ""—"", ""693467"", ""249648"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	56	"["""", ""Zanzibar ... \"""", ""28456"", ""—"", ""—"", ""28456"", ""10245"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	58	"["""", ""Arabia ... \"""", ""3530"", ""—"", ""—"", ""3530"", ""1271"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	59	"["""", ""Algiers ... \"""", ""100"", ""—"", ""—"", ""100"", ""36"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	60	"["""", ""Austria ... \"""", ""67434"", ""—"", ""—"", ""67434"", ""24276"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	61	"["""", ""Belgium ... \"""", ""116300"", ""—"", ""—"", ""116300"", ""41868"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	62	"["""", ""China (excluding Hongkong) ... \"""", ""4244856"", ""2500"", ""—"", ""4247356"", ""1529048"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	63	"["""", ""Cochin China ... \"""", ""130"", ""—"", ""—"", ""130"", ""47"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	64	"["""", ""Denmark ... \"""", ""36563"", ""—"", ""—"", ""36563"", ""13162"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	65	"["""", ""Egypt ... \"""", ""132803"", ""1200"", ""—"", ""134003"", ""48241"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	66	"["""", ""France ... \"""", ""198416"", ""—"", ""—"", ""198416"", ""71430"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
-bb1902:p650:t1	67	"["""", ""Germany ... \"""", ""607063"", ""—"", ""—"", ""607063"", ""218543"", ""—""]"	tea value_total_rs missing: OCR ends at other-produce value
 bb1902:p656:t1	5	"[""Other ..."", ""United Kingdom ... cwt."", ""4"", ""—"", ""4"", ""100"", ""25"", ""125""]"	subgroup letter disagrees with the OCR: (3) Other (4) Miscellaneous
 bb1902:p656:t1	7	"["""", ""British India ... \"""", ""129"", ""41"", ""170"", ""2338"", ""530"", ""2868""]"	subgroup letter disagrees with the OCR: (3) Other (4) Miscellaneous
 bb1902:p656:t1	8	"["""", ""Maldivé Islands ... \"""", ""—"", ""2"", ""2"", ""—"", ""38"", ""38""]"	subgroup letter disagrees with the OCR: (3) Other (4) Miscellaneous
@@ -846,9 +788,6 @@ bb1903:p668:t1	64	"["""", """", ""27"", ""266"", ""35692""]"	home-consumption fi
 bb1903:p672:t1	1	"[""III.--Manufactured Articles--contd. (3) Other--contd."", ""III.--Manufactured Articles--contd. (3) Other--contd."", ""III.--Manufactured Articles--contd. (3) Other--contd."", ""III.--Manufactured Articles--contd. (3) Other--contd."", ""Rs.""]"	country label not readable
 bb1903:p672:t1	52	"[""Unenumerated-- Dutiable"", ""United Kingdom ... No."", ""4904"", ""4904"", ""374429*""]"	figures beyond layout or a figure cell is not a plain number
 bb1903:p673:t1	60	"["""", ""British India ... Bars"", ""1 Bar & 1 Parcel"", ""1 Bar & 1 Parcel"", ""2300""]"	figures beyond layout or a figure cell is not a plain number
-bb1903:p682:t1	37	"["""", ""Gibraltar ... \"""", ""14900"", ""—"", ""—"", ""14900"", ""5811"", ""—"", ""5811""]"	Green quantity withheld: OCR has a dash in a printed blank cell
-bb1903:p682:t1	59	"["""", ""Denmark ... \"""", ""26956"", ""600"", ""—"", ""26556"", ""10357"", ""—"", ""10357""]"	tea component columns or totals are unreadable
-bb1903:p682:t1	62	"["""", ""Germany ... \"""", ""597038"", ""1374"", ""—"", ""598462"", ""233400"", ""—"", ""233400""]"	tea component columns or totals are unreadable
 bb1903:p694:t1	45	"[""Coir— Matting"", """", """", ""445"", ""—"", ""445"", ""5338"", ""—"", ""5338""]"	figures beyond layout or a figure cell is not a plain number
 bb1903:p696:t1	39	"["""", ""British India ... \"" No. 200 2"", ""—"", ""542"", ""No. 200 544"", ""16"", ""4027"", ""4043""]"	figures beyond layout or a figure cell is not a plain number
 bb1903:p696:t1	40	"["""", ""Maldiv Islands ... \"" No. 5700 0"", ""—"", ""No. 1470 17"", ""No. 7170 17"", ""55"", ""762"", ""817""]"	figures beyond layout or a figure cell is not a plain number
@@ -1149,9 +1088,6 @@ bb1904:p680:t1	9	"["""", """", ""519"", ""519"", ""23253""]"	collapsed article b
 bb1904:p680:t1	10	"[""Watches"", ""United Kingdom ... No. Br. Col.— British India ... \"" Straits Settlements ... \"" For. Coun.— Austria ... \"" Egypt ... \"" France ... \"" Germany ... \"" Switzerland ... \"" U. S. of America ... \"""", ""3299 2393 2 72 10 81 72 471 1828"", ""3300 2393 2 72 10 81 72 471 1828"", ""40992 37392 35 177 2511 535 177 3512 7739""]"	figures beyond layout or a figure cell is not a plain number
 bb1904:p680:t1	11	"["""", """", ""8228"", ""8229"", ""93070""]"	collapsed article block or ambiguous units: unit contains country list, fragment, or unreadable brace
 bb1904:p680:t1	12	"[""Unenumerated— Dutiable"", ""United Kingdom ... No. Br. Col.— Aden ... \"" British India ... \"" Burma ... \"" Hong Kong ... \"" Maldiv Islands ... \"" Natal ... \"" Straits Settlements ... \"" Victoria ... \"" West Australia ... \"""", ""5151 9 2168 14 301 1 3 24 36 1"", ""5120 9 2169 14 301 1 3 24 36 1"", ""462826 498 59088 162 2559 8 114 1356 3600 240""]"	figures beyond layout or a figure cell is not a plain number
-bb1904:p690:t1	37	"["""", ""Canada ... \"""", ""4381899"", ""1584836"", ""5966737"", ""2148025"", ""—"", ""2148025""]"	tea component columns or totals are unreadable
-bb1904:p690:t1	49	"["""", ""Other British Possessions in Asia ... \"""", ""47369"", ""—"", ""4745"", ""1709"", ""—"", ""1709""]"	tea component columns or totals are unreadable
-bb1904:p691:t1	26	"["""", ""For."", ""152534484"", ""95394849"", ""157929342"", ""56854563"", ""—"", ""56854563""]"	tea component columns or totals are unreadable
 bb1904:p692:t1	3	"[""II.—Raw Materials. (1) Textile— (Cotton Kapok)"", ""United Kingdom ... lb. Br. Col.— British India ... \"" Maldiv Islands ... \"" Natal ... \"" Victoria ... \"" For. Coun.— Belgium ... \"" China ... \"" Germany ... \"" Holland ... \"" India (exc. British) ... \"" Italy ... \"" Japan ... \"""", ""18513 86610 4312 1280 4178 90 86 4950 50897 4200 2340 112"", ""— — — — — — — — — — — — —"", ""18513 86610 4312 1280 4178 90 86 4950 50897 4200 2340 112"", ""3731 7416 355 304 420 6 6 1465 10724 305 633 10"", ""— — — — — — — — — — — — —"", ""3731 7416 355 304 420 6 6 1465 10724 305 633 10""]"	figures beyond layout or a figure cell is not a plain number
 bb1904:p692:t1	4	"["""", """", ""177568"", ""—"", ""177568"", ""25375"", ""—"", ""25375""]"	collapsed article block or ambiguous units: unit contains country list, fragment, or unreadable brace
 bb1904:p692:t1	5	"[""(2) Metal— Unenumerated ..."", ""United Kingdom ... cwt. Br. Col.— British India ... \"" Hong Kong ... \"" Maldiv Islands ... \"" Other British Possessions in Asia ... \"" For. Coun.— India (exc. British) ... \"""", ""— — — — — — — — — —"", ""956 11974 — 53 33 — — — — —"", ""956 11974 — 53 33 — — — — —"", ""— — — — — — — — — —"", ""4680 27753 5 191 400 2 — — — —"", ""4680 27753 5 191 400 2 — — — —""]"	figures beyond layout or a figure cell is not a plain number
@@ -1573,8 +1509,6 @@ bb1905:p708:t1	54	"["""", ""Egypt ... \"""", ""—"", ""4"", ""4"", ""—"", ""3
 bb1905:p708:t1	55	"["""", ""Germany ... \"""", ""—"", ""34"", ""34"", ""—"", ""306"", ""306""]"	collapsed article block or ambiguous units: unit contains country list, fragment, or unreadable brace
 bb1905:p708:t1	56	"["""", ""India (exc. British) ... \"""", ""—"", ""6"", ""6"", ""—"", ""54"", ""54""]"	collapsed article block or ambiguous units: unit contains country list, fragment, or unreadable brace
 bb1905:p708:t1	57	"["""", """", ""—"", ""12"", ""12"", ""—"", ""108"", ""108""]"	collapsed article block or ambiguous units: unit contains country list, fragment, or unreadable brace
-bb1905:p709:t1	34	"[""Tea ..."", ""United Kingdom ... lb."", ""11171903"", ""264807"", ""—"", ""111983810"", ""39194333"", ""39194333""]"	tea component columns or totals are unreadable
-bb1905:p709:t1	37	"["""", ""British East Africa ... \"""", ""17603"", ""—"", ""17617"", ""6161"", ""5"", ""6166""]"	tea component columns or totals are unreadable
 bb1905:p711:t1	11	"["""", ""United Kingdom ... lb."", ""Ceylon Kapok or Tree Cotton. 168"", ""Produce Cotton for Spinning. —"", ""Total. 168"", ""100"", ""—"", ""100""]"	figures beyond layout or a figure cell is not a plain number
 bb1905:p712:t1	3	"[""Croton Seed—contd."", ""For. Coun.— Germany ... cwt. U. S. of America \"""", ""— 63"", ""— —"", ""— 63"", ""15 1209"", ""— —"", ""15 1209""]"	figures beyond layout or a figure cell is not a plain number
 bb1905:p711:t1	63	"[""Croton Seed"", ""United Kingdom ... cwt."", ""57"", ""—"", ""57"", ""2450"", ""—"", ""2450""]"	collapsed article block or ambiguous units: unit contains country list, fragment, or unreadable brace
@@ -1761,7 +1695,6 @@ bb1906:p702:t1	9	"["""", """", ""7666"", ""7646"", ""59356""]"	collapsed article
 bb1906:p702:t1	10	"[""Unenumerated— Dutiable ..."", ""United Kingdom ... No. Br. Col.-- Aden ... \"" British India ... \"" Burma ... \"" Hong Kong ... \"" Maldive Islands ... \"" Malta ... \"" Mauritius ... \"" Natal ... \"" South Australia ... \"" Straits Settlements ... \"" Victoria ... \"" Zanzibar ... \"" For. Coun.-- Austria ... \"" Belgium ... \"" China ... \"" Egypt ... \"" France ... \"""", ""6094 6 2567 74 17 1 26 2 1 28 95 1 67 126 18 3 149"", ""7637 6 2567 74 17 1 26 2 1 28 95 1 68 126 18 3 149"", ""673894 310 83683 550 250 60 8 77 162 74 843 504 1 3397 3675 334 311 12403""]"	figures beyond layout or a figure cell is not a plain number
 bb1906:p702:t1	11	"["""", ""Carried over ..."", ""9275"", ""10819"", ""780536""]"	carried over / brought forward, not data
 bb1906:p703:t1	5	"["""", ""Brought forward ..."", ""9275"", ""10819"", ""Rs. 780536""]"	carried over / brought forward, not data
-bb1906:p713:t1	29	"["""", """", ""166742132"", ""8784994"", ""20"", ""170527146"", ""61389765"", ""7"", ""61389772""]"	tea component columns or totals are unreadable
 bb1906:p713:t1	51	"[""Unenumerated ..."", """", """", ""845"", ""2052"", ""2897"", ""32816"", ""30594"", ""63410""]"	figures beyond layout or a figure cell is not a plain number
 bb1906:p715:t1	9	"[""Myrobolans..."", ""Br. Col.—"", ""4"", ""25"", ""29"", ""50"", ""250"", ""300""]"	country alignment uncertain: figures on a country-group marker
 bb1906:p716:t1	3	"["""", ""For. Coun.—Austria cwt."", ""1209"", ""—"", ""1209"", ""6855"", ""—"", ""6855""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
