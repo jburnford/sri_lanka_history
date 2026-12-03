@@ -71,9 +71,15 @@ page images by readers who had not seen the extraction.
     for that block): all 346 country rows and the six total rows. The OCR was mostly sound; 19 rows needed a
     digit, a column or a line alignment fixed from the page. Every row and every column now adds to the printed
     total (144.3, 150.8, 149.2, 157.9, 170.2 and 170.5 million lb), except one value in 1903 that the page itself
-    misprints by Rs. 10. The graph has 504,312 observations. Not yet done the same way: cinnamon exports
-    1901–1903 (short by Rs. 0.1–0.7 million), one coconut article in 1902, coir in 1905, and every export article
-    whose printed total was not read. Tea 1907 (other reader) still adds to about 240 million lb, too high.
+    misprints by Rs. 10.
+    **Cinnamon, desiccated coconut and coir fibre recovered the same way, 3 Dec 2026**
+    (`bluebook/page_readings/trade/other_exports_1901_1906.tsv`, 213 rows): plantation cinnamon 1901, 1902,
+    1903 and 1905, desiccated coconut 1902, coir fibre 1902, 1903, 1905 and 1906. Nine rows were corrected from
+    the page, among them the United Kingdom cinnamon row of 1901 (lost entirely by the OCR) and the first page
+    of coir in 1905 (one merged OCR cell). All nine blocks add to their printed totals in every column, except
+    the 1902 desiccated coconut total quantity, which the page misprints by 2 cwt. The graph has 504,549
+    observations. Still unknown: every other export article whose printed total was not read (15% of figures),
+    and import articles generally. Tea 1907 (other reader) still adds to about 240 million lb, too high.
     1880–1900 (Codex): `extracted/trade_1880_1900.tsv.gz`, 95,312 figures, but only 1,288 of 2,760 articles agree
     with their printed totals. Neither file is in the linker's `ACCEPTED` list.
 - **Organisation names (proposal, not loaded).** `grounding/org_job/`: Codex Sol grouped the 2,265 most frequent

@@ -83,10 +83,6 @@ year_volume	flow	article_as_printed	article_start_table	total_table_id	total_row
 1901	import	Unenumerated— Dutiable	bb1901:p625:t1	bb1901:p625:t1	18	value_total_rs	551013	65500	-485513	0	continued from an earlier page
 1901	import	Gold— Coin	bb1901:p625:t1	bb1901:p625:t1	52	quantity_total	26080	26085	5	0	unit No.
 1901	export	Grain— Rice	bb1901:p632:t1	bb1901:p632:t1	10	value_other_produce_rs	9126	6126	-3000	0	
-1901	export	Spices— Cinnamon, Plantation	bb1901:p633:t1	bb1901:p633:t1	11	quantity_ceylon_produce	39444	28639	-10805	0	continued from an earlier page; unit cwt.
-1901	export	Spices— Cinnamon, Plantation	bb1901:p633:t1	bb1901:p633:t1	11	quantity_total	39444	28639	-10805	0	continued from an earlier page; unit cwt.
-1901	export	Spices— Cinnamon, Plantation	bb1901:p633:t1	bb1901:p633:t1	11	value_ceylon_produce_rs	2385573	1732086	-653487	0	continued from an earlier page
-1901	export	Spices— Cinnamon, Plantation	bb1901:p633:t1	bb1901:p633:t1	11	value_total_rs	2385573	1732086	-653487	0	continued from an earlier page
 1901	export	"France """	bb1901:p633:t1	bb1901:p633:t1	20	quantity_ceylon_produce	366	21	-345	0	
 1901	export	"France """	bb1901:p633:t1	bb1901:p633:t1	20	quantity_total	366	21	-345	0	
 1901	export	"France """	bb1901:p633:t1	bb1901:p633:t1	20	value_ceylon_produce_rs	1229	70	-1159	0	
@@ -283,10 +279,7 @@ year_volume	flow	article_as_printed	article_start_table	total_table_id	total_row
 1902	export	Cacao	bb1902:p645:t1	bb1902:p645:t1	45	quantity_total	61476	61475	-1	0	unit cwt.
 1902	export	Cacao	bb1902:p645:t1	bb1902:p645:t1	45	value_ceylon_produce_rs	2537764	2537778	14	0	
 1902	export	Cacao	bb1902:p645:t1	bb1902:p645:t1	45	value_total_rs	2537764	2537778	14	0	
-1902	export	cont	bb1902:p646:t1	bb1902:p646:t1	17	quantity_ceylon_produce	239460	144137	-95323	0	
-1902	export	cont	bb1902:p646:t1	bb1902:p646:t1	17	quantity_total	239460	144139	-95321	0	
-1902	export	cont	bb1902:p646:t1	bb1902:p646:t1	17	value_ceylon_produce_rs	2870549	977698	-1892851	0	
-1902	export	cont	bb1902:p646:t1	bb1902:p646:t1	17	value_total_rs	2870549	977698	-1892851	0	
+1902	export	Cocoanut— Desiccated	bb1902:p645:t1	bb1902:p646:t1	17	quantity_total	239460	239462	2	0	read from the page image
 1902	export	Cocoanut— Fresh	bb1902:p646:t1	bb1902:p646:t1	36	value_ceylon_produce_rs	711918	711920	2	0	
 1902	export	Cocoanut— Fresh	bb1902:p646:t1	bb1902:p646:t1	36	value_total_rs	711918	711920	2	0	
 1902	export	Coffee— Arabian— Plantation	bb1902:p646:t1	bb1902:p646:t1	71	quantity_ceylon_produce	10315	10322	7	0	unit cwt.
@@ -296,10 +289,6 @@ year_volume	flow	article_as_printed	article_start_table	total_table_id	total_row
 1902	export	Fish, cured and salted	bb1902:p647:t1	bb1902:p647:t1	28	value_total_rs	47645	47648	3	0	
 1902	export	Fruit— Preserved	bb1902:p647:t1	bb1902:p647:t1	45	value_other_produce_rs	4694	4684	-10	0	
 1902	export	Fruit— Preserved	bb1902:p647:t1	bb1902:p647:t1	45	value_total_rs	4856	4846	-10	0	
-1902	export	Spices— Cinnamon, Plantation	bb1902:p648:t1	bb1902:p648:t1	70	quantity_ceylon_produce	38655	27848	-10807	2	unit cwt.
-1902	export	Spices— Cinnamon, Plantation	bb1902:p648:t1	bb1902:p648:t1	70	quantity_total	38655	27848	-10807	2	unit cwt.
-1902	export	Spices— Cinnamon, Plantation	bb1902:p648:t1	bb1902:p648:t1	70	value_ceylon_produce_rs	2467854	1777935	-689919	2	
-1902	export	Spices— Cinnamon, Plantation	bb1902:p648:t1	bb1902:p648:t1	70	value_total_rs	2467854	1777935	-689919	2	
 1902	export	Spices— Nutmegs	bb1902:p649:t1	bb1902:p649:t1	35	value_ceylon_produce_rs	3194	3294	100	0	
 1902	export	Spices— Nutmegs	bb1902:p649:t1	bb1902:p649:t1	35	value_total_rs	3231	3331	100	0	
 1902	export	Unenumerated	bb1902:p651:t1	bb1902:p651:t1	47	value_ceylon_produce_rs	18260	18310	50	0	
@@ -318,10 +307,6 @@ year_volume	flow	article_as_printed	article_start_table	total_table_id	total_row
 1902	export	Shells	bb1902:p653:t1	bb1902:p653:t1	47	quantity_total	973	971	-2	0	
 1902	export	Shells	bb1902:p653:t1	bb1902:p653:t1	47	value_ceylon_produce_rs	32623	32613	-10	0	
 1902	export	Shells	bb1902:p653:t1	bb1902:p653:t1	47	value_total_rs	32623	32613	-10	0	
-1902	export	Fibre— Coir	bb1902:p653:t1	bb1902:p654:t1	15	quantity_ceylon_produce	121971	122936	965	0	unit cwt.
-1902	export	Fibre— Coir	bb1902:p653:t1	bb1902:p654:t1	15	quantity_total	121971	122936	965	0	unit cwt.
-1902	export	Fibre— Coir	bb1902:p653:t1	bb1902:p654:t1	15	value_ceylon_produce_rs	778174	793081	14907	0	
-1902	export	Fibre— Coir	bb1902:p653:t1	bb1902:p654:t1	15	value_total_rs	778174	793081	14907	0	
 1902	export	Fibre— Kitul	bb1902:p654:t1	bb1902:p654:t1	20	value_ceylon_produce_rs	73164	73214	50	0	
 1902	export	Fibre— Kitul	bb1902:p654:t1	bb1902:p654:t1	20	value_total_rs	73164	73214	50	0	
 1902	export	Fibre— Palmirah	bb1902:p654:t1	bb1902:p654:t1	30	quantity_ceylon_produce	6652	6602	-50	0	unit cwt.
@@ -430,14 +415,10 @@ year_volume	flow	article_as_printed	article_start_table	total_table_id	total_row
 1903	export	Fish, cured and salted	bb1903:p679:t1	bb1903:p679:t1	34	value_other_produce_rs	20353	17353	-3000	0	
 1903	export	Fish, cured and salted	bb1903:p679:t1	bb1903:p679:t1	34	value_total_rs	26684	23684	-3000	0	
 1903	export	Spices— Cardamoms	bb1903:p680:t1	bb1903:p680:t1	43	value_ceylon_produce_rs	907419	907416	-3	0	
-1903	export	Spices— Cinnamon, Plantation	bb1903:p680:t1	bb1903:p680:t1	70	value_ceylon_produce_rs	2444524	2344524	-100000	0	
-1903	export	Spices— Cinnamon, Plantation	bb1903:p680:t1	bb1903:p680:t1	70	value_total_rs	2444524	2344524	-100000	0	
 1903	export	Tea	bb1903:p682:t1	bb1903:p683:t1	27	value_ceylon_produce_rs	58198622	58198612	-10	0	read from the page image
 1903	export	Tea	bb1903:p682:t1	bb1903:p683:t1	27	value_total_rs	58198622	58198612	-10	0	read from the page image
 1903	export	Unenumerated	bb1903:p683:t1	bb1903:p683:t1	44	value_ceylon_produce_rs	15909	11421	-4488	0	
 1903	export	Unenumerated	bb1903:p685:t1	bb1903:p685:t1	24	value_total_rs	4920	4691	-229	0	
-1903	export	Fibre— Coir	bb1903:p685:t1	bb1903:p686:t1	11	value_ceylon_produce_rs	793134	793234	100	0	
-1903	export	Fibre— Coir	bb1903:p685:t1	bb1903:p686:t1	11	value_total_rs	793134	793234	100	0	
 1903	export	fibre— Palmirah	bb1903:p686:t1	bb1903:p686:t1	31	value_other_produce_rs	87456	87459	3	0	
 1903	export	Plants and Roots	bb1903:p687:t1	bb1903:p687:t1	23	value_ceylon_produce_rs	6548	7048	500	0	
 1903	export	Palu	bb1903:p689:t1	bb1903:p689:t1	23	quantity_ceylon_produce	137	144	7	0	unit tons
@@ -634,10 +615,6 @@ year_volume	flow	article_as_printed	article_start_table	total_table_id	total_row
 1905	export	(Cotton Kapok and Spinning)	bb1905:p711:t1	bb1905:p711:t1	23	value_total_rs	23695	19995	-3700	1	
 1905	export	Arecanuts	bb1905:p711:t1	bb1905:p711:t1	53	value_ceylon_produce_rs	1525916	1526096	180	0	
 1905	export	Arecanuts	bb1905:p711:t1	bb1905:p711:t1	53	value_total_rs	1525916	1526096	180	0	
-1905	export	Fibre— Coir	bb1905:p713:t1	bb1905:p713:t1	15	quantity_ceylon_produce	150841	75262	-75579	0	continued from an earlier page; unit cwt.
-1905	export	Fibre— Coir	bb1905:p713:t1	bb1905:p713:t1	15	quantity_total	150841	75262	-75579	0	continued from an earlier page; unit cwt.
-1905	export	Fibre— Coir	bb1905:p713:t1	bb1905:p713:t1	15	value_ceylon_produce_rs	927672	462862	-464810	0	continued from an earlier page
-1905	export	Fibre— Coir	bb1905:p713:t1	bb1905:p713:t1	15	value_total_rs	927672	462862	-464810	0	continued from an earlier page
 1905	export	Stones— Coral	bb1905:p715:t1	bb1905:p715:t1	42	quantity_ceylon_produce	9299	600	-8699	0	
 1905	export	Stones— Coral	bb1905:p715:t1	bb1905:p715:t1	42	quantity_total	9299	600	-8699	0	
 1905	export	Stones— Coral	bb1905:p715:t1	bb1905:p715:t1	42	value_ceylon_produce_rs	1492	150	-1342	0	

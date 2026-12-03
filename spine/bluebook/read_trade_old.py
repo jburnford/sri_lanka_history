@@ -1159,41 +1159,63 @@ def write(path, fields, rows):
             w = csv.writer(f, delimiter="\t", lineterminator="\n"); w.writerow(fields); w.writerows(rows)
 
 
-TEA_READING = BB / "page_readings/trade/tea_exports_1901_1906.tsv"
-TEA_COLUMNS = [("black", EXPORT[0], "component black"), ("green", EXPORT[0], "component green"),
-               ("other_produce", EXPORT[1], ""), ("quantity_total", EXPORT[2], ""),
-               ("value_ceylon_produce_rs", EXPORT[3], ""), ("value_other_produce_rs", EXPORT[4], ""),
-               ("value_total_rs", EXPORT[5], "")]
+READINGS = BB / "page_readings/trade"
 
 
-def apply_tea_reading(rows, skipped, checks):
-    """Replace the tea export block of 1901-1906 with the reading made from the page images.
+def reading_rows():
+    """The page readings of export blocks, in one shape: one dict per printed row."""
+    out = []
+    for r in csv.DictReader((READINGS / "tea_exports_1901_1906.tsv").open(newline=""), delimiter="\t"):
+        out.append(dict(r, article_as_printed="Tea", unit="lb.", component_1="black", component_2="green",
+                        quantity_1=r["black"], quantity_2=r["green"]))
+    out += list(csv.DictReader((READINGS / "other_exports_1901_1906.tsv").open(newline=""), delimiter="\t"))
+    return out
 
-    The OCR of these pages drops a column or a digit in places, and the reader
-    withheld the rows it could not reconcile (the United Kingdom among them).
-    The reading file holds every row of the block, checked against the printed
-    totals; see page_readings/README.md.
+
+def reading_columns(r):
+    cols = [("quantity_1", EXPORT[0], "component " + r["component_1"] if r["component_1"] else "")]
+    if r["component_2"]: cols.append(("quantity_2", EXPORT[0], "component " + r["component_2"]))
+    return cols + [("other_produce", EXPORT[1], ""), ("quantity_total", EXPORT[2], ""),
+                   ("value_ceylon_produce_rs", EXPORT[3], ""), ("value_other_produce_rs", EXPORT[4], ""),
+                   ("value_total_rs", EXPORT[5], "")]
+
+
+def apply_page_readings(rows, skipped, checks, meta):
+    """Replace export blocks of 1901-1906 with the readings made from the page images.
+
+    The OCR of these blocks drops a column, a digit or a whole row in places,
+    and the reader withheld the rows it could not reconcile (the United Kingdom
+    tea rows among them). The reading files hold every row of each block,
+    checked against the printed totals; see page_readings/README.md.
     """
-    reading = list(csv.DictReader(TEA_READING.open(newline=""), delimiter="\t"))
+    reading = reading_rows()
     span = {}
     for r in reading:
         a, b = span.get(r["table_id"], (10**9, -1))
         span[r["table_id"]] = (min(a, int(r["source_row"])), max(b, int(r["source_row"])))
     def inside(table, row):
         return table in span and span[table][0] <= int(row) <= span[table][1]
+    page = {}
+    for r in rows:
+        if r[4] == "export": page.setdefault(r[0], r)
     out, context, placed = [], {}, set()
     def emit(table):
         if table in placed: return
         placed.add(table)
-        base = context.get(table) or next(v for k, v in context.items() if k[:6] == table[:6])
+        base = context.get(table) or page.get(table)
+        if base is None:
+            # A table the reader took nothing from: page fields from the table itself,
+            # class and group from the next page of the same block.
+            later = min((t for t in page if t[:7] == table[:7] and t > table), default=None)
+            base = list(page[later]); base[2], base[3] = meta[table]
         for r in (x for x in reading if x["table_id"] == table):
             total = r["country_as_printed"] == "TOTAL"
-            for col, measure, component in TEA_COLUMNS:
+            for col, measure, component in reading_columns(r):
                 printed = r[col]
                 note = "; ".join(x for x in [f"source row {r['source_row']}", "read from the page image", component, r["note"]] if x)
-                out.append([table, base[1], base[2], base[3], "export", base[5], base[6], "Tea",
+                out.append([table, base[1], base[2], base[3], "export", base[5], base[6], r["article_as_printed"],
                             r["country_group"], "" if total else r["country_as_printed"],
-                            "lb." if measure.startswith("quantity") else "", measure, printed,
+                            r["unit"] if measure.startswith("quantity") else "", measure, printed,
                             printed if printed.isdigit() else "", "article_total" if total else "country", note])
     for r in rows:
         m = re.match(r"source row (\d+)", r[15])
@@ -1206,14 +1228,15 @@ def apply_tea_reading(rows, skipped, checks):
         if table not in placed: emit(table)
     skipped = [s for s in skipped if not inside(s[0], s[1])]
     checks = [c for c in checks if not (c[1] == "export" and inside(c[4], c[5]))]
-    for year in sorted({r["year"] for r in reading}):
-        rs = [r for r in reading if r["year"] == year]
+    blocks = {}
+    for r in reading: blocks.setdefault((r["year"], r["article_as_printed"]), []).append(r)
+    for (year, article), rs in blocks.items():
         total = next(r for r in rs if r["country_as_printed"] == "TOTAL")
-        for col, measure, component in TEA_COLUMNS:
+        for col, measure, component in reading_columns(total):
             if not total[col].isdigit(): continue
             s = sum(int(r[col]) for r in rs if r is not total and r[col].isdigit())
             if s != int(total[col]):
-                checks.append((year, "export", "Tea", rs[0]["table_id"], total["table_id"], total["source_row"], measure,
+                checks.append((year, "export", article, rs[0]["table_id"], total["table_id"], total["source_row"], measure,
                                int(total[col]), s, s - int(total[col]), 0, "; ".join(x for x in ["read from the page image", component] if x)))
     checks.sort(key=lambda c: (str(c[0]), c[1] != "import", c[3], str(c[4]), int(c[5])))
     return out, skipped, checks
@@ -1222,10 +1245,12 @@ def apply_tea_reading(rows, skipped, checks):
 def main():
     years = sys.argv[1:] or YEARS_NEW
     readers = []
+    meta = {}
     corpus = {y: [json.loads(l) for l in gzip.open(BB / f"tables/{y}.jsonl.gz", "rt")] for y in YEARS_NEW}
     evidence = HeadingEvidence(corpus.values())
     for y in years:
         tables = [json.loads(l) for l in gzip.open(BB / f"tables/{y}.jsonl.gz", "rt")]
+        meta.update({t['id']: (str(t['pdf_page']), t.get('printed_page') or '') for t in tables})
         readers.append((ModernReader(y, evidence) if y in YEARS_NEW else Reader(y)).read(tables))
     out = BB / "extracted"
     all_rows = [list(r) for rd in readers for r in rd.rows]
@@ -1250,7 +1275,7 @@ def main():
             n = sum(1 for r in rd.rows if r[4] == flow)
             if n: print(f"{rd.year:6} {flow:6} {n:8,} {len(arts):9,} {len(wt):10,} {good:9,}  {good / max(len(wt), 1):.1%}   skipped rows {sum(1 for s in rd.skipped)}")
     if set(years) >= set(YEARS_NEW):
-        all_rows, all_skipped, checks = apply_tea_reading(all_rows, all_skipped, checks)
+        all_rows, all_skipped, checks = apply_page_readings(all_rows, all_skipped, checks, meta)
     write(out / "trade_1880_1906.tsv.gz", FIELDS, all_rows)
     write(out / "trade_1880_1906_skipped.tsv", ["table_id", "row_index", "cells", "reason"], all_skipped)
     write(out / "trade_1880_1906_checks.tsv", ["year_volume", "flow", "article_as_printed", "article_start_table", "total_table_id", "total_row_index",

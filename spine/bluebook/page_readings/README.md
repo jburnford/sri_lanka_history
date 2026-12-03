@@ -72,3 +72,24 @@ their notes say what the OCR had. After the changes every row and column agrees 
   black, 1906 Mauritius black); the notes say so.
 - One figure is kept as printed though probably a misprint: 1903 Italy, value 7877 where the price and the column
   total imply 7887. The 1903 values therefore add to Rs. 10 less than the printed total.
+
+## trade/other_exports_1901_1906.tsv
+
+Nine more export blocks, made and tested the same way as the tea reading (213 rows): plantation cinnamon in the
+volumes for 1901, 1902, 1903 and 1905, desiccated coconut for 1902, and coir fibre for 1902, 1903, 1905 and 1906.
+These were the export articles whose country rows did not add to the printed total, or had no total read.
+
+Columns as for tea, with the article and unit as printed, and `quantity_1` / `quantity_2` for the quantity of
+Ceylon produce: cinnamon prints two sub-columns (named in `component_1` and `component_2`: "Plantation" and
+"Chips" in 1901–1902, "Quills" and "Chips" later); the other articles have one quantity and leave the second blank.
+
+- Nine rows were changed from the page; their notes say what the OCR had. The largest: the United Kingdom cinnamon
+  row of 1901, of which the OCR kept no figure, and the first page of coir in 1905, which the OCR ran into one cell.
+- The 1905 cinnamon page lost its total value column in the OCR; the page was looked at in full and prints it equal
+  to the value of Ceylon produce in every row.
+- Kept as printed though probably wrong: 1902 desiccated coconut, Germany, total quantity 18298 beside 18296 (so
+  that column adds to 2 cwt. more than the printed total); and the United States row of the same block, 115253 cwt.
+  for Rs. 407539, a fifth of the price of every other row, which the printed totals nonetheless include.
+- One digit is broken on the page and takes the value the totals require (1902 cinnamon, Spain, 3675).
+- 1902 desiccated coconut, second page: the page sets the "For. Coun." heading above Victoria and West Australia.
+  The group is recorded as printed, with a note on those two rows.

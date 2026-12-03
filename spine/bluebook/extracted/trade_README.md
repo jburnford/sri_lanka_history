@@ -137,3 +137,6 @@ the `article_check` column of `observations.tsv.gz` before adding an article up.
 The tea export block of each volume (the largest article by far, and the one the withheld rows damaged most) is
 not taken from the OCR: `read_trade_old.py` replaces it with `page_readings/trade/tea_exports_1901_1906.tsv`, a
 reading checked against the page images. Those rows carry the note "read from the page image".
+The same is done from `page_readings/trade/other_exports_1901_1906.tsv` for plantation cinnamon (1901, 1902, 1903,
+1905), desiccated coconut (1902) and coir fibre (1902, 1903, 1905, 1906), the other export articles whose country
+rows fell short of their printed totals.

@@ -408,8 +408,6 @@ bb1902:p647:t1	4	"["""", ""Br. Col.—"", ""—"", ""—"", ""—"", ""—"", ""
 bb1902:p647:t1	5	"["""", ""British India ... \"""", ""7"", ""1"", ""8"", ""157"", ""76"", ""233""]"	country alignment uncertain: figures on a country-group marker
 bb1902:p647:t1	6	"["""", ""Straits Settlements ... \"""", ""—"", ""3"", ""3"", ""—"", ""174"", ""174""]"	country alignment uncertain: figures on a country-group marker
 bb1902:p647:t1	7	"["""", """", ""7"", ""4"", ""11"", ""157"", ""260"", ""417""]"	country alignment uncertain: figures on a country-group marker
-bb1902:p648:t1	45	"["""", ""United Kingdom ... cwt."", ""3745"", ""2055"", ""5810"", ""370910"", ""—"", ""370910""]"	Cinnamon component columns or totals are unreadable
-bb1902:p648:t1	66	"["""", ""Spain ... \"""", ""3676"", ""1322"", ""4997"", ""319009"", ""—"", ""319009""]"	Cinnamon component columns or totals are unreadable
 bb1902:p650:t1	5	"["""", ""Br. Col.—"", ""—"", ""—"", ""—"", ""—"", ""605"", ""605""]"	country alignment uncertain: figures on a country-group marker
 bb1902:p650:t1	6	"["""", ""British India ... \"""", ""—"", ""21"", ""21"", ""—"", ""171"", ""171""]"	country alignment uncertain: figures on a country-group marker
 bb1902:p650:t1	7	"["""", ""Straits Settlements \"""", ""—"", ""10"", ""10"", ""—"", ""100"", ""100""]"	country alignment uncertain: figures on a country-group marker
@@ -1436,31 +1434,6 @@ bb1905:p695:t1	46	"["""", ""Egypt ... \"""", ""— —"", ""— —"", ""1""]"	c
 bb1905:p696:t1	14	"["""", ""Br. Col.—"", ""4"", ""4"", ""10""]"	country alignment uncertain: figures on a country-group marker
 bb1905:p696:t1	15	"["""", ""Strait Settlements ... \"""", ""32"", ""32"", ""163""]"	country alignment uncertain: figures on a country-group marker
 bb1905:p696:t1	51	"[""Sleepers and Keys"", ""... New South Wales ... No."", ""6"", ""6"", ""18""]"	figures with no article heading above them
-bb1905:p707:t1	44	"["""", ""United Kingdom ... cwt."", ""2913"", ""3094"", ""—"", ""6007"", ""296025"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	46	"["""", ""British India ... \"""", ""35"", ""7"", ""—"", ""42"", ""2070"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	47	"["""", ""Burma ... \"""", ""—"", ""5"", ""—"", ""5"", ""246"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	48	"["""", ""Canada ... \"""", ""19"", ""25"", ""—"", ""44"", ""2168"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	49	"["""", ""Hong Kong ... \"""", ""714"", ""—"", ""—"", ""714"", ""35186"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	50	"["""", ""New South Wales ... \"""", ""56"", ""305"", ""—"", ""361"", ""17790"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	51	"["""", ""New Zealand ... \"""", ""29"", ""173"", ""—"", ""202"", ""9955"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	52	"["""", ""Queensland ... \"""", ""—"", ""35"", ""—"", ""35"", ""1725"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	53	"["""", ""South Australia ... \"""", ""3"", ""37"", ""—"", ""40"", ""1971"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	54	"["""", ""Victoria ... \"""", ""55"", ""150"", ""—"", ""205"", ""10102"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	56	"["""", ""Austria ... \"""", ""66"", ""580"", ""—"", ""646"", ""31835"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	57	"["""", ""Belgium ... \"""", ""1237"", ""2249"", ""—"", ""3486"", ""171790"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	58	"["""", ""Denmark ... \"""", ""113"", ""12"", ""—"", ""125"", ""6160"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	59	"["""", ""France ... \"""", ""319"", ""248"", ""—"", ""567"", ""27942"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	60	"["""", ""Germany ... \"""", ""7780"", ""8604"", ""—"", ""16384"", ""807404"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	61	"["""", ""Holland ... \"""", ""305"", ""1386"", ""—"", ""1691"", ""83332"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	62	"["""", ""India (exc. British) ... \"""", ""2"", ""—"", ""—"", ""2"", ""99"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	63	"["""", ""Italy ... \"""", ""1531"", ""1438"", ""—"", ""2969"", ""146312"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	64	"["""", ""Norway ... \"""", ""8"", ""12"", ""—"", ""20"", ""986"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	65	"["""", ""Other For. Coun. in America ... \"""", ""1940"", ""—"", ""—"", ""1940"", ""95603"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	66	"["""", ""South America ... \"""", ""290"", ""—"", ""—"", ""290"", ""14291"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	67	"["""", ""Spain ... \"""", ""4436"", ""1088"", ""—"", ""5524"", ""272223"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	68	"["""", ""Turkey in Europe ... \"""", ""4"", ""60"", ""—"", ""64"", ""3154"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	69	"["""", ""U. S. of America ... \"""", ""4975"", ""587"", ""—"", ""5562"", ""274095"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
-bb1905:p707:t1	70	"["""", """", ""26830"", ""20095"", ""—"", ""46925"", ""2312464"", ""—""]"	Cinnamon value_total_rs missing: OCR ends at other-produce value
 bb1905:p707:t1	71	"["""", """", """", """", """", """", """", ""2312464""]"	figures with no article heading above them
 bb1905:p708:t1	5	"[""Cloves and Mace ..."", ""United Kingdom ... cwt. Br. Col.— British India ... \"""", ""11"", ""—"", ""11"", ""976"", ""—"", ""976""]"	collapsed article block or ambiguous units: unit contains country list, fragment, or unreadable brace
 bb1905:p708:t1	6	"["""", ""Burma ... \"""", ""9"", ""—"", ""9"", ""470"", ""—"", ""470""]"	collapsed article block or ambiguous units: unit contains country list, fragment, or unreadable brace
@@ -1525,7 +1498,6 @@ bb1905:p712:t1	10	"[""(b) Miscellaneous— Coal ..."", ""United Kingdom ... tons
 bb1905:p712:t1	11	"[""Cocoanut Shells ..."", ""Br. Col.— British India ... cwt. Maldivé Islands ... \"""", ""1473 —"", ""— 1"", ""1473 1"", ""53515 —"", ""— 20"", ""53515 20""]"	figures beyond layout or a figure cell is not a plain number
 bb1905:p712:t1	12	"[""Cuttle Fish ..."", ""Br. Col.— British India ... cwt. For. Coun.— India (exc. British) \"""", ""1473 434 69 503"", ""1 — — —"", ""1474 434 69 503"", ""53515 2637 260 2897"", ""20 — — —"", ""53535 2637 260 2897""]"	figures beyond layout or a figure cell is not a plain number
 bb1905:p712:t1	13	"[""Domba Nuts ..."", ""Br. Col.— British India ... cwt."", ""3315 61091"", ""— —"", ""3315 61091"", ""25945 375709"", ""— —"", ""25945 375709""]"	figures beyond layout or a figure cell is not a plain number
-bb1905:p712:t1	14	"[""Fibre— Coir ..."", ""United Kingdom ... cwt. Br. Col.—Br. India ... \"" Cape Colony ... \"" Natal ... \"" New Foundland... \"" New South Wales ... \"" New Zealand ... \"" Other British Possessions in Asia ... \"" Queensland ... \"" South Australia ... \"" Straits Settlements ... \"" Victoria ... \"" West Australia ... \"""", ""195 717 996 15 7392 88 11 2476 571 619 1006 402"", ""— — — — — — — — — — — — —"", ""195 717 996 15 7392 88 11 2476 571 619 1006 402"", ""375709 1199 4410 6125 93 4546 542 67 15228 3511 3807 6187 2472"", ""— — — — — — — — — — — — —"", ""375709 1199 4410 6125 93 4546 542 67 15228 3511 3807 6187 2472""]"	figures beyond layout or a figure cell is not a plain number
 bb1905:p713:t1	56	"["""", ""British India ... \"""", ""(case 1) 41"", ""—"", ""(case 1) 41"", ""235"", ""—"", ""235""]"	figures beyond layout or a figure cell is not a plain number
 bb1905:p714:t1	7	"["""", ""Germany ... \"""", ""(case 1) 133"", ""—"", ""case 1) 133"", ""1040"", ""—"", ""1040""]"	figures beyond layout or a figure cell is not a plain number
 bb1905:p714:t1	9	"["""", ""(cases 2) 260"", ""150"", ""cases 2) 410"", ""3470"", ""1085"", ""4555"", """"]"	country label not readable
@@ -1697,18 +1669,6 @@ bb1906:p702:t1	11	"["""", ""Carried over ..."", ""9275"", ""10819"", ""780536""]
 bb1906:p703:t1	5	"["""", ""Brought forward ..."", ""9275"", ""10819"", ""Rs. 780536""]"	carried over / brought forward, not data
 bb1906:p713:t1	51	"[""Unenumerated ..."", """", """", ""845"", ""2052"", ""2897"", ""32816"", ""30594"", ""63410""]"	figures beyond layout or a figure cell is not a plain number
 bb1906:p715:t1	9	"[""Myrobolans..."", ""Br. Col.—"", ""4"", ""25"", ""29"", ""50"", ""250"", ""300""]"	country alignment uncertain: figures on a country-group marker
-bb1906:p716:t1	3	"["""", ""For. Coun.—Austria cwt."", ""1209"", ""—"", ""1209"", ""6855"", ""—"", ""6855""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
-bb1906:p716:t1	4	"["""", ""Belgium ... \"""", ""33228"", ""—"", ""33228"", ""188403"", ""—"", ""188403""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
-bb1906:p716:t1	5	"["""", ""Denmark ... \"""", ""150"", ""—"", ""150"", ""850"", ""—"", ""850""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
-bb1906:p716:t1	6	"["""", ""France ... \"""", ""3266"", ""—"", ""3266"", ""18518"", ""—"", ""18518""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
-bb1906:p716:t1	7	"["""", ""Germany ... \"""", ""31668"", ""—"", ""31668"", ""179558"", ""—"", ""179558""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
-bb1906:p716:t1	8	"["""", ""Holland ... \"""", ""4191"", ""—"", ""4191"", ""23763"", ""—"", ""23763""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
-bb1906:p716:t1	9	"["""", ""Italy ... \"""", ""229"", ""—"", ""229"", ""1298"", ""—"", ""1298""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
-bb1906:p716:t1	10	"["""", ""Japan ... \"""", ""1172"", ""—"", ""1172"", ""6645"", ""—"", ""6645""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
-bb1906:p716:t1	11	"["""", ""Mozambique ... \"""", ""795"", ""—"", ""795"", ""4508"", ""—"", ""4508""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
-bb1906:p716:t1	12	"["""", ""New Caledonia ... \"""", ""61"", ""—"", ""61"", ""346"", ""—"", ""346""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
-bb1906:p716:t1	13	"["""", ""U. S. of America... \"""", ""18482"", ""—"", ""18482"", ""104793"", ""—"", ""104793""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
-bb1906:p716:t1	14	"["""", """", ""163380"", ""—"", ""163380"", ""926364"", ""—"", ""926364""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
 bb1906:p716:t1	15	"[""Kitul ..."", ""United Kingdom ... cwt."", ""2676"", ""—"", ""2676"", ""96863"", ""—"", ""96863""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
 bb1906:p716:t1	16	"["""", ""For. Coun.— Germany ... \"""", ""—"", ""—"", ""—"", ""2"", ""—"", ""2""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous
 bb1906:p716:t1	17	"["""", """", ""2676"", ""—"", ""2676"", ""96865"", ""—"", ""96865""]"	subgroup letter disagrees with the OCR: (3) Other (6) Miscellaneous

@@ -1,9 +1,9 @@
 role	label_as_printed	rows
 article	Unenumerated	12174
 country	India, exc. British	8956
-country	Austria	7931
+country	Austria	7940
 article	Other	6392
-country	Other British Possessions in Asia	5652
+country	Other British Possessions in Asia	5658
 article	Apparel, made up	3738
 article	Furniture	3603
 article	Hardware	3489
@@ -11,7 +11,7 @@ article	Unenumerated, dutiable	3282
 article	Curios and fancy articles	2754
 article	Plants and roots	2616
 article	Oil, other	2484
-country	India (exc. British)	2370
+country	India (exc. British)	2372
 article	Piece goods	2367
 article	Pictures	2082
 country	Ships Stores	2037
@@ -46,7 +46,7 @@ article	Stones, worked	1080
 article	Perfumery	1062
 article	Thread	1053
 article	Books	1050
-country	Turkey in Europe	1048
+country	Turkey in Europe	1049
 article	Skins, dressed	1044
 article	Curios and Fancy Articles	1032
 article	Made up	1026
@@ -67,6 +67,7 @@ article	Coir yarn	948
 article	Pearls and precious stones	942
 country	British South Africa	939
 article	Unenumerated— Dutiable	927
+article	Spices— Cinnamon, Plantation	920
 article	Bricks and tiles	912
 article	Instruments, musical	909
 article	Brooms and brushes	906
@@ -87,7 +88,6 @@ article	Aerated and mineral waters	792
 article	Piece goods, printed	786
 article	Arms, guns, double	777
 measure	Other Grain.	774
-article	Spices— Cinnamon, Plantation	773
 article	Provisions, unenumerated	771
 article	Apparel of all descriptions	768
 article	Manufactures of wood and timber not elsewhere specified	765
@@ -101,6 +101,8 @@ article	Poonac	738
 article	Copper ware	717
 article	Plate, silver or silver-gilt	717
 article	Aluminium ware	702
+article	Cocoanut— Desiccated	696
+article	Fibre— Coir	693
 article	Clocks	690
 article	Oil— Other	690
 article	Oil— Cocoanut	690
@@ -113,7 +115,6 @@ article	Plants and Roots	642
 article	Machinery, agricultural	636
 article	Stationery, other than paper	636
 article	Chemical manufactures and products not elsewhere specified, including drugs, medicines, medicinal preparations	630
-article	Cocoanut— Desiccated	630
 article	Flannel	615
 article	Leather articles, other	612
 article	Coir— Yarn	612
@@ -131,7 +132,6 @@ country	Other Foreign Countries in Africa	570
 article	Boats	558
 article	Timber, worked, other	552
 article	Broad stuffs	549
-article	Fibre— Coir	549
 article	Unenumerated—contd.	546
 article	Chemical manufactures and products not elsewhere specified, including drugs, medicines, medical preparations	546
 article	Rubber tyres and tubes, pneumatic, outer	537
@@ -440,7 +440,7 @@ article	Iron and steel plates and sheets not galvanized, not tinned	177
 article	Glass beads and bangles	177
 article	Other foodstuffs for animals	177
 article	Clocks and watches: Watches, complete	177
-country	Other For. Coun. in Africa	175
+country	Other For. Coun. in Africa	176
 article	Prime movers, not electrical, internal combustion	175
 article	Printing and bookbinding machinery	175
 article	Curry stuffs, mathe seed	174
@@ -515,6 +515,7 @@ article	Handkerchiefs	147
 article	Abrasive manufactured, cement, per barrel not exceeding 5 cwt. gross	147
 article	Spices— Nutmegs	147
 article	Hats and Bonnets	147
+country	Other For. Coun. in America	146
 article	Motors	146
 country	Maldivo Islands	144
 article	Myrobalans	144
@@ -528,7 +529,6 @@ article	Brass and alloys of copper: Manufactures of brass or copper not elsewher
 article	Grain— Gram	144
 article	Iron— Nails and Rivets	144
 article	Leather Articles— Harness and Saddlery	144
-country	Other For. Coun. in America	143
 article	Gold leaf	141
 article	Pitch	141
 article	Abrasives manufactured, cement, per barrel not exceeding 5 cwt. gross	141
@@ -878,7 +878,6 @@ article	Lead— Pig	66
 article	For Coun— Free	66
 article	Horns— Deer	66
 article	Coppetah	66
-article	cont	66
 article	Nails and Rivets	66
 article	Sugar— Refined or Candied	66
 article	fibre— Palmirah	66
@@ -957,7 +956,6 @@ article	Pewter Ware	54
 article	Glass— Plate	54
 article	Oil— Turpentine	54
 article	Stores— Railway Plant and Rolling Stock— Carriages and Trucks and parts thereof	54
-article	Spices— Cinnamon Plantation	54
 article	Anatto Seeds	54
 article	Horns— Sambur	54
 article	Spices— Cinnamon, Wild	54
@@ -1417,6 +1415,7 @@ article	Wire manufactures, wire nails, \frac{1}{2} to 1 \frac{1}{2} in.	18
 article	Implementes and tools and parts thereof (except machine tools), agricultural, including estate tools, tapping knives, and pruning knives	18
 article	Arms, small arms, guns : Breach-loading, single-barrelled	18
 article	Arms, small arms, guns : Breach-loading, double-barrelled	18
+country	New Foundland	18
 country	Or. Br. Poss. in Africa	18
 article	Road, wheels, rims, and spokes, for motor cars, motor cycles, and tricers	18
 article	Brass and alloys of copper : Phosphor, bronze, ingots, and bars	18
@@ -1578,7 +1577,6 @@ article	Other (including hats).	12
 article	Calcium Carbide	12
 article	Soap other	12
 article	Wire uninsulated electric	12
-country	New Foundland	12
 country	Or. For. Coun. in Asia	12
 article	Arms, small arms, pistols, single-barrelled, not magazine	12
 article	Abrasives manufactured, cement per barrel not exceeding 5 cwt. gross	12
@@ -1723,6 +1721,7 @@ measure	Coco- nuts.	8
 measure	Pastur- age	8
 measure	Horned Cattle	8
 article	Ammunition, other accessories, including detonators	8
+country	South Australis	7
 country	Other For. Conn. in Australasia	7
 country	Zanzibar Austria	7
 country	Serb Croat Slovene State (Jugo-Slavia)	7
@@ -1939,7 +1938,6 @@ article	Curry Stuffs— Other	6
 country	Br. Co.— British India	6
 country	—cond.	6
 country	India (exo. British)	6
-country	South Australis	6
 article	Scarves, and	6
 country	Corrugated	6
 article	Electroplate	6
